@@ -1,0 +1,716 @@
+<Project ModBy="Inserter" SigType="0" Name="E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/reveal/mor1kx_mem_ctrl_debug.rvl" Date="2015-04-08">
+    <IP Version="1_5_062609"/>
+    <Design DesignEntry="Schematic/Verilog HDL" Synthesis="synplify" DeviceFamily="ECP5UM" DesignName="SAT_IP"/>
+    <Core InsertDataset="0" Insert="1" Reveal_sig="2098268921" Name="wishbone_domain" ID="0">
+        <Setting>
+            <Clock SampleClk="i_orpsoc_top/DDR3PLL_wb_clk_o" SampleEnable="0" EnableClk="" EnableClk_Pri="0"/>
+            <TraceBuffer Implementation="0" BitTimeStamp="0" hasTimeStamp="0" IncTrigSig="0" BufferDepth="2048"/>
+            <Capture Mode="1" MinSamplesPerTrig="16"/>
+            <Event CntEnable="0" MaxEventCnt="8"/>
+            <TrigOut Polarity="0" MinPulseWidth="0" TrigOutNetType="1" EnableTrigOut="0" TrigOutNet="reveal_debug_SAT_IP_LA0_net"/>
+            <DistRAM Disable="0"/>
+        </Setting>
+        <Dataset Name="Base">
+            <Trace>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req"/>
+                <Bus Name="wb2ddr_req_data_bst_len">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:34"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:35"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:36"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:37"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:38"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:39"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:40"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:41"/>
+                </Bus>
+                <Bus Name="wb2ddr_req_data_ack_early">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:33"/>
+                </Bus>
+                <Bus Name="wb2ddr_req_data_we">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:32"/>
+                </Bus>
+                <Bus Name="wb2ddr_req_data_addr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:31"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_stb"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_cyc"/>
+                <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_cti">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:2"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_bte">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_bte:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_bte:1"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_we"/>
+                <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_sel">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:3"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_adr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:31"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_dat">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:31"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_ack"/>
+                <Bus Name="i_orpsoc_top/wb_s2m_ddr3A_dat">
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:31"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:31"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o">
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:31"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb_state">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb_state:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb_state:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb_state:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb_state:3"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_dv"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2wb_ack_new"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/buffer_data_valid"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rst"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_ce"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_we"/>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be:7"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr:7"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:31"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:32"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:33"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:34"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:35"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:36"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:37"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:38"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:39"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:40"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:41"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:42"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:43"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:44"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:45"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:46"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:47"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:48"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:49"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:50"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:51"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:52"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:53"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:54"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:55"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:56"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:57"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:58"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:59"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:60"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:61"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:62"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:63"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:64"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:65"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:66"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:67"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:68"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:69"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:70"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_wdata:71"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:31"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:32"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:33"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:34"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:35"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:36"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:37"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:38"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:39"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:40"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:41"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:42"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:43"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:44"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:45"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:46"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:47"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:48"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:49"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:50"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:51"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:52"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:53"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:54"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:55"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:56"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:57"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:58"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:59"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:60"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:61"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:62"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:63"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:64"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:65"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:66"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:67"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:68"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:69"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:70"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_rdata:71"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_bst_cnt_rst"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_fast_erase"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_read_erase"/>
+            </Trace>
+            <Trigger>
+                <TU Serialbits="0" Type="0" ID="1" Sig="i_orpsoc_top/wb_m2s_ddr3A_stb,i_orpsoc_top/wb_s2m_ddr3A_ack,"/>
+                <TU Serialbits="0" Type="0" ID="2" Sig="(BUS)i_orpsoc_top/wb_m2s_ddr3A_adr[31:0],"/>
+                <TU Serialbits="0" Type="0" ID="3" Sig="i_orpsoc_top/wb_m2s_ddr3A_we,"/>
+                <TU Serialbits="0" Type="0" ID="4" Sig="(BUS)i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr[31:0],"/>
+                <TU Serialbits="0" Type="0" ID="5" Sig="(BUS)i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o[31:0],"/>
+                <TU Serialbits="0" Type="0" ID="6" Sig="(BUS)i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_addr[7:0],"/>
+                <TU Serialbits="0" Type="0" ID="7" Sig="(BUS)i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_be[7:0],"/>
+                <TU Serialbits="0" Type="0" ID="8" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_ce,"/>
+                <TU Serialbits="0" Type="0" ID="9" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:0,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:1,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:2,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:3,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:4,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:5,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:6,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:7,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:8,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:9,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:10,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:11,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:12,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:13,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:14,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:15,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:16,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:17,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:18,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:19,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:20,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:21,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:22,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:23,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:24,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:25,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:26,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:27,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:28,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:29,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:30,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:31,"/>
+                <TU Serialbits="0" Type="0" ID="10" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2buf_we,"/>
+                <TE MaxSequence="4" MaxEvnCnt="16384" ID="1" Resource="1"/>
+                <TE MaxSequence="2" MaxEvnCnt="1" ID="2" Resource="1"/>
+            </Trigger>
+        </Dataset>
+    </Core>
+    <Core InsertDataset="0" Insert="1" Reveal_sig="2098268922" Name="ddr3_domain" ID="1">
+        <Setting>
+            <Clock SampleClk="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" SampleEnable="0" EnableClk="" EnableClk_Pri="0"/>
+            <TraceBuffer Implementation="0" BitTimeStamp="0" hasTimeStamp="0" IncTrigSig="0" BufferDepth="512"/>
+            <Capture Mode="1" MinSamplesPerTrig="8"/>
+            <Event CntEnable="0" MaxEventCnt="8"/>
+            <TrigOut Polarity="0" MinPulseWidth="0" TrigOutNetType="1" EnableTrigOut="0" TrigOutNet="reveal_debug_IP_LNB_Lattice_top_LA1_net"/>
+            <DistRAM Disable="0"/>
+        </Setting>
+        <Dataset Name="Base">
+            <Trace>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:7"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_we"/>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:31"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:25"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_datain_rdy"/>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:7"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:31"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:32"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:33"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:34"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:35"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:36"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:37"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:38"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:39"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:40"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:41"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:42"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:43"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:44"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:45"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:46"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:47"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:48"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:49"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:50"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:51"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:52"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:53"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:54"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:55"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:56"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:57"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:58"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:59"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:60"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:61"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:62"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:63"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_read_data_valid"/>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:7"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:8"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:9"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:10"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:11"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:12"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:13"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:14"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:15"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:16"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:17"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:18"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:19"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:20"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:21"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:22"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:23"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:24"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:25"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:26"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:27"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:28"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:29"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:30"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:31"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:32"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:33"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:34"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:35"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:36"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:37"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:38"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:39"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:40"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:41"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:42"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:43"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:44"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:45"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:46"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:47"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:48"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:49"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:50"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:51"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:52"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:53"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:54"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:55"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:56"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:57"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:58"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:59"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:60"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:61"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:62"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:63"/>
+                </Bus>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_state">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_state:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_state:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_state:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_state:3"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_new"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2wb_ack"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_rst"/>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_we"/>
+                <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr">
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:0"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:1"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:2"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:3"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:4"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:5"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:6"/>
+                    <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2buf_addr:7"/>
+                </Bus>
+                <Sig Type="SIG" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_cmd_ack"/>
+            </Trace>
+            <Trigger>
+                <TU Serialbits="0" Type="0" ID="1" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_cmd_ack,"/>
+                <TU Serialbits="0" Type="0" ID="2" Sig="(BUS)i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr[31:0],"/>
+                <TU Serialbits="0" Type="0" ID="3" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_new,"/>
+                <TU Serialbits="0" Type="0" ID="4" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_datain_rdy,"/>
+                <TU Serialbits="0" Type="0" ID="5" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_read_data_valid,"/>
+                <TU Serialbits="0" Type="0" ID="6" Sig="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_cmd:0,i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_cmd:1,"/>
+                <TE MaxSequence="4" MaxEvnCnt="1024" ID="1" Resource="0"/>
+            </Trigger>
+        </Dataset>
+    </Core>
+</Project>

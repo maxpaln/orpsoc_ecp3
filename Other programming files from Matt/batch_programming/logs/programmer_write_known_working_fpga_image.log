@@ -1,0 +1,34 @@
+			Lattice Semiconductor Corporation.
+			Lattice Programmer Diamond (64-bit) 3.2.0.134 Command Line
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 7 Service Pack 1
+ 64-bit
+ Intel(R) Core(TM) i7 CPU       Q 840  @ 1.87GHz
+
+
+NOTE: The USB port address EZUSB-0 has been changed to EzUSB-0 by the system.
+USB V2.0 detected.
+
+Check configuration setup: Start.
+JTAG Chain Verification. No Errors.
+Check configuration setup: Successful.
+Device1 LFE5UM-85F: MX25L6405: SPI Flash Erase,Program,Verify
+File E:/work/customer/triax/1408/18_orpsoc_new_dir_structure/Other programming files from Matt/Bitstreams/ECP5_ORSOC_with_DDR3_boot_from_SPI_address_0x200000.bit
+has been modified since last check.Default using the modified file.
+Initializing...
+IDCode Checking...
+Enabling...
+Erasing...
+Disabling...
+Enabling...
+Programming...
+Disabling...
+Verifying...
+Execution time: 01 min : 13 sec
+Operation Done. No Error.
+Elapsed time: 01 min : 13 sec
+Operation: successful.

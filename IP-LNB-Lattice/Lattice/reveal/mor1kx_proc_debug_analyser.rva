@@ -1,0 +1,831 @@
+<!DOCTYPE ispTLA>
+<ispTLA>
+ <CreationDate>Wed 8. Apr 08:42:21 2015</CreationDate>
+ <XCFFileName/>
+ <CableSetting>
+  <IsTRSTConnected val="false"/>
+  <TRSTSetting val="0"/>
+  <IsBSCANConnected val="false"/>
+  <BSCANSetting val="0"/>
+  <CableType val="USB"/>
+  <PortAddress val="0"/>
+  <PortSetting val="0"/>
+  <TCKDelay val="1"/>
+ </CableSetting>
+ <DeviceCount>1</DeviceCount>
+ <Device>
+  <DeviceIndex>0</DeviceIndex>
+  <DeviceName>LFE5UM-85F</DeviceName>
+  <DeviceID>17903683</DeviceID>
+  <HasIspTRACY>true</HasIspTRACY>
+  <HasJTAG2WB>false</HasJTAG2WB>
+  <SERDES/>
+  <IRBypassLen>8</IRBypassLen>
+  <RVLFileName>mor1kx_proc_debug.rvl</RVLFileName>
+  <RVSFileName>mor1kx_proc_debug.rvs</RVSFileName>
+  <LACoreCount>2</LACoreCount>
+  <WinUI CoreIndex="0">
+   <TraceSigTreeData>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req" NodeType="0" PortIndex="0"/>
+    <TraceSignal IsHidden="false" Name="wb2ddr_req_data_bst_len" NodeType="1" PortIndex="1">
+     <BusRadix Radix="2"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:34" NodeType="2" PortIndex="1"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:35" NodeType="2" PortIndex="2"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:36" NodeType="2" PortIndex="3"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:37" NodeType="2" PortIndex="4"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:38" NodeType="2" PortIndex="5"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:39" NodeType="2" PortIndex="6"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:40" NodeType="2" PortIndex="7"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:41" NodeType="2" PortIndex="8"/>
+    <TraceSignal IsHidden="false" Name="wb2ddr_req_data_ack_early" NodeType="1" PortIndex="9">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:33" NodeType="2" PortIndex="9"/>
+    <TraceSignal IsHidden="false" Name="wb2ddr_req_data_we" NodeType="1" PortIndex="10">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:32" NodeType="2" PortIndex="10"/>
+    <TraceSignal IsHidden="false" Name="wb2ddr_req_data_addr" NodeType="1" PortIndex="11">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:0" NodeType="2" PortIndex="11"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:1" NodeType="2" PortIndex="12"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:2" NodeType="2" PortIndex="13"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:3" NodeType="2" PortIndex="14"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:4" NodeType="2" PortIndex="15"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:5" NodeType="2" PortIndex="16"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:6" NodeType="2" PortIndex="17"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:7" NodeType="2" PortIndex="18"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:8" NodeType="2" PortIndex="19"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:9" NodeType="2" PortIndex="20"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:10" NodeType="2" PortIndex="21"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:11" NodeType="2" PortIndex="22"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:12" NodeType="2" PortIndex="23"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:13" NodeType="2" PortIndex="24"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:14" NodeType="2" PortIndex="25"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:15" NodeType="2" PortIndex="26"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:16" NodeType="2" PortIndex="27"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:17" NodeType="2" PortIndex="28"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:18" NodeType="2" PortIndex="29"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:19" NodeType="2" PortIndex="30"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:20" NodeType="2" PortIndex="31"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:21" NodeType="2" PortIndex="32"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:22" NodeType="2" PortIndex="33"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:23" NodeType="2" PortIndex="34"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:24" NodeType="2" PortIndex="35"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:25" NodeType="2" PortIndex="36"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:26" NodeType="2" PortIndex="37"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:27" NodeType="2" PortIndex="38"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:28" NodeType="2" PortIndex="39"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:29" NodeType="2" PortIndex="40"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:30" NodeType="2" PortIndex="41"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:31" NodeType="2" PortIndex="42"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_stb" NodeType="0" PortIndex="43"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_cyc" NodeType="0" PortIndex="44"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_cti" NodeType="1" PortIndex="45">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:0" NodeType="2" PortIndex="45"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:1" NodeType="2" PortIndex="46"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_cti:2" NodeType="2" PortIndex="47"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_bte" NodeType="1" PortIndex="48">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_bte:0" NodeType="2" PortIndex="48"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_bte:1" NodeType="2" PortIndex="49"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_we" NodeType="0" PortIndex="50"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_sel" NodeType="1" PortIndex="51">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:0" NodeType="2" PortIndex="51"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:1" NodeType="2" PortIndex="52"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:2" NodeType="2" PortIndex="53"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_sel:3" NodeType="2" PortIndex="54"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr" NodeType="1" PortIndex="55">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:0" NodeType="2" PortIndex="55"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:1" NodeType="2" PortIndex="56"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:2" NodeType="2" PortIndex="57"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:3" NodeType="2" PortIndex="58"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:4" NodeType="2" PortIndex="59"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:5" NodeType="2" PortIndex="60"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:6" NodeType="2" PortIndex="61"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:7" NodeType="2" PortIndex="62"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:8" NodeType="2" PortIndex="63"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:9" NodeType="2" PortIndex="64"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:10" NodeType="2" PortIndex="65"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:11" NodeType="2" PortIndex="66"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:12" NodeType="2" PortIndex="67"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:13" NodeType="2" PortIndex="68"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:14" NodeType="2" PortIndex="69"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:15" NodeType="2" PortIndex="70"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:16" NodeType="2" PortIndex="71"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:17" NodeType="2" PortIndex="72"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:18" NodeType="2" PortIndex="73"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:19" NodeType="2" PortIndex="74"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:20" NodeType="2" PortIndex="75"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:21" NodeType="2" PortIndex="76"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:22" NodeType="2" PortIndex="77"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:23" NodeType="2" PortIndex="78"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:24" NodeType="2" PortIndex="79"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:25" NodeType="2" PortIndex="80"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:26" NodeType="2" PortIndex="81"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:27" NodeType="2" PortIndex="82"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:28" NodeType="2" PortIndex="83"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:29" NodeType="2" PortIndex="84"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:30" NodeType="2" PortIndex="85"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_adr:31" NodeType="2" PortIndex="86"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat" NodeType="1" PortIndex="87">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:0" NodeType="2" PortIndex="87"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:1" NodeType="2" PortIndex="88"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:2" NodeType="2" PortIndex="89"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:3" NodeType="2" PortIndex="90"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:4" NodeType="2" PortIndex="91"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:5" NodeType="2" PortIndex="92"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:6" NodeType="2" PortIndex="93"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:7" NodeType="2" PortIndex="94"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:8" NodeType="2" PortIndex="95"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:9" NodeType="2" PortIndex="96"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:10" NodeType="2" PortIndex="97"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:11" NodeType="2" PortIndex="98"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:12" NodeType="2" PortIndex="99"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:13" NodeType="2" PortIndex="100"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:14" NodeType="2" PortIndex="101"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:15" NodeType="2" PortIndex="102"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:16" NodeType="2" PortIndex="103"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:17" NodeType="2" PortIndex="104"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:18" NodeType="2" PortIndex="105"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:19" NodeType="2" PortIndex="106"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:20" NodeType="2" PortIndex="107"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:21" NodeType="2" PortIndex="108"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:22" NodeType="2" PortIndex="109"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:23" NodeType="2" PortIndex="110"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:24" NodeType="2" PortIndex="111"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:25" NodeType="2" PortIndex="112"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:26" NodeType="2" PortIndex="113"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:27" NodeType="2" PortIndex="114"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:28" NodeType="2" PortIndex="115"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:29" NodeType="2" PortIndex="116"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:30" NodeType="2" PortIndex="117"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_m2s_ddr3A_dat:31" NodeType="2" PortIndex="118"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_ack" NodeType="0" PortIndex="119"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat" NodeType="1" PortIndex="120">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:0" NodeType="2" PortIndex="120"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:1" NodeType="2" PortIndex="121"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:2" NodeType="2" PortIndex="122"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:3" NodeType="2" PortIndex="123"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:4" NodeType="2" PortIndex="124"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:5" NodeType="2" PortIndex="125"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:6" NodeType="2" PortIndex="126"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:7" NodeType="2" PortIndex="127"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:8" NodeType="2" PortIndex="128"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:9" NodeType="2" PortIndex="129"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:10" NodeType="2" PortIndex="130"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:11" NodeType="2" PortIndex="131"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:12" NodeType="2" PortIndex="132"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:13" NodeType="2" PortIndex="133"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:14" NodeType="2" PortIndex="134"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:15" NodeType="2" PortIndex="135"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:16" NodeType="2" PortIndex="136"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:17" NodeType="2" PortIndex="137"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:18" NodeType="2" PortIndex="138"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:19" NodeType="2" PortIndex="139"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:20" NodeType="2" PortIndex="140"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:21" NodeType="2" PortIndex="141"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:22" NodeType="2" PortIndex="142"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:23" NodeType="2" PortIndex="143"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:24" NodeType="2" PortIndex="144"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:25" NodeType="2" PortIndex="145"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:26" NodeType="2" PortIndex="146"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:27" NodeType="2" PortIndex="147"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:28" NodeType="2" PortIndex="148"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:29" NodeType="2" PortIndex="149"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:30" NodeType="2" PortIndex="150"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/wb_s2m_ddr3A_dat:31" NodeType="2" PortIndex="151"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr" NodeType="1" PortIndex="152">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:0" NodeType="2" PortIndex="152"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:1" NodeType="2" PortIndex="153"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:2" NodeType="2" PortIndex="154"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:3" NodeType="2" PortIndex="155"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:4" NodeType="2" PortIndex="156"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:5" NodeType="2" PortIndex="157"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:6" NodeType="2" PortIndex="158"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:7" NodeType="2" PortIndex="159"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:8" NodeType="2" PortIndex="160"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:9" NodeType="2" PortIndex="161"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:10" NodeType="2" PortIndex="162"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:11" NodeType="2" PortIndex="163"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:12" NodeType="2" PortIndex="164"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:13" NodeType="2" PortIndex="165"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:14" NodeType="2" PortIndex="166"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:15" NodeType="2" PortIndex="167"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:16" NodeType="2" PortIndex="168"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:17" NodeType="2" PortIndex="169"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:18" NodeType="2" PortIndex="170"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:19" NodeType="2" PortIndex="171"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:20" NodeType="2" PortIndex="172"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:21" NodeType="2" PortIndex="173"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:22" NodeType="2" PortIndex="174"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:23" NodeType="2" PortIndex="175"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:24" NodeType="2" PortIndex="176"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:25" NodeType="2" PortIndex="177"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:26" NodeType="2" PortIndex="178"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:27" NodeType="2" PortIndex="179"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:28" NodeType="2" PortIndex="180"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:29" NodeType="2" PortIndex="181"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:30" NodeType="2" PortIndex="182"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:31" NodeType="2" PortIndex="183"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear" NodeType="1" PortIndex="184">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:0" NodeType="2" PortIndex="184"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:1" NodeType="2" PortIndex="185"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:2" NodeType="2" PortIndex="186"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:3" NodeType="2" PortIndex="187"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:4" NodeType="2" PortIndex="188"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:5" NodeType="2" PortIndex="189"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:6" NodeType="2" PortIndex="190"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:7" NodeType="2" PortIndex="191"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:8" NodeType="2" PortIndex="192"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:9" NodeType="2" PortIndex="193"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:10" NodeType="2" PortIndex="194"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:11" NodeType="2" PortIndex="195"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:12" NodeType="2" PortIndex="196"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:13" NodeType="2" PortIndex="197"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:14" NodeType="2" PortIndex="198"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:15" NodeType="2" PortIndex="199"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:16" NodeType="2" PortIndex="200"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:17" NodeType="2" PortIndex="201"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:18" NodeType="2" PortIndex="202"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:19" NodeType="2" PortIndex="203"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:20" NodeType="2" PortIndex="204"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:21" NodeType="2" PortIndex="205"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:22" NodeType="2" PortIndex="206"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:23" NodeType="2" PortIndex="207"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:24" NodeType="2" PortIndex="208"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:25" NodeType="2" PortIndex="209"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:26" NodeType="2" PortIndex="210"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:27" NodeType="2" PortIndex="211"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:28" NodeType="2" PortIndex="212"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:29" NodeType="2" PortIndex="213"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:30" NodeType="2" PortIndex="214"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:31" NodeType="2" PortIndex="215"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o" NodeType="1" PortIndex="216">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:0" NodeType="2" PortIndex="216"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:1" NodeType="2" PortIndex="217"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:2" NodeType="2" PortIndex="218"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:3" NodeType="2" PortIndex="219"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:4" NodeType="2" PortIndex="220"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:5" NodeType="2" PortIndex="221"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:6" NodeType="2" PortIndex="222"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:7" NodeType="2" PortIndex="223"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:8" NodeType="2" PortIndex="224"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:9" NodeType="2" PortIndex="225"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:10" NodeType="2" PortIndex="226"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:11" NodeType="2" PortIndex="227"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:12" NodeType="2" PortIndex="228"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:13" NodeType="2" PortIndex="229"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:14" NodeType="2" PortIndex="230"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:15" NodeType="2" PortIndex="231"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:16" NodeType="2" PortIndex="232"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:17" NodeType="2" PortIndex="233"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:18" NodeType="2" PortIndex="234"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:19" NodeType="2" PortIndex="235"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:20" NodeType="2" PortIndex="236"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:21" NodeType="2" PortIndex="237"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:22" NodeType="2" PortIndex="238"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:23" NodeType="2" PortIndex="239"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:24" NodeType="2" PortIndex="240"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:25" NodeType="2" PortIndex="241"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:26" NodeType="2" PortIndex="242"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:27" NodeType="2" PortIndex="243"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:28" NodeType="2" PortIndex="244"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:29" NodeType="2" PortIndex="245"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:30" NodeType="2" PortIndex="246"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:31" NodeType="2" PortIndex="247"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o" NodeType="1" PortIndex="248">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:0" NodeType="2" PortIndex="248"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:1" NodeType="2" PortIndex="249"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:2" NodeType="2" PortIndex="250"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:3" NodeType="2" PortIndex="251"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:4" NodeType="2" PortIndex="252"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:5" NodeType="2" PortIndex="253"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:6" NodeType="2" PortIndex="254"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:7" NodeType="2" PortIndex="255"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:8" NodeType="2" PortIndex="256"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:9" NodeType="2" PortIndex="257"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:10" NodeType="2" PortIndex="258"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:11" NodeType="2" PortIndex="259"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:12" NodeType="2" PortIndex="260"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:13" NodeType="2" PortIndex="261"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:14" NodeType="2" PortIndex="262"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:15" NodeType="2" PortIndex="263"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:16" NodeType="2" PortIndex="264"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:17" NodeType="2" PortIndex="265"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:18" NodeType="2" PortIndex="266"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:19" NodeType="2" PortIndex="267"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:20" NodeType="2" PortIndex="268"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:21" NodeType="2" PortIndex="269"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:22" NodeType="2" PortIndex="270"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:23" NodeType="2" PortIndex="271"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:24" NodeType="2" PortIndex="272"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:25" NodeType="2" PortIndex="273"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:26" NodeType="2" PortIndex="274"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:27" NodeType="2" PortIndex="275"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:28" NodeType="2" PortIndex="276"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:29" NodeType="2" PortIndex="277"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:30" NodeType="2" PortIndex="278"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:31" NodeType="2" PortIndex="279"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o" NodeType="1" PortIndex="280">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:0" NodeType="2" PortIndex="280"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:1" NodeType="2" PortIndex="281"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:2" NodeType="2" PortIndex="282"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:3" NodeType="2" PortIndex="283"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:4" NodeType="2" PortIndex="284"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:5" NodeType="2" PortIndex="285"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:6" NodeType="2" PortIndex="286"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:7" NodeType="2" PortIndex="287"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:8" NodeType="2" PortIndex="288"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:9" NodeType="2" PortIndex="289"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:10" NodeType="2" PortIndex="290"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:11" NodeType="2" PortIndex="291"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:12" NodeType="2" PortIndex="292"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:13" NodeType="2" PortIndex="293"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:14" NodeType="2" PortIndex="294"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:15" NodeType="2" PortIndex="295"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:16" NodeType="2" PortIndex="296"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:17" NodeType="2" PortIndex="297"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:18" NodeType="2" PortIndex="298"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:19" NodeType="2" PortIndex="299"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:20" NodeType="2" PortIndex="300"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:21" NodeType="2" PortIndex="301"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:22" NodeType="2" PortIndex="302"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:23" NodeType="2" PortIndex="303"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:24" NodeType="2" PortIndex="304"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:25" NodeType="2" PortIndex="305"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:26" NodeType="2" PortIndex="306"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:27" NodeType="2" PortIndex="307"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:28" NodeType="2" PortIndex="308"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:29" NodeType="2" PortIndex="309"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:30" NodeType="2" PortIndex="310"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:31" NodeType="2" PortIndex="311"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rden_i" NodeType="0" PortIndex="312"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i" NodeType="1" PortIndex="313">
+     <BusRadix Radix="2"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:0" NodeType="2" PortIndex="313"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:1" NodeType="2" PortIndex="314"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:2" NodeType="2" PortIndex="315"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:3" NodeType="2" PortIndex="316"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:4" NodeType="2" PortIndex="317"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o" NodeType="1" PortIndex="318">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:0" NodeType="2" PortIndex="318"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:1" NodeType="2" PortIndex="319"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:2" NodeType="2" PortIndex="320"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:3" NodeType="2" PortIndex="321"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:4" NodeType="2" PortIndex="322"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:5" NodeType="2" PortIndex="323"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:6" NodeType="2" PortIndex="324"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:7" NodeType="2" PortIndex="325"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:8" NodeType="2" PortIndex="326"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:9" NodeType="2" PortIndex="327"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:10" NodeType="2" PortIndex="328"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:11" NodeType="2" PortIndex="329"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:12" NodeType="2" PortIndex="330"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:13" NodeType="2" PortIndex="331"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:14" NodeType="2" PortIndex="332"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:15" NodeType="2" PortIndex="333"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:16" NodeType="2" PortIndex="334"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:17" NodeType="2" PortIndex="335"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:18" NodeType="2" PortIndex="336"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:19" NodeType="2" PortIndex="337"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:20" NodeType="2" PortIndex="338"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:21" NodeType="2" PortIndex="339"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:22" NodeType="2" PortIndex="340"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:23" NodeType="2" PortIndex="341"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:24" NodeType="2" PortIndex="342"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:25" NodeType="2" PortIndex="343"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:26" NodeType="2" PortIndex="344"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:27" NodeType="2" PortIndex="345"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:28" NodeType="2" PortIndex="346"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:29" NodeType="2" PortIndex="347"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:30" NodeType="2" PortIndex="348"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:31" NodeType="2" PortIndex="349"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rden_i" NodeType="0" PortIndex="350"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i" NodeType="1" PortIndex="351">
+     <BusRadix Radix="2"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:0" NodeType="2" PortIndex="351"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:1" NodeType="2" PortIndex="352"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:2" NodeType="2" PortIndex="353"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:3" NodeType="2" PortIndex="354"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:4" NodeType="2" PortIndex="355"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o" NodeType="1" PortIndex="356">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:0" NodeType="2" PortIndex="356"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:1" NodeType="2" PortIndex="357"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:2" NodeType="2" PortIndex="358"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:3" NodeType="2" PortIndex="359"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:4" NodeType="2" PortIndex="360"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:5" NodeType="2" PortIndex="361"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:6" NodeType="2" PortIndex="362"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:7" NodeType="2" PortIndex="363"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:8" NodeType="2" PortIndex="364"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:9" NodeType="2" PortIndex="365"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:10" NodeType="2" PortIndex="366"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:11" NodeType="2" PortIndex="367"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:12" NodeType="2" PortIndex="368"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:13" NodeType="2" PortIndex="369"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:14" NodeType="2" PortIndex="370"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:15" NodeType="2" PortIndex="371"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:16" NodeType="2" PortIndex="372"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:17" NodeType="2" PortIndex="373"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:18" NodeType="2" PortIndex="374"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:19" NodeType="2" PortIndex="375"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:20" NodeType="2" PortIndex="376"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:21" NodeType="2" PortIndex="377"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:22" NodeType="2" PortIndex="378"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:23" NodeType="2" PortIndex="379"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:24" NodeType="2" PortIndex="380"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:25" NodeType="2" PortIndex="381"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:26" NodeType="2" PortIndex="382"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:27" NodeType="2" PortIndex="383"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:28" NodeType="2" PortIndex="384"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:29" NodeType="2" PortIndex="385"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:30" NodeType="2" PortIndex="386"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:31" NodeType="2" PortIndex="387"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wren_i" NodeType="0" PortIndex="388"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i" NodeType="1" PortIndex="389">
+     <BusRadix Radix="2"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:0" NodeType="2" PortIndex="389"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:1" NodeType="2" PortIndex="390"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:2" NodeType="2" PortIndex="391"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:3" NodeType="2" PortIndex="392"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:4" NodeType="2" PortIndex="393"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i" NodeType="1" PortIndex="394">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:0" NodeType="2" PortIndex="394"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:1" NodeType="2" PortIndex="395"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:2" NodeType="2" PortIndex="396"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:3" NodeType="2" PortIndex="397"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:4" NodeType="2" PortIndex="398"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:5" NodeType="2" PortIndex="399"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:6" NodeType="2" PortIndex="400"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:7" NodeType="2" PortIndex="401"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:8" NodeType="2" PortIndex="402"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:9" NodeType="2" PortIndex="403"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:10" NodeType="2" PortIndex="404"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:11" NodeType="2" PortIndex="405"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:12" NodeType="2" PortIndex="406"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:13" NodeType="2" PortIndex="407"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:14" NodeType="2" PortIndex="408"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:15" NodeType="2" PortIndex="409"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:16" NodeType="2" PortIndex="410"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:17" NodeType="2" PortIndex="411"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:18" NodeType="2" PortIndex="412"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:19" NodeType="2" PortIndex="413"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:20" NodeType="2" PortIndex="414"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:21" NodeType="2" PortIndex="415"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:22" NodeType="2" PortIndex="416"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:23" NodeType="2" PortIndex="417"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:24" NodeType="2" PortIndex="418"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:25" NodeType="2" PortIndex="419"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:26" NodeType="2" PortIndex="420"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:27" NodeType="2" PortIndex="421"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:28" NodeType="2" PortIndex="422"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:29" NodeType="2" PortIndex="423"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:30" NodeType="2" PortIndex="424"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:31" NodeType="2" PortIndex="425"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wren_i" NodeType="0" PortIndex="426"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i" NodeType="1" PortIndex="427">
+     <BusRadix Radix="2"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:0" NodeType="2" PortIndex="427"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:1" NodeType="2" PortIndex="428"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:2" NodeType="2" PortIndex="429"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:3" NodeType="2" PortIndex="430"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:4" NodeType="2" PortIndex="431"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i" NodeType="1" PortIndex="432">
+     <BusRadix Radix="3"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:0" NodeType="2" PortIndex="432"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:1" NodeType="2" PortIndex="433"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:2" NodeType="2" PortIndex="434"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:3" NodeType="2" PortIndex="435"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:4" NodeType="2" PortIndex="436"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:5" NodeType="2" PortIndex="437"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:6" NodeType="2" PortIndex="438"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:7" NodeType="2" PortIndex="439"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:8" NodeType="2" PortIndex="440"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:9" NodeType="2" PortIndex="441"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:10" NodeType="2" PortIndex="442"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:11" NodeType="2" PortIndex="443"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:12" NodeType="2" PortIndex="444"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:13" NodeType="2" PortIndex="445"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:14" NodeType="2" PortIndex="446"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:15" NodeType="2" PortIndex="447"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:16" NodeType="2" PortIndex="448"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:17" NodeType="2" PortIndex="449"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:18" NodeType="2" PortIndex="450"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:19" NodeType="2" PortIndex="451"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:20" NodeType="2" PortIndex="452"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:21" NodeType="2" PortIndex="453"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:22" NodeType="2" PortIndex="454"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:23" NodeType="2" PortIndex="455"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:24" NodeType="2" PortIndex="456"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:25" NodeType="2" PortIndex="457"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:26" NodeType="2" PortIndex="458"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:27" NodeType="2" PortIndex="459"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:28" NodeType="2" PortIndex="460"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:29" NodeType="2" PortIndex="461"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:30" NodeType="2" PortIndex="462"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:31" NodeType="2" PortIndex="463"/>
+   </TraceSigTreeData>
+   <TriggerUI UserSelect="1" PreSelectType="0" PreSelect="0" UserSelectPos="10"/>
+   <CoreRun Run="true"/>
+   <CoreWndUIData>
+    <ClockFrequency Unit="ns" Frequency="-1.0"/>
+   </CoreWndUIData>
+  </WinUI>
+  <WinUI CoreIndex="1">
+   <TraceSigTreeData>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len" NodeType="1" PortIndex="0">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:0" NodeType="2" PortIndex="0"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:1" NodeType="2" PortIndex="1"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:2" NodeType="2" PortIndex="2"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:3" NodeType="2" PortIndex="3"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:4" NodeType="2" PortIndex="4"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:5" NodeType="2" PortIndex="5"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:6" NodeType="2" PortIndex="6"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:7" NodeType="2" PortIndex="7"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_we" NodeType="0" PortIndex="8"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr" NodeType="1" PortIndex="9">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:0" NodeType="2" PortIndex="9"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:1" NodeType="2" PortIndex="10"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:2" NodeType="2" PortIndex="11"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:3" NodeType="2" PortIndex="12"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:4" NodeType="2" PortIndex="13"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:5" NodeType="2" PortIndex="14"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:6" NodeType="2" PortIndex="15"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:7" NodeType="2" PortIndex="16"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:8" NodeType="2" PortIndex="17"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:9" NodeType="2" PortIndex="18"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:10" NodeType="2" PortIndex="19"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:11" NodeType="2" PortIndex="20"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:12" NodeType="2" PortIndex="21"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:13" NodeType="2" PortIndex="22"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:14" NodeType="2" PortIndex="23"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:15" NodeType="2" PortIndex="24"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:16" NodeType="2" PortIndex="25"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:17" NodeType="2" PortIndex="26"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:18" NodeType="2" PortIndex="27"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:19" NodeType="2" PortIndex="28"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:20" NodeType="2" PortIndex="29"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:21" NodeType="2" PortIndex="30"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:22" NodeType="2" PortIndex="31"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:23" NodeType="2" PortIndex="32"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:24" NodeType="2" PortIndex="33"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:25" NodeType="2" PortIndex="34"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:26" NodeType="2" PortIndex="35"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:27" NodeType="2" PortIndex="36"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:28" NodeType="2" PortIndex="37"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:29" NodeType="2" PortIndex="38"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:30" NodeType="2" PortIndex="39"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:31" NodeType="2" PortIndex="40"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr" NodeType="1" PortIndex="41">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:0" NodeType="2" PortIndex="41"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:1" NodeType="2" PortIndex="42"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:2" NodeType="2" PortIndex="43"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:3" NodeType="2" PortIndex="44"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:4" NodeType="2" PortIndex="45"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:5" NodeType="2" PortIndex="46"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:6" NodeType="2" PortIndex="47"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:7" NodeType="2" PortIndex="48"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:8" NodeType="2" PortIndex="49"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:9" NodeType="2" PortIndex="50"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:10" NodeType="2" PortIndex="51"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:11" NodeType="2" PortIndex="52"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:12" NodeType="2" PortIndex="53"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:13" NodeType="2" PortIndex="54"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:14" NodeType="2" PortIndex="55"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:15" NodeType="2" PortIndex="56"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:16" NodeType="2" PortIndex="57"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:17" NodeType="2" PortIndex="58"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:18" NodeType="2" PortIndex="59"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:19" NodeType="2" PortIndex="60"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:20" NodeType="2" PortIndex="61"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:21" NodeType="2" PortIndex="62"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:22" NodeType="2" PortIndex="63"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:23" NodeType="2" PortIndex="64"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:24" NodeType="2" PortIndex="65"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:25" NodeType="2" PortIndex="66"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_datain_rdy" NodeType="0" PortIndex="67"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask" NodeType="1" PortIndex="68">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:0" NodeType="2" PortIndex="68"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:1" NodeType="2" PortIndex="69"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:2" NodeType="2" PortIndex="70"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:3" NodeType="2" PortIndex="71"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:4" NodeType="2" PortIndex="72"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:5" NodeType="2" PortIndex="73"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:6" NodeType="2" PortIndex="74"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:7" NodeType="2" PortIndex="75"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata" NodeType="1" PortIndex="76">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:0" NodeType="2" PortIndex="76"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:1" NodeType="2" PortIndex="77"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:2" NodeType="2" PortIndex="78"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:3" NodeType="2" PortIndex="79"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:4" NodeType="2" PortIndex="80"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:5" NodeType="2" PortIndex="81"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:6" NodeType="2" PortIndex="82"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:7" NodeType="2" PortIndex="83"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:8" NodeType="2" PortIndex="84"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:9" NodeType="2" PortIndex="85"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:10" NodeType="2" PortIndex="86"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:11" NodeType="2" PortIndex="87"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:12" NodeType="2" PortIndex="88"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:13" NodeType="2" PortIndex="89"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:14" NodeType="2" PortIndex="90"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:15" NodeType="2" PortIndex="91"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:16" NodeType="2" PortIndex="92"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:17" NodeType="2" PortIndex="93"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:18" NodeType="2" PortIndex="94"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:19" NodeType="2" PortIndex="95"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:20" NodeType="2" PortIndex="96"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:21" NodeType="2" PortIndex="97"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:22" NodeType="2" PortIndex="98"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:23" NodeType="2" PortIndex="99"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:24" NodeType="2" PortIndex="100"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:25" NodeType="2" PortIndex="101"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:26" NodeType="2" PortIndex="102"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:27" NodeType="2" PortIndex="103"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:28" NodeType="2" PortIndex="104"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:29" NodeType="2" PortIndex="105"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:30" NodeType="2" PortIndex="106"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:31" NodeType="2" PortIndex="107"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:32" NodeType="2" PortIndex="108"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:33" NodeType="2" PortIndex="109"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:34" NodeType="2" PortIndex="110"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:35" NodeType="2" PortIndex="111"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:36" NodeType="2" PortIndex="112"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:37" NodeType="2" PortIndex="113"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:38" NodeType="2" PortIndex="114"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:39" NodeType="2" PortIndex="115"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:40" NodeType="2" PortIndex="116"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:41" NodeType="2" PortIndex="117"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:42" NodeType="2" PortIndex="118"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:43" NodeType="2" PortIndex="119"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:44" NodeType="2" PortIndex="120"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:45" NodeType="2" PortIndex="121"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:46" NodeType="2" PortIndex="122"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:47" NodeType="2" PortIndex="123"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:48" NodeType="2" PortIndex="124"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:49" NodeType="2" PortIndex="125"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:50" NodeType="2" PortIndex="126"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:51" NodeType="2" PortIndex="127"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:52" NodeType="2" PortIndex="128"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:53" NodeType="2" PortIndex="129"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:54" NodeType="2" PortIndex="130"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:55" NodeType="2" PortIndex="131"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:56" NodeType="2" PortIndex="132"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:57" NodeType="2" PortIndex="133"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:58" NodeType="2" PortIndex="134"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:59" NodeType="2" PortIndex="135"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:60" NodeType="2" PortIndex="136"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:61" NodeType="2" PortIndex="137"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:62" NodeType="2" PortIndex="138"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:63" NodeType="2" PortIndex="139"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_read_data_valid" NodeType="0" PortIndex="140"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata" NodeType="1" PortIndex="141">
+     <BusRadix Radix="0"/>
+     <IsExpanded Expand="false"/>
+    </TraceSignal>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:0" NodeType="2" PortIndex="141"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:1" NodeType="2" PortIndex="142"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:2" NodeType="2" PortIndex="143"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:3" NodeType="2" PortIndex="144"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:4" NodeType="2" PortIndex="145"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:5" NodeType="2" PortIndex="146"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:6" NodeType="2" PortIndex="147"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:7" NodeType="2" PortIndex="148"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:8" NodeType="2" PortIndex="149"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:9" NodeType="2" PortIndex="150"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:10" NodeType="2" PortIndex="151"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:11" NodeType="2" PortIndex="152"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:12" NodeType="2" PortIndex="153"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:13" NodeType="2" PortIndex="154"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:14" NodeType="2" PortIndex="155"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:15" NodeType="2" PortIndex="156"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:16" NodeType="2" PortIndex="157"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:17" NodeType="2" PortIndex="158"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:18" NodeType="2" PortIndex="159"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:19" NodeType="2" PortIndex="160"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:20" NodeType="2" PortIndex="161"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:21" NodeType="2" PortIndex="162"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:22" NodeType="2" PortIndex="163"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:23" NodeType="2" PortIndex="164"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:24" NodeType="2" PortIndex="165"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:25" NodeType="2" PortIndex="166"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:26" NodeType="2" PortIndex="167"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:27" NodeType="2" PortIndex="168"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:28" NodeType="2" PortIndex="169"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:29" NodeType="2" PortIndex="170"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:30" NodeType="2" PortIndex="171"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:31" NodeType="2" PortIndex="172"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:32" NodeType="2" PortIndex="173"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:33" NodeType="2" PortIndex="174"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:34" NodeType="2" PortIndex="175"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:35" NodeType="2" PortIndex="176"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:36" NodeType="2" PortIndex="177"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:37" NodeType="2" PortIndex="178"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:38" NodeType="2" PortIndex="179"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:39" NodeType="2" PortIndex="180"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:40" NodeType="2" PortIndex="181"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:41" NodeType="2" PortIndex="182"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:42" NodeType="2" PortIndex="183"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:43" NodeType="2" PortIndex="184"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:44" NodeType="2" PortIndex="185"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:45" NodeType="2" PortIndex="186"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:46" NodeType="2" PortIndex="187"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:47" NodeType="2" PortIndex="188"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:48" NodeType="2" PortIndex="189"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:49" NodeType="2" PortIndex="190"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:50" NodeType="2" PortIndex="191"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:51" NodeType="2" PortIndex="192"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:52" NodeType="2" PortIndex="193"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:53" NodeType="2" PortIndex="194"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:54" NodeType="2" PortIndex="195"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:55" NodeType="2" PortIndex="196"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:56" NodeType="2" PortIndex="197"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:57" NodeType="2" PortIndex="198"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:58" NodeType="2" PortIndex="199"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:59" NodeType="2" PortIndex="200"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:60" NodeType="2" PortIndex="201"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:61" NodeType="2" PortIndex="202"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:62" NodeType="2" PortIndex="203"/>
+    <TraceSignal IsHidden="false" Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:63" NodeType="2" PortIndex="204"/>
+   </TraceSigTreeData>
+   <TriggerUI UserSelect="0" PreSelectType="0" PreSelect="1" UserSelectPos="0"/>
+   <CoreRun Run="false"/>
+   <CoreWndUIData>
+    <ClockFrequency Unit="ns" Frequency="-1.0"/>
+   </CoreWndUIData>
+  </WinUI>
+ </Device>
+</ispTLA>

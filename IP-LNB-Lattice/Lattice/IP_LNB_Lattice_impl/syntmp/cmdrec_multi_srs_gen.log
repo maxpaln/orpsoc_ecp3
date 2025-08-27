@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.7_x64\synpbase\bin64\syn_nfilter.exe  -link  -top  IP_LNB_Lattice_top  -incremental_debug  -multisrs  E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synwork\SAT_IP_IP_LNB_Lattice_comp.srs  -osyn  E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synwork\SAT_IP_IP_LNB_Lattice_mult.srs  -log  E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synlog\SAT_IP_IP_LNB_Lattice_multi_srs_gen.srr 
+rc:0 success:1 runtime:0
+E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synwork\SAT_IP_IP_LNB_Lattice_comp.srs|i|1458565899|621458
+E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synwork\SAT_IP_IP_LNB_Lattice_mult.srs|o|1458565902|18055
+E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synlog\SAT_IP_IP_LNB_Lattice_multi_srs_gen.srr|o|1458565902|565
+C:\lscc\diamond\3.7_x64\synpbase\bin\syn_nfilter.exe|i|1449716274|3110400
+C:\lscc\diamond\3.7_x64\synpbase\bin64\syn_nfilter.exe|i|1449716476|4182528

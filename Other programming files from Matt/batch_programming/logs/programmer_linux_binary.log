@@ -1,0 +1,33 @@
+			Lattice Semiconductor Corporation.
+			Lattice Programmer Diamond (64-bit) 3.4.1.213  Patch Version(s) 124286 Command Line (Database V3.4.1)
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 7 Service Pack 1
+ 64-bit
+ Intel(R) Core(TM) i7 CPU       Q 840  @ 1.87GHz
+
+
+USB V2.0 detected.
+
+Check configuration setup: Start.
+JTAG Chain Verification. No Errors.
+Check configuration setup: Successful.
+Device1 LFE5U-85F-ES: MX25L6405: SPI Flash Erase,Program,Verify
+File E:/work/customer/triax/1410/30_latest_build/Other programming files from Matt/Bitstreams/Linux_At_Address_0x200000.mcs
+has been modified since last check.Default using the modified file.
+Initializing...
+IDCode Checking...
+Enabling...
+Erasing...
+Disabling...
+Enabling...
+Programming...
+Disabling...
+Verifying...
+Execution time: 02 min : 09 sec
+Operation Done. No Error.
+Elapsed time: 02 min : 09 sec
+Operation: successful.

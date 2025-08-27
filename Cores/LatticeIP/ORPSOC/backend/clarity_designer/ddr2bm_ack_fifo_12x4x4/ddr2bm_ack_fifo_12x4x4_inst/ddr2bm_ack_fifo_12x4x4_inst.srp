@@ -1,0 +1,40 @@
+SCUBA, Version Diamond (64-bit) 3.2.0.134
+Tue Aug 12 15:41:22 2014
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2014 Lattice Semiconductor Corporation,  All rights reserved.
+
+    Issued command   : C:\lscc\diamond\3.2_x64\ispfpga\bin\nt64\scuba.exe -w -n ddr2bm_ack_fifo_12x4x4_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type ebfifo -depth 4 -width 12 -pfu_fifo -reset_rel SYNC -pe -1 -pf -1 -fdc E:/work/customer/triax/1405/12_handover_package/verilog/backend/clarity_designer/ddr2bm_ack_fifo_12x4x4/ddr2bm_ack_fifo_12x4x4_inst/ddr2bm_ack_fifo_12x4x4_inst.fdc 
+    Circuit name     : ddr2bm_ack_fifo_12x4x4_inst
+    Module type      : ebfifo
+    Module Version   : 5.7
+    Ports            : 
+	Inputs       : Data[11:0], WrClock, RdClock, WrEn, RdEn, Reset, RPReset
+	Outputs      : Q[11:0], Empty, Full
+    I/O buffer       : not inserted
+    EDIF output      : ddr2bm_ack_fifo_12x4x4_inst.edn
+    Verilog output   : ddr2bm_ack_fifo_12x4x4_inst.v
+    Verilog template : ddr2bm_ack_fifo_12x4x4_inst_tmpl.v
+    Verilog testbench: tb_ddr2bm_ack_fifo_12x4x4_inst_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : ddr2bm_ack_fifo_12x4x4_inst.srp
+    Element Usage    :
+          CCU2C : 14
+           AND2 : 2
+        FD1P3BX : 2
+        FD1P3DX : 28
+        FD1S3BX : 1
+        FD1S3DX : 13
+            INV : 2
+            OR2 : 1
+       ROM16X1A : 9
+       DPR16X4C : 3
+           XOR2 : 4
+    Estimated Resource Usage:
+            LUT : 44
+           DRAM : 3
+            Reg : 44

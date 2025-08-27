@@ -1,0 +1,25 @@
+#Start recording tcl command: 3/11/2016 10:01:35
+#Project Location: E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice; Project name: SAT_IP
+prj_project open "E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice.ldf"
+prj_run Map -impl IP_LNB_Lattice
+prj_run PAR -impl IP_LNB_Lattice
+prj_strgy set_value -strategy Strategy1 map_timing_driven_node_replication=True
+prj_run PAR -impl IP_LNB_Lattice
+prj_strgy set_value -strategy Strategy1 {par_cmdline_args=-exp parCB=1} par_routing_res_opt=6
+prj_run PAR -impl IP_LNB_Lattice
+prj_dev set -part LFE5U-85F-8BG381C
+prj_dev set -part LFE5UM-85F-6BG381C
+prj_dev set -part LFE5UM-85F-8BG381C
+prj_strgy set_value -strategy Strategy1 par_place_iterator=20
+prj_run PAR -impl IP_LNB_Lattice
+prj_strgy set_value -strategy Strategy1 par_place_iterator_start_pt=3 par_place_iterator=1 par_route_delay_reduction_pass=10
+prj_run PAR -impl IP_LNB_Lattice
+prj_run PAR -impl IP_LNB_Lattice
+prj_run PAR -impl IP_LNB_Lattice
+prj_strgy set_value -strategy Strategy1 par_place_iterator_start_pt=1 par_place_iterator=10 par_route_delay_reduction_pass=0 par_routing_res_opt=0
+prj_run PAR -impl IP_LNB_Lattice
+prj_strgy set_value -strategy Strategy1 par_place_iterator_start_pt=4 par_place_iterator=1 par_route_delay_reduction_pass=6 par_routing_res_opt=6
+prj_run PAR -impl IP_LNB_Lattice
+prj_run Map -impl IP_LNB_Lattice
+prj_run PAR -impl IP_LNB_Lattice
+#Stop recording: 3/11/2016 14:25:33

@@ -1,0 +1,129 @@
+
+mpartrce -p "SAT_IP_IP_LNB_Lattice.p2t" -f "SAT_IP_IP_LNB_Lattice.p3t" -tf "SAT_IP_IP_LNB_Lattice.pt" "SAT_IP_IP_LNB_Lattice_map.ncd" "SAT_IP_IP_LNB_Lattice.ncd"
+
+---- MParTrce Tool ----
+Removing old design directory at request of -rem command line option to this program.
+Running par. Please wait . . .
+Starting job 5_1 on node MATT-XPS15 at Fri May 27 09:52:48 2016
+
+Starting job 5_2 on node MATT-XPS15 at Fri May 27 09:52:49 2016
+
+Starting job 5_3 on node MATT-XPS15 at Fri May 27 09:52:50 2016
+
+Starting job 5_4 on node MATT-XPS15 at Fri May 27 09:52:51 2016
+
+Finished job 5_3 on node MATT-XPS15 at Fri May 27 09:59:54 2016
+
+Finished job 5_1 on node MATT-XPS15 at Fri May 27 09:59:56 2016
+
+Finished job 5_2 on node MATT-XPS15 at Fri May 27 10:00:25 2016
+
+Finished job 5_4 on node MATT-XPS15 at Fri May 27 10:00:26 2016
+
+Exiting par with exit code 0
+Exiting mpartrce with exit code 0
+
+trce -f "SAT_IP_IP_LNB_Lattice.pt" -o "SAT_IP_IP_LNB_Lattice.twr" "SAT_IP_IP_LNB_Lattice.ncd" "SAT_IP_IP_LNB_Lattice.prf"
+trce:  version Diamond (64-bit) 3.7.1.502  Patch Version(s) 126514,
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2016 Lattice Semiconductor Corporation,  All rights reserved.
+
+Loading design for application trce from file sat_ip_ip_lnb_lattice.ncd.
+Design name: IP_LNB_Lattice_top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LFE5UM-85F
+Package:     CABGA381
+Performance: 8
+Loading device for application trce from file 'sa5p85m.nph' in environment: C:/lscc/diamond/3.7_x64/ispfpga.
+Package Status:                     Final          Version 1.41.
+Performance Hardware Data Status:   Final          Version 50.1.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.7.1.502  Patch Version(s) 126514,
+Fri May 27 10:00:32 2016
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2016 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -c -u 0 -gt -sethld -sp 8 -sphld m -o SAT_IP_IP_LNB_Lattice.twr -gui -msgset E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/promote.xml SAT_IP_IP_LNB_Lattice.ncd SAT_IP_IP_LNB_Lattice.prf 
+Design file:     sat_ip_ip_lnb_lattice.ncd
+Preference file: sat_ip_ip_lnb_lattice.prf
+Device,speed:    LFE5UM-85F,8
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+72 potential circuit loops found in timing analysis.
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+BLOCK JTAG PATHS
+--------------------------------------------------------------------------------
+
+
+
+Timing summary (Setup):
+---------------
+
+Timing errors: 32  Score: 2678
+Cumulative negative slack: 2678
+
+Constraints cover 7681816 paths, 95 nets, and 81711 connections (97.84% coverage)
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.7.1.502  Patch Version(s) 126514,
+Fri May 27 10:00:40 2016
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2016 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -c -u 0 -gt -sethld -sp 8 -sphld m -o SAT_IP_IP_LNB_Lattice.twr -gui -msgset E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/promote.xml SAT_IP_IP_LNB_Lattice.ncd SAT_IP_IP_LNB_Lattice.prf 
+Design file:     sat_ip_ip_lnb_lattice.ncd
+Preference file: sat_ip_ip_lnb_lattice.prf
+Device,speed:    LFE5UM-85F,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+72 potential circuit loops found in timing analysis.
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+BLOCK JTAG PATHS
+--------------------------------------------------------------------------------
+
+
+
+Timing summary (Hold):
+---------------
+
+Timing errors: 117  Score: 6620
+Cumulative negative slack: 6620
+
+Constraints cover 7681816 paths, 19 nets, and 81711 connections (97.84% coverage)
+
+
+
+Timing summary (Setup and Hold):
+---------------
+
+Timing errors: 32 (setup), 117 (hold)
+Score: 2678 (setup), 6620 (hold)
+Cumulative negative slack: 9298 (2678+6620)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+Total time: 23 secs 

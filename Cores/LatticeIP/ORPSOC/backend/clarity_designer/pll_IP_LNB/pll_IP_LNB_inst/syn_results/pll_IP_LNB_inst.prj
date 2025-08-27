@@ -1,0 +1,48 @@
+#-- Lattice Semiconductor Corporation Ltd.
+#-- Synplify OEM project file E:/work/customer/triax/1408/18_orpsoc_new_dir_structure/Cores/LatticeIP/ORPSOC/backend/clarity_designer/pll_IP_LNB/pll_IP_LNB_inst/syn_results/pll_IP_LNB_inst.prj
+#-- Written on Wed Oct 01 11:36:20 2014
+
+
+#device options
+set_option -technology ECP5UM
+set_option -part LFE5UM-85F
+set_option -speed_grade 8
+
+#use verilog 2001 standard option
+set_option -vlog_std v2001
+
+#map options
+set_option -frequency 100
+set_option -fanout_limit 50
+set_option -disable_io_insertion true
+set_option -retiming false
+set_option -pipe false
+set_option -pipe false
+set_option -force_gsr false
+
+#simulation options
+set_option -write_verilog true
+set_option -write_vhdl true
+
+#timing analysis options
+
+#automatic place and route (vendor) options
+set_option -write_apr_constraint 1
+
+#-- add_file options
+add_file -verilog -lib work "C:/lscc/diamond/3.2_x64/cae_library/synthesis/verilog/ecp5um.v"
+add_file -verilog -lib work "C:/lscc/diamond/3.2_x64/cae_library/synthesis/verilog/pmi_def.v"
+add_file -verilog -lib work "E:/work/customer/triax/1408/18_orpsoc_new_dir_structure/Cores/LatticeIP/ORPSOC/backend/clarity_designer/pll_IP_LNB/pll_IP_LNB_inst/pll_IP_LNB_inst.v"
+add_file -constraint {"E:/work/customer/triax/1408/18_orpsoc_new_dir_structure/Cores/LatticeIP/ORPSOC/backend/clarity_designer/pll_IP_LNB/pll_IP_LNB_inst/pll_IP_LNB_inst.fdc"}
+
+#-- top module name
+set_option -top_module pll_IP_LNB_inst
+
+#-- set result format/file last
+project -result_file "pll_IP_LNB_inst.edn"
+
+#-- error message log file
+project -log_file pll_IP_LNB_inst.srf
+
+#-- run Synplify with 'arrange VHDL file'
+project -run

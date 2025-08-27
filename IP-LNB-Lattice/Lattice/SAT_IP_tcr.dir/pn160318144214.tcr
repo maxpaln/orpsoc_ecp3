@@ -1,0 +1,6 @@
+#Start recording tcl command: 3/18/2016 14:03:34
+#Project Location: E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice; Project name: SAT_IP
+prj_project open "E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice.ldf"
+prj_run Export -impl IP_LNB_Lattice
+prj_project close
+#Stop recording: 3/18/2016 14:42:14

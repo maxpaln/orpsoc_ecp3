@@ -1,0 +1,1895 @@
+---------------------------------------------------
+Report for cell IP_LNB_Lattice_top
+   Instance path: IP_LNB_Lattice_top
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	   10033.00        100.0
+                                 IOLGC	       3.00        100.0
+                                  LUT4	   11511.00        100.0
+                               DISTRAM	    1656.00        100.0
+                                 IOREG	          3        100.0
+                                 IOBUF	        112        100.0
+                                PFUREG	       6304        100.0
+                                RIPPLE	        836        100.0
+                                   EBR	         36        100.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                               rgmii_0	          1         0.3
+                               rgmii_1	          1         0.3
+                        orpsoc_top_Z16	          1        98.2
+                                hostif	          1         0.4
+---------------------------------------------------
+Report for cell rgmii_0
+   Instance path: IP_LNB_Lattice_top/i_RGMIIB
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      33.00         0.3
+                                  LUT4	       9.00         0.1
+                               DISTRAM	       6.00         0.4
+                                 IOBUF	          9         8.0
+                                PFUREG	         27         0.4
+                                RIPPLE	         15         1.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                            rgmii_tx_0	          1         0.0
+                            rgmii_rx_0	          1         0.0
+                    rgmii_fifo_rx2tx_1	          1         0.3
+---------------------------------------------------
+Report for cell rgmii_fifo_rx2tx_1
+   Instance path: IP_LNB_Lattice_top/i_RGMIIB/i0_rgmii_fifo_rx2tx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      31.50         0.3
+                                  LUT4	       8.00         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         25         0.4
+                                RIPPLE	         15         1.8
+---------------------------------------------------
+Report for cell rgmii_tx_0
+   Instance path: IP_LNB_Lattice_top/i_RGMIIB/i0_rgmii_tx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          5         4.5
+---------------------------------------------------
+Report for cell rgmii_rx_0
+   Instance path: IP_LNB_Lattice_top/i_RGMIIB/i_rgmii_rx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          4         3.6
+---------------------------------------------------
+Report for cell rgmii_1
+   Instance path: IP_LNB_Lattice_top/i_RGMIIA
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      33.00         0.3
+                                  LUT4	       9.00         0.1
+                               DISTRAM	       6.00         0.4
+                                 IOBUF	          9         8.0
+                                PFUREG	         27         0.4
+                                RIPPLE	         15         1.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                              rgmii_tx	          1         0.0
+                    rgmii_fifo_rx2tx_0	          1         0.3
+                              rgmii_rx	          1         0.0
+---------------------------------------------------
+Report for cell rgmii_fifo_rx2tx_0
+   Instance path: IP_LNB_Lattice_top/i_RGMIIA/i0_rgmii_fifo_rx2tx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      31.50         0.3
+                                  LUT4	       8.00         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         25         0.4
+                                RIPPLE	         15         1.8
+---------------------------------------------------
+Report for cell rgmii_tx
+   Instance path: IP_LNB_Lattice_top/i_RGMIIA/i0_rgmii_tx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          5         4.5
+---------------------------------------------------
+Report for cell rgmii_rx
+   Instance path: IP_LNB_Lattice_top/i_RGMIIA/i_rgmii_rx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          4         3.6
+---------------------------------------------------
+Report for cell orpsoc_top_Z16
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    9853.33        98.2
+                                  LUT4	   11208.50        97.4
+                               DISTRAM	    1625.00        98.1
+                                 IOBUF	         43        38.4
+                                PFUREG	       6205        98.4
+                                RIPPLE	        789        94.4
+                                   EBR	         36        100.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                           wb_intercon	          1         4.4
+                              uart_top	          1         3.8
+                               tap_top	          1         0.5
+                       simple_spi_1s_0	          1         0.8
+                         simple_spi_1s	          1         0.8
+                            rom_10s_0s	          1         0.2
+                            mor1kx_Z15	          1        51.6
+lattice_ecp5_ddr3_if_32s_32s_32s_0s_28s_32s	          1        29.6
+            clkgen_TRUE_TRUE_1250_5000	          1         0.5
+                              adbg_top	          1         6.1
+---------------------------------------------------
+Report for cell wb_intercon
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     436.83         4.4
+                                  LUT4	     775.50         6.7
+                                PFUREG	         29         0.5
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+               wb_mux_32s_32s_6s_3s_Z2	          1         0.9
+             wb_mux_32s_32s_6s_3s_Z2_1	          1         1.1
+               wb_mux_32s_32s_2s_1s_Z1	          1         0.2
+           wb_data_resize_32s_32s_8s_0	          1         0.2
+           wb_data_resize_32s_32s_8s_1	          1         0.3
+             wb_data_resize_32s_32s_8s	          1         0.2
+            wb_arbiter_32s_32s_2s_1s_2	          1         0.1
+            wb_arbiter_32s_32s_2s_1s_4	          1         0.5
+              wb_arbiter_32s_32s_3s_2s	          1         0.4
+            wb_arbiter_32s_32s_2s_1s_0	          1         0.2
+            wb_arbiter_32s_32s_2s_1s_1	          1         0.1
+              wb_arbiter_32s_32s_2s_1s	          1         0.1
+---------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_data_resize_spi1
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      26.33         0.3
+                                  LUT4	      52.50         0.5
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_spi1
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      10.33         0.1
+                                  LUT4	      20.00         0.2
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       arbiter_2s_4s_4	          1         0.1
+---------------------------------------------------
+Report for cell arbiter_2s_4s_4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_spi1/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       8.17         0.1
+                                  LUT4	      16.00         0.1
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_data_resize_uart0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      16.50         0.2
+                                  LUT4	      38.00         0.3
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_uart0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      15.83         0.2
+                                  LUT4	      23.00         0.2
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       arbiter_2s_4s_3	          1         0.1
+---------------------------------------------------
+Report for cell arbiter_2s_4s_3
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_uart0/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      13.17         0.1
+                                  LUT4	      17.00         0.1
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_hostif0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      13.67         0.1
+                                  LUT4	      27.00         0.2
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       arbiter_2s_4s_2	          1         0.1
+---------------------------------------------------
+Report for cell arbiter_2s_4s_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_hostif0/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.67         0.1
+                                  LUT4	      23.00         0.2
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_3s_2s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_ddr3A
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      39.17         0.4
+                                  LUT4	      71.00         0.6
+                                PFUREG	          6         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                         arbiter_3s_6s	          1         0.0
+---------------------------------------------------
+Report for cell arbiter_3s_6s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_ddr3A/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       5.00         0.0
+                                  LUT4	      10.00         0.1
+                                PFUREG	          6         0.1
+---------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_data_resize_spi0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      22.50         0.2
+                                  LUT4	      50.00         0.4
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_spi0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      14.50         0.1
+                                  LUT4	      19.00         0.2
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       arbiter_2s_4s_1	          1         0.1
+---------------------------------------------------
+Report for cell arbiter_2s_4s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_spi0/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      12.33         0.1
+                                  LUT4	      15.00         0.1
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_ddr3B
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      55.17         0.5
+                                  LUT4	      77.50         0.7
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                         arbiter_2s_4s	          1         0.5
+---------------------------------------------------
+Report for cell arbiter_2s_4s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_arbiter_ddr3B/arbiter0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      51.83         0.5
+                                  LUT4	      72.00         0.6
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell wb_mux_32s_32s_6s_3s_Z2_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_mux_dbg
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     115.00         1.1
+                                  LUT4	     176.00         1.5
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell wb_mux_32s_32s_6s_3s_Z2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_mux_or1k_d
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      91.17         0.9
+                                  LUT4	     176.50         1.5
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell wb_mux_32s_32s_2s_1s_Z1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/wb_intercon0/wb_mux_or1k_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      16.67         0.2
+                                  LUT4	      45.00         0.4
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell adbg_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     609.00         6.1
+                                  LUT4	     737.00         6.4
+                                PFUREG	        646        10.2
+                                RIPPLE	         73         8.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                        adbg_wb_module	          1         3.2
+                      adbg_or1k_module	          1         1.8
+                       adbg_jsp_module	          1         0.8
+---------------------------------------------------
+Report for cell adbg_jsp_module
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      76.00         0.8
+                                  LUT4	     103.00         0.9
+                                PFUREG	         86         1.4
+                                RIPPLE	          3         0.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                          adbg_jsp_biu	          1         0.4
+---------------------------------------------------
+Report for cell adbg_jsp_biu
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.67         0.4
+                                  LUT4	      43.00         0.4
+                                PFUREG	         55         0.9
+                                RIPPLE	          3         0.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                               syncreg	          1         0.1
+                             syncreg_0	          1         0.1
+                            syncflop_0	          1         0.0
+                          syncflop_0_0	          1         0.0
+                            bytefifo_1	          1         0.0
+                            bytefifo_0	          1         0.1
+---------------------------------------------------
+Report for cell bytefifo_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/rd_fifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       5.83         0.1
+                                  LUT4	       5.50         0.0
+                                PFUREG	          4         0.1
+                                RIPPLE	          3         0.4
+---------------------------------------------------
+Report for cell bytefifo_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/wr_fifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.25         0.0
+                                  LUT4	       7.00         0.1
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell syncreg_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/bytesavail_syncreg
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.50         0.1
+                                  LUT4	       9.00         0.1
+                                PFUREG	         17         0.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                          syncflop_0_2	          1         0.0
+                            syncflop_1	          1         0.0
+---------------------------------------------------
+Report for cell syncflop_0_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/bytesavail_syncreg/ack_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.33         0.0
+                                  LUT4	       2.00         0.0
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell syncflop_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/bytesavail_syncreg/strobe_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.00         0.0
+                                  LUT4	       1.00         0.0
+                                PFUREG	          3         0.0
+---------------------------------------------------
+Report for cell syncreg
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/freespace_syncreg
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.75         0.1
+                                  LUT4	      11.00         0.1
+                                PFUREG	         17         0.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                          syncflop_0_1	          1         0.0
+                              syncflop	          1         0.0
+---------------------------------------------------
+Report for cell syncflop_0_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/freespace_syncreg/ack_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.33         0.0
+                                  LUT4	       2.00         0.0
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell syncflop
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/freespace_syncreg/strobe_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.00         0.0
+                                  LUT4	       1.00         0.0
+                                PFUREG	          3         0.0
+---------------------------------------------------
+Report for cell syncflop_0_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/ren_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.17         0.0
+                                  LUT4	       1.50         0.0
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell syncflop_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_jsp/jsp_biu_i/wen_sff
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.33         0.0
+                                  LUT4	       2.00         0.0
+                                PFUREG	          4         0.1
+---------------------------------------------------
+Report for cell adbg_or1k_module
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_cpu_or1k
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     183.00         1.8
+                                  LUT4	     192.00         1.7
+                                PFUREG	        220         3.5
+                                RIPPLE	         31         3.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                         adbg_or1k_biu	          1         0.5
+                  adbg_or1k_status_reg	          1         0.1
+                          adbg_crc32_0	          1         0.2
+---------------------------------------------------
+Report for cell adbg_crc32_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_cpu_or1k/or1k_crc_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      19.33         0.2
+                                  LUT4	      38.00         0.3
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell adbg_or1k_biu
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_cpu_or1k/or1k_biu_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      50.33         0.5
+                                  LUT4	      11.00         0.1
+                                PFUREG	         90         1.4
+---------------------------------------------------
+Report for cell adbg_or1k_status_reg
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_cpu_or1k/or1k_statusreg_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       7.67         0.1
+                                  LUT4	       6.00         0.1
+                                PFUREG	          9         0.1
+---------------------------------------------------
+Report for cell adbg_wb_module
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_wb
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     322.67         3.2
+                                  LUT4	     442.00         3.8
+                                PFUREG	        285         4.5
+                                RIPPLE	         39         4.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                           adbg_wb_biu	          1         0.8
+                            adbg_crc32	          1         0.2
+---------------------------------------------------
+Report for cell adbg_crc32
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_wb/wb_crc_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      19.67         0.2
+                                  LUT4	      38.00         0.3
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell adbg_wb_biu
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.dbg_if0/i_dbg_wb/wb_biu_i
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      85.17         0.8
+                                  LUT4	     126.00         1.1
+                                PFUREG	        112         1.8
+---------------------------------------------------
+Report for cell tap_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/jtag_dbg_if.jtag_tap0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      49.50         0.5
+                                  LUT4	      38.00         0.3
+                                PFUREG	         68         1.1
+---------------------------------------------------
+Report for cell simple_spi_1s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/nand_spi.spi1
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      81.17         0.8
+                                  LUT4	     102.50         0.9
+                               DISTRAM	      12.00         0.7
+                                PFUREG	         67         1.1
+                                RIPPLE	          6         0.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                            fifo4_8s_1	          1         0.1
+                            fifo4_8s_2	          1         0.1
+---------------------------------------------------
+Report for cell fifo4_8s_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/nand_spi.spi1/wfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      12.33         0.1
+                                  LUT4	      13.00         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	          5         0.1
+---------------------------------------------------
+Report for cell fifo4_8s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/nand_spi.spi1/rfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      12.00         0.1
+                                  LUT4	      10.00         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	          5         0.1
+---------------------------------------------------
+Report for cell simple_spi_1s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/spi0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      79.83         0.8
+                                  LUT4	     101.00         0.9
+                               DISTRAM	      12.00         0.7
+                                PFUREG	         67         1.1
+                                RIPPLE	          6         0.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                              fifo4_8s	          1         0.1
+                            fifo4_8s_0	          1         0.1
+---------------------------------------------------
+Report for cell fifo4_8s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/spi0/wfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.50         0.1
+                                  LUT4	      10.50         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	          5         0.1
+---------------------------------------------------
+Report for cell fifo4_8s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/spi0/rfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.50         0.1
+                                  LUT4	      10.00         0.1
+                               DISTRAM	       6.00         0.4
+                                PFUREG	          5         0.1
+---------------------------------------------------
+Report for cell uart_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     378.33         3.8
+                                  LUT4	     479.00         4.2
+                               DISTRAM	      12.00         0.7
+                                PFUREG	        303         4.8
+                                RIPPLE	         38         4.5
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                               uart_wb	          1         0.1
+                             uart_regs	          1         3.7
+---------------------------------------------------
+Report for cell uart_regs
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     368.17         3.7
+                                  LUT4	     473.00         4.1
+                               DISTRAM	      12.00         0.7
+                                PFUREG	        277         4.4
+                                RIPPLE	         38         4.5
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                      uart_transmitter	          1         0.6
+               uart_sync_flops_1s_1s_1	          1         0.0
+                         uart_receiver	          1         1.5
+---------------------------------------------------
+Report for cell uart_receiver
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/receiver
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     152.67         1.5
+                                  LUT4	     199.00         1.7
+                               DISTRAM	       6.00         0.4
+                                PFUREG	        123         2.0
+                                RIPPLE	         14         1.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+              uart_rfifo_11s_16s_4s_5s	          1         0.8
+---------------------------------------------------
+Report for cell uart_rfifo_11s_16s_4s_5s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/receiver/fifo_rx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      82.67         0.8
+                                  LUT4	      93.00         0.8
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         62         1.0
+                                RIPPLE	          3         0.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                   raminfr_4s_8s_16s_0	          1         0.1
+---------------------------------------------------
+Report for cell raminfr_4s_8s_16s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/receiver/fifo_rx/rfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       6.00         0.1
+                               DISTRAM	       6.00         0.4
+---------------------------------------------------
+Report for cell uart_sync_flops_1s_1s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/i_uart_sync_flops
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.00         0.0
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell uart_transmitter
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/transmitter
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      62.00         0.6
+                                  LUT4	      85.00         0.7
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         38         0.6
+                                RIPPLE	          6         0.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                            uart_tfifo	          1         0.2
+---------------------------------------------------
+Report for cell uart_tfifo
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/transmitter/fifo_tx
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      21.50         0.2
+                                  LUT4	      22.00         0.2
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         13         0.2
+                                RIPPLE	          3         0.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                     raminfr_4s_8s_16s	          1         0.1
+---------------------------------------------------
+Report for cell raminfr_4s_8s_16s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/regs/transmitter/fifo_tx/tfifo
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       5.50         0.1
+                               DISTRAM	       6.00         0.4
+---------------------------------------------------
+Report for cell uart_wb
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/uart16550_0/wb_interface
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      10.17         0.1
+                                  LUT4	       6.00         0.1
+                                PFUREG	         26         0.4
+---------------------------------------------------
+Report for cell rom_10s_0s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/rom0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      17.67         0.2
+                                  LUT4	       2.00         0.0
+                                PFUREG	         34         0.5
+                                   EBR	          1         2.8
+---------------------------------------------------
+Report for cell lattice_ecp5_ddr3_if_32s_32s_32s_0s_28s_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    2972.17        29.6
+                                  LUT4	    3247.00        28.2
+                               DISTRAM	     261.00        15.8
+                                 IOBUF	         43        38.4
+                                PFUREG	       2826        44.8
+                                RIPPLE	        346        41.4
+                                   EBR	          7        19.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                        wb_to_ddr3_Z18	          1        10.4
+         ddr3_controller_wb_compatible	          1        16.7
+                        bm_ddr3_if_Z17	          1         2.5
+---------------------------------------------------
+Report for cell ddr3_controller_wb_compatible
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1670.50        16.7
+                                  LUT4	    2122.00        18.4
+                               DISTRAM	      11.00         0.7
+                                 IOBUF	         43        38.4
+                                PFUREG	       1684        26.7
+                                RIPPLE	         91        10.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+      ddr3_sdram_mem_top_ddr3_mem_ctrl	          1        16.7
+---------------------------------------------------
+Report for cell ddr3_sdram_mem_top_ddr3_mem_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1670.50        16.7
+                                  LUT4	    2122.00        18.4
+                               DISTRAM	      11.00         0.7
+                                 IOBUF	         43        38.4
+                                PFUREG	       1684        26.7
+                                RIPPLE	         91        10.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                ddr_clks_ddr3_mem_ctrl	          1         0.4
+                         ddr3_mem_ctrl	          1        16.2
+---------------------------------------------------
+Report for cell ddr_clks_ddr3_mem_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      43.33         0.4
+                                  LUT4	      65.50         0.6
+                                PFUREG	         28         0.4
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+          pmi_pll_fp0O50E52332peb87d4e	          1         0.0
+                mem_sync_ddr3_mem_ctrl	          1         0.2
+              ddrdll_upd_ddr3_mem_ctrl	          1         0.2
+---------------------------------------------------
+Report for cell ddrdll_upd_ddr3_mem_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/U1_dll_upd
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      15.50         0.2
+                                  LUT4	      20.00         0.2
+                                PFUREG	         13         0.2
+---------------------------------------------------
+Report for cell mem_sync_ddr3_mem_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/U1_mem_sync
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      24.67         0.2
+                                  LUT4	      41.00         0.4
+                                PFUREG	         14         0.2
+---------------------------------------------------
+Report for cell pmi_pll_fp0O50E52332peb87d4e
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/pmi_pll
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.00         0.0
+                                  LUT4	       1.00         0.0
+---------------------------------------------------
+Report for cell ddr3_mem_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1625.17        16.2
+                                  LUT4	    2054.50        17.8
+                               DISTRAM	      11.00         0.7
+                                 IOBUF	         43        38.4
+                                PFUREG	       1656        26.3
+                                RIPPLE	         91        10.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                        ddr3_sdram_phy	          1         5.6
+                    ddr3_mem_ctrl_core	          1        10.6
+---------------------------------------------------
+Report for cell ddr3_mem_ctrl_core
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1067.00        10.6
+                                  LUT4	    1370.00        11.9
+                               DISTRAM	      11.00         0.7
+                                PFUREG	        917        14.5
+                                RIPPLE	         69         8.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       ddr3_sdram_core	          1        10.6
+---------------------------------------------------
+Report for cell ddr3_sdram_core
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1067.00        10.6
+                                  LUT4	    1370.00        11.9
+                               DISTRAM	      11.00         0.7
+                                PFUREG	        917        14.5
+                                RIPPLE	         69         8.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                                   odt	          1         0.0
+                         intfc_cdl_cal	          1         0.3
+                                   cdl	          1         2.9
+                                   cal	          1         7.4
+---------------------------------------------------
+Report for cell odt
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/odt_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.00         0.0
+                                  LUT4	       4.00         0.0
+                                PFUREG	          3         0.0
+---------------------------------------------------
+Report for cell cdl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cdl_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     288.83         2.9
+                                  LUT4	     256.00         2.2
+                               DISTRAM	      11.00         0.7
+                                PFUREG	        334         5.3
+                                RIPPLE	         18         2.2
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                          row_addr_tab	          1         0.1
+---------------------------------------------------
+Report for cell row_addr_tab
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cdl_0/U1_row_addr_tab
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       8.00         0.1
+                                  LUT4	       2.00         0.0
+                               DISTRAM	      11.00         0.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+pmi_distributed_dpramEbnonen13664pb769e9c	          1         0.1
+---------------------------------------------------
+Report for cell pmi_distributed_dpramEbnonen13664pb769e9c
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cdl_0/U1_row_addr_tab/pmi_distributed_dpram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       6.50         0.1
+                               DISTRAM	      11.00         0.7
+---------------------------------------------------
+Report for cell cal
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     747.17         7.4
+                                  LUT4	    1075.00         9.3
+                                PFUREG	        554         8.8
+                                RIPPLE	         51         6.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                        spcial_cmd_top	          1         2.0
+                             main_ctrl	          1         0.2
+                                 dpath	          1         1.0
+                        cmd_truth_tble	          1         0.8
+                          cmd_flow_top	          1         3.4
+---------------------------------------------------
+Report for cell dpath
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/dpath_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     103.08         1.0
+                                  LUT4	     113.00         1.0
+                                PFUREG	        114         1.8
+---------------------------------------------------
+Report for cell cmd_truth_tble
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/cmd_truth_tble_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      80.00         0.8
+                                  LUT4	     108.50         0.9
+                                PFUREG	         51         0.8
+                                RIPPLE	          5         0.6
+---------------------------------------------------
+Report for cell cmd_flow_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/cmd_flow_top_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     339.33         3.4
+                                  LUT4	     532.50         4.6
+                                PFUREG	        235         3.7
+                                RIPPLE	         23         2.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                        flow_ctrl_tmrs	          1         1.4
+                         cmd_flow_ctrl	          1         0.8
+                           cmd_intrfce	          1         1.2
+---------------------------------------------------
+Report for cell cmd_intrfce
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/cmd_flow_top_0/cmd_intrfce_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     116.33         1.2
+                                  LUT4	     201.00         1.7
+                                PFUREG	         75         1.2
+---------------------------------------------------
+Report for cell flow_ctrl_tmrs
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/cmd_flow_top_0/flow_ctrl_tmrs_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     139.00         1.4
+                                  LUT4	     193.50         1.7
+                                PFUREG	        126         2.0
+                                RIPPLE	         23         2.8
+---------------------------------------------------
+Report for cell cmd_flow_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/cmd_flow_top_0/cmd_flow_ctrl_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      84.00         0.8
+                                  LUT4	     138.00         1.2
+                                PFUREG	         34         0.5
+---------------------------------------------------
+Report for cell spcial_cmd_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/spcial_cmd_top_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     204.75         2.0
+                                  LUT4	     290.00         2.5
+                                PFUREG	        142         2.3
+                                RIPPLE	         23         2.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                      spcial_ctrl_tmrs	          1         0.5
+                        spcial_intrfce	          1         0.8
+                       spcial_cmd_ctrl	          1         0.8
+---------------------------------------------------
+Report for cell spcial_intrfce
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/spcial_cmd_top_0/spcial_intrfce_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      75.50         0.8
+                                  LUT4	     137.00         1.2
+                                PFUREG	         29         0.5
+---------------------------------------------------
+Report for cell spcial_ctrl_tmrs
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/spcial_cmd_top_0/spcial_ctrl_tmrs_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      53.58         0.5
+                                  LUT4	      46.00         0.4
+                                PFUREG	         55         0.9
+                                RIPPLE	         23         2.8
+---------------------------------------------------
+Report for cell spcial_cmd_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/spcial_cmd_top_0/spcial_cmd_ctrl_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      75.67         0.8
+                                  LUT4	     107.00         0.9
+                                PFUREG	         58         0.9
+---------------------------------------------------
+Report for cell main_ctrl
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/cal_0/main_ctrl_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      18.67         0.2
+                                  LUT4	      30.00         0.3
+                                PFUREG	         11         0.2
+---------------------------------------------------
+Report for cell intfc_cdl_cal
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/U1_LSC_IP_ddr_core/intfc_cdl_cal_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      27.00         0.3
+                                  LUT4	      35.00         0.3
+                                PFUREG	         25         0.4
+---------------------------------------------------
+Report for cell ddr3_sdram_phy
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     557.17         5.6
+                                  LUT4	     683.50         5.9
+                                 IOBUF	         43        38.4
+                                PFUREG	        739        11.7
+                                RIPPLE	         22         2.6
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                               wr_path	          1         0.4
+                         read_training	          1         1.3
+                       rd_data_match_1	          1         0.1
+                         rd_data_match	          1         0.1
+                    phy_cmd_truth_tble	          1         0.3
+                              init_top	          1         0.7
+                            gen_data_0	          1         0.3
+                              gen_data	          1         0.4
+                          ddr3_data_io	          1         0.0
+                           ddr3_dqs_io	          1         0.1
+                            ddr3_dm_io	          1         0.0
+                          addr_cmd_blk	          1         0.3
+---------------------------------------------------
+Report for cell addr_cmd_blk
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_addr_cmd_blk
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      34.42         0.3
+                                  LUT4	      24.00         0.2
+                                PFUREG	         63         1.0
+---------------------------------------------------
+Report for cell wr_path
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_wr_path
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.00         0.4
+                                  LUT4	      77.00         0.7
+                                PFUREG	         80         1.3
+---------------------------------------------------
+Report for cell gen_data_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/u2[1].gen_data
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      34.25         0.3
+                                  LUT4	      34.00         0.3
+                                PFUREG	         66         1.0
+---------------------------------------------------
+Report for cell gen_data
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/u2[0].gen_data
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      38.58         0.4
+                                  LUT4	      38.50         0.3
+                                PFUREG	         69         1.1
+---------------------------------------------------
+Report for cell ddr3_dqs_io
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_dqs_io
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      11.00         0.1
+                                  LUT4	       8.00         0.1
+                                 IOBUF	          2         1.8
+                                PFUREG	          4         0.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                              bidi_dqs	          1         0.0
+                            bidi_dqs_1	          1         0.0
+---------------------------------------------------
+Report for cell bidi_dqs_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_dqs_io/u[1].bidi_dqs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       5.00         0.0
+                                  LUT4	       4.00         0.0
+                                 IOBUF	          1         0.9
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell bidi_dqs
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_dqs_io/u[0].bidi_dqs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       5.00         0.0
+                                  LUT4	       4.00         0.0
+                                 IOBUF	          1         0.9
+                                PFUREG	          1         0.0
+---------------------------------------------------
+Report for cell ddr3_dm_io
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_dm_io
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          2         1.8
+---------------------------------------------------
+Report for cell ddr3_data_io
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	         16        14.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                           bidi_cell_5	          1         0.0
+                           bidi_cell_8	          1         0.0
+                           bidi_cell_9	          1         0.0
+                           bidi_cell_7	          1         0.0
+                           bidi_cell_6	          1         0.0
+                          bidi_cell_11	          1         0.0
+                           bidi_cell_2	          1         0.0
+                           bidi_cell_3	          1         0.0
+                           bidi_cell_4	          1         0.0
+                          bidi_cell_13	          1         0.0
+                          bidi_cell_14	          1         0.0
+                          bidi_cell_12	          1         0.0
+                           bidi_cell_1	          1         0.0
+                          bidi_cell_10	          1         0.0
+                             bidi_cell	          1         0.0
+                           bidi_cell_0	          1         0.0
+---------------------------------------------------
+Report for cell bidi_cell_14
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[10].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_13
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[4].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_12
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[11].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_11
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[3].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_10
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[7].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_9
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[5].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_8
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[13].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_7
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[15].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_6
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[14].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_5
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[9].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[1].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_3
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[8].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[12].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[0].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[2].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell bidi_cell
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/U1_ddr3_data_io/u[6].bidi_cell
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                 IOBUF	          1         0.9
+---------------------------------------------------
+Report for cell phy_cmd_truth_tble
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/phy_cmd_truth_tble_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      33.58         0.3
+                                  LUT4	      69.00         0.6
+                                PFUREG	         15         0.2
+---------------------------------------------------
+Report for cell init_top
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/init_top_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      73.00         0.7
+                                  LUT4	      89.00         0.8
+                                PFUREG	         71         1.1
+                                RIPPLE	         13         1.6
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                             init_tmrs	          1         0.3
+                              init_fsm	          1         0.4
+---------------------------------------------------
+Report for cell init_tmrs
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/init_top_0/init_tmrs_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      31.50         0.3
+                                  LUT4	      33.00         0.3
+                                PFUREG	         39         0.6
+                                RIPPLE	         13         1.6
+---------------------------------------------------
+Report for cell init_fsm
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/init_top_0/init_fsm_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      41.50         0.4
+                                  LUT4	      56.00         0.5
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell rd_data_match_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/u4[0].rd_data_match
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       9.00         0.1
+                                  LUT4	      14.00         0.1
+                                PFUREG	          2         0.0
+---------------------------------------------------
+Report for cell rd_data_match
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/u4[1].rd_data_match
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       8.00         0.1
+                                  LUT4	      13.00         0.1
+                                PFUREG	          2         0.0
+---------------------------------------------------
+Report for cell read_training
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/read_training_0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     127.00         1.3
+                                  LUT4	     235.00         2.0
+                                PFUREG	         84         1.3
+                                RIPPLE	          9         1.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                      store_rdclksel_0	          1         0.1
+                        store_rdclksel	          1         0.1
+---------------------------------------------------
+Report for cell store_rdclksel_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/read_training_0/genblk1.u1[1].store_rdclksel
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       6.17         0.1
+                                  LUT4	       7.00         0.1
+                                PFUREG	         12         0.2
+---------------------------------------------------
+Report for cell store_rdclksel
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_phy/read_training_0/genblk1.u1[0].store_rdclksel
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      10.00         0.1
+                                  LUT4	      11.00         0.1
+                                PFUREG	         12         0.2
+---------------------------------------------------
+Report for cell wb_to_ddr3_Z18
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1046.17        10.4
+                                  LUT4	     992.50         8.6
+                               DISTRAM	     216.00        13.0
+                                PFUREG	        896        14.2
+                                RIPPLE	        162        19.4
+                                   EBR	          5        13.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+               ddr3_wb_dpram_no_72x256	          1         0.0
+            ddr2bm_data_fifo_256x64x32	          1         0.8
+                ddr2bm_ack_fifo_12x4x4	          1         0.3
+                    buf2ddr_fifo_64x72	          1         3.6
+---------------------------------------------------
+Report for cell ddr2bm_ack_fifo_12x4x4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2bm_ack_fifo_12x4x4
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      31.50         0.3
+                                  LUT4	      14.00         0.1
+                                PFUREG	         28         0.4
+                                RIPPLE	         14         1.7
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+           ddr2bm_ack_fifo_12x4x4_inst	          1         0.3
+---------------------------------------------------
+Report for cell ddr2bm_ack_fifo_12x4x4_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr2bm_ack_fifo_12x4x4/ddr2bm_ack_fifo_12x4x4_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      31.50         0.3
+                                  LUT4	      14.00         0.1
+                                PFUREG	         28         0.4
+                                RIPPLE	         14         1.7
+---------------------------------------------------
+Report for cell ddr2bm_data_fifo_256x64x32
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/genblk1.ddr2bm_data_fifo_256x64x32
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      76.67         0.8
+                                  LUT4	      39.50         0.3
+                                PFUREG	         94         1.5
+                                RIPPLE	         26         3.1
+                                   EBR	          1         2.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+       ddr2bm_data_fifo_256x64x32_inst	          1         0.8
+---------------------------------------------------
+Report for cell ddr2bm_data_fifo_256x64x32_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/genblk1.ddr2bm_data_fifo_256x64x32/ddr2bm_data_fifo_256x64x32_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      76.67         0.8
+                                  LUT4	      39.50         0.3
+                                PFUREG	         94         1.5
+                                RIPPLE	         26         3.1
+                                   EBR	          1         2.8
+---------------------------------------------------
+Report for cell buf2ddr_fifo_64x72
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/buf2ddr_fifo_64x72
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     356.25         3.6
+                                  LUT4	     154.50         1.3
+                               DISTRAM	     216.00        13.0
+                                PFUREG	        165         2.6
+                                RIPPLE	         25         3.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+               buf2ddr_fifo_64x72_inst	          1         3.6
+---------------------------------------------------
+Report for cell buf2ddr_fifo_64x72_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/buf2ddr_fifo_64x72/buf2ddr_fifo_64x72_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     356.25         3.6
+                                  LUT4	     154.50         1.3
+                               DISTRAM	     216.00        13.0
+                                PFUREG	        165         2.6
+                                RIPPLE	         25         3.0
+---------------------------------------------------
+Report for cell ddr3_wb_dpram_no_72x256
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wb_dpram_no_72x256
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                   EBR	          4        11.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+          ddr3_wb_dpram_no_72x256_inst	          1         0.0
+---------------------------------------------------
+Report for cell ddr3_wb_dpram_no_72x256_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wb_dpram_no_72x256/ddr3_wb_dpram_no_72x256_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                   EBR	          4        11.1
+---------------------------------------------------
+Report for cell bm_ddr3_if_Z17
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     255.50         2.5
+                                  LUT4	     132.50         1.2
+                               DISTRAM	      34.00         2.1
+                                PFUREG	        246         3.9
+                                RIPPLE	         93        11.1
+                                   EBR	          2         5.6
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+               bm_read_inst_fifo_8x4x4	          1         0.4
+               bm2ddr_inst_fifo_41x4x4	          1         0.7
+            bm2ddr_data_fifo_512x36x72	          1         0.8
+---------------------------------------------------
+Report for cell bm2ddr_inst_fifo_41x4x4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/bm2ddr_inst_fifo_41x4x4
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      70.00         0.7
+                                  LUT4	      16.00         0.1
+                               DISTRAM	      28.00         1.7
+                                PFUREG	         69         1.1
+                                RIPPLE	         21         2.5
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+          bm2ddr_inst_fifo_41x4x4_inst	          1         0.7
+---------------------------------------------------
+Report for cell bm2ddr_inst_fifo_41x4x4_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/bm2ddr_inst_fifo_41x4x4/bm2ddr_inst_fifo_41x4x4_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      70.00         0.7
+                                  LUT4	      16.00         0.1
+                               DISTRAM	      28.00         1.7
+                                PFUREG	         69         1.1
+                                RIPPLE	         21         2.5
+---------------------------------------------------
+Report for cell bm2ddr_data_fifo_512x36x72
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/genblk1.bm2ddr_data_fifo_512x36x72
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      83.50         0.8
+                                  LUT4	      40.50         0.4
+                                PFUREG	        104         1.6
+                                RIPPLE	         32         3.8
+                                   EBR	          2         5.6
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+       bm2ddr_data_fifo_512x36x72_inst	          1         0.8
+---------------------------------------------------
+Report for cell bm2ddr_data_fifo_512x36x72_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/genblk1.bm2ddr_data_fifo_512x36x72/bm2ddr_data_fifo_512x36x72_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      83.50         0.8
+                                  LUT4	      40.50         0.4
+                                PFUREG	        104         1.6
+                                RIPPLE	         32         3.8
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell bm_read_inst_fifo_8x4x4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/bm_read_inst_fifo_8x4x4
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      39.00         0.4
+                                  LUT4	      22.00         0.2
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         18         0.3
+                                RIPPLE	         19         2.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+          bm_read_inst_fifo_8x4x4_inst	          1         0.4
+---------------------------------------------------
+Report for cell bm_read_inst_fifo_8x4x4_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/bm_ddr3_if/bm_read_inst_fifo_8x4x4/bm_read_inst_fifo_8x4x4_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      39.00         0.4
+                                  LUT4	      22.00         0.2
+                               DISTRAM	       6.00         0.4
+                                PFUREG	         18         0.3
+                                RIPPLE	         19         2.3
+---------------------------------------------------
+Report for cell mor1kx_Z15
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    5175.17        51.6
+                                  LUT4	    5694.50        49.5
+                               DISTRAM	    1328.00        80.2
+                                PFUREG	       2097        33.3
+                                RIPPLE	        286        34.2
+                                   EBR	         28        77.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                         mor1kx_cpu_Z3	          1        51.6
+---------------------------------------------------
+Report for cell mor1kx_cpu_Z3
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    5175.17        51.6
+                                  LUT4	    5694.50        49.5
+                               DISTRAM	    1328.00        80.2
+                                PFUREG	       2097        33.3
+                                RIPPLE	        286        34.2
+                                   EBR	         28        77.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+             mor1kx_cpu_cappuccino_Z14	          1        51.6
+---------------------------------------------------
+Report for cell mor1kx_cpu_cappuccino_Z14
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    5175.17        51.6
+                                  LUT4	    5694.50        49.5
+                               DISTRAM	    1328.00        80.2
+                                PFUREG	       2097        33.3
+                                RIPPLE	        286        34.2
+                                   EBR	         28        77.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+          mor1kx_wb_mux_cappuccino_32s	          1         0.3
+mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s	          1         5.0
+              mor1kx_lsu_cappuccino_Z9	          1        23.3
+            mor1kx_fetch_cappuccino_Z4	          1         5.6
+mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11	          1         0.9
+                 mor1kx_execute_alu_Z8	          1         5.3
+mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7	          1         1.5
+                      mor1kx_decode_Z6	          1         0.5
+            mor1kx_ctrl_cappuccino_Z13	          1         9.1
+          mor1kx_branch_prediction_32s	          1         0.0
+---------------------------------------------------
+Report for cell mor1kx_ctrl_cappuccino_Z13
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     914.00         9.1
+                                  LUT4	    1271.00        11.0
+                                PFUREG	        502         8.0
+                                RIPPLE	         57         6.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                      mor1kx_ticktimer	          1         3.0
+           mor1kx_pic_LATCHED_LEVEL_0s	          1         3.4
+---------------------------------------------------
+Report for cell mor1kx_ticktimer
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/tt.mor1kx_ticktimer
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     302.67         3.0
+                                  LUT4	     456.67         4.0
+                                PFUREG	         64         1.0
+                                RIPPLE	         25         3.0
+---------------------------------------------------
+Report for cell mor1kx_pic_LATCHED_LEVEL_0s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/pic.mor1kx_pic
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     341.92         3.4
+                                  LUT4	     582.33         5.1
+                                PFUREG	         64         1.0
+---------------------------------------------------
+Report for cell mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_execute_ctrl_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      92.50         0.9
+                                  LUT4	      79.00         0.7
+                                PFUREG	        166         2.6
+---------------------------------------------------
+Report for cell mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     504.50         5.0
+                                  LUT4	     465.67         4.0
+                               DISTRAM	     144.00         8.7
+                                PFUREG	        266         4.2
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+            mor1kx_rf_ram_32s_5s_32s_1	          1         0.6
+            mor1kx_rf_ram_32s_5s_32s_2	          1         0.6
+              mor1kx_rf_ram_32s_5s_32s	          1         0.7
+---------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfspr_gen.rfspr
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      64.00         0.6
+                                  LUT4	      32.00         0.3
+                               DISTRAM	      48.00         2.9
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      64.00         0.6
+                                  LUT4	      32.00         0.3
+                               DISTRAM	      48.00         2.9
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      65.50         0.7
+                                  LUT4	      34.00         0.3
+                               DISTRAM	      48.00         2.9
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell mor1kx_wb_mux_cappuccino_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_wb_mux_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      32.00         0.3
+                                  LUT4	      64.00         0.6
+                                PFUREG	         32         0.5
+---------------------------------------------------
+Report for cell mor1kx_lsu_cappuccino_Z9
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    2333.00        23.3
+                                  LUT4	    1861.00        16.2
+                               DISTRAM	    1184.00        71.5
+                                PFUREG	        568         9.0
+                                RIPPLE	         64         7.7
+                                   EBR	         14        38.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+       mor1kx_store_buffer_8s_32s_100s	          1        17.4
+            mor1kx_dmmu_NONE_32s_6s_1s	          1         1.4
+                     mor1kx_dcache_Z10	          1         3.7
+---------------------------------------------------
+Report for cell mor1kx_dmmu_NONE_32s_6s_1s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dmmu_gen.mor1kx_dmmu
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     136.92         1.4
+                                  LUT4	     227.50         2.0
+                                PFUREG	          3         0.0
+                                RIPPLE	          9         1.1
+                                   EBR	          4        11.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+       mor1kx_true_dpram_sclk_6s_32s_2	          1         0.0
+       mor1kx_true_dpram_sclk_6s_32s_1	          1         0.1
+---------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_2
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dmmu_gen.mor1kx_dmmu/dtlb_translate_regs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.00         0.0
+                                  LUT4	       1.00         0.0
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_1
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dmmu_gen.mor1kx_dmmu/dtlb_match_regs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      13.50         0.1
+                                  LUT4	      24.00         0.2
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_dcache_Z10
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dcache_gen.mor1kx_dcache
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     366.35         3.7
+                                  LUT4	     599.00         5.2
+                                PFUREG	        144         2.3
+                                RIPPLE	         27         3.2
+                                   EBR	         10        27.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+mor1kx_simple_dpram_sclk_11s_32s_TRUE_0	          1         0.2
+  mor1kx_simple_dpram_sclk_8s_39s_TRUE	          1         0.3
+ mor1kx_simple_dpram_sclk_11s_32s_TRUE	          1         0.0
+              mor1kx_cache_lru_2s_1s_0	          1         0.0
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_39s_TRUE
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dcache_gen.mor1kx_dcache/tag_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      27.83         0.3
+                                  LUT4	      49.00         0.4
+                                PFUREG	         40         0.6
+                                RIPPLE	          3         0.4
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_cache_lru_2s_1s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dcache_gen.mor1kx_dcache/gen_u_lru.u_lru
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       0.83         0.0
+                                  LUT4	       2.00         0.0
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_TRUE_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dcache_gen.mor1kx_dcache/way_memories[0].way_data_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      15.75         0.2
+                                  LUT4	       7.00         0.1
+                                PFUREG	         33         0.5
+                                RIPPLE	          4         0.5
+                                   EBR	          4        11.1
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_TRUE
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/dcache_gen.mor1kx_dcache/way_memories[1].way_data_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.50         0.0
+                                  LUT4	       7.00         0.1
+                                PFUREG	          1         0.0
+                                   EBR	          4        11.1
+---------------------------------------------------
+Report for cell mor1kx_store_buffer_8s_32s_100s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/mor1kx_store_buffer
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1748.73        17.4
+                                  LUT4	     980.50         8.5
+                               DISTRAM	    1184.00        71.5
+                                PFUREG	        312         4.9
+                                RIPPLE	         19         2.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+ mor1kx_simple_dpram_sclk_8s_100s_TRUE	          1        16.2
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_100s_TRUE
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_lsu_cappuccino/mor1kx_store_buffer/fifo_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1620.73        16.2
+                                  LUT4	     806.00         7.0
+                               DISTRAM	    1184.00        71.5
+                                PFUREG	        197         3.1
+                                RIPPLE	          3         0.4
+---------------------------------------------------
+Report for cell mor1kx_execute_alu_Z8
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_execute_alu
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     536.00         5.3
+                                  LUT4	     870.33         7.6
+                                PFUREG	        106         1.7
+                                RIPPLE	         89        10.6
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                            mult_32x32	          1         0.0
+---------------------------------------------------
+Report for cell mult_32x32
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_execute_alu/genblk2.mult_32x32_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       mult_32x32_inst	          1         0.0
+---------------------------------------------------
+Report for cell mult_32x32_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_execute_alu/genblk2.mult_32x32_inst/mult_32x32_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+---------------------------------------------------
+Report for cell mor1kx_branch_prediction_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_branch_prediction
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       0.75         0.0
+                                  LUT4	       2.00         0.0
+---------------------------------------------------
+Report for cell mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     147.92         1.5
+                                  LUT4	     135.00         1.2
+                                PFUREG	        177         2.8
+                                RIPPLE	         31         3.7
+---------------------------------------------------
+Report for cell mor1kx_decode_Z6
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      52.00         0.5
+                                  LUT4	     123.00         1.1
+---------------------------------------------------
+Report for cell mor1kx_fetch_cappuccino_Z4
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     562.50         5.6
+                                  LUT4	     823.50         7.2
+                                PFUREG	        280         4.4
+                                RIPPLE	         45         5.4
+                                   EBR	         14        38.9
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+            mor1kx_immu_NONE_32s_6s_1s	          1         1.3
+                      mor1kx_icache_Z5	          1         2.5
+---------------------------------------------------
+Report for cell mor1kx_immu_NONE_32s_6s_1s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/immu_gen.mor1kx_immu
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     128.08         1.3
+                                  LUT4	     221.50         1.9
+                                PFUREG	         36         0.6
+                                RIPPLE	          9         1.1
+                                   EBR	          4        11.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+       mor1kx_true_dpram_sclk_6s_32s_0	          1         0.2
+         mor1kx_true_dpram_sclk_6s_32s	          1         0.2
+---------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/immu_gen.mor1kx_immu/itlb_translate_regs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      24.08         0.2
+                                  LUT4	      46.00         0.4
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/immu_gen.mor1kx_immu/itlb_match_regs
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      24.58         0.2
+                                  LUT4	      61.00         0.5
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_icache_Z5
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/icache_gen.mor1kx_icache
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     252.08         2.5
+                                  LUT4	     363.50         3.2
+                                PFUREG	         69         1.1
+                                RIPPLE	         20         2.4
+                                   EBR	         10        27.8
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+ mor1kx_simple_dpram_sclk_8s_41s_FALSE	          1         0.0
+mor1kx_simple_dpram_sclk_11s_32s_FALSE_0	          1         0.0
+mor1kx_simple_dpram_sclk_11s_32s_FALSE	          1         0.0
+                mor1kx_cache_lru_2s_1s	          1         0.0
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_41s_FALSE
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/icache_gen.mor1kx_icache/tag_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.00         0.0
+                                  LUT4	       4.00         0.0
+                                   EBR	          2         5.6
+---------------------------------------------------
+Report for cell mor1kx_cache_lru_2s_1s
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/icache_gen.mor1kx_icache/gen_u_lru.u_lru
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       0.67         0.0
+                                  LUT4	       1.50         0.0
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_FALSE_0
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/icache_gen.mor1kx_icache/way_memories[1].way_data_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                   EBR	          4        11.1
+---------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_FALSE
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_fetch_cappuccino/icache_gen.mor1kx_icache/way_memories[0].way_data_ram
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                   EBR	          4        11.1
+---------------------------------------------------
+Report for cell clkgen_TRUE_TRUE_1250_5000
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/clkgen0
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      52.58         0.5
+                                  LUT4	      30.50         0.3
+                                PFUREG	         68         1.1
+                                RIPPLE	         34         4.1
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                            pll_IP_LNB	          1         0.0
+---------------------------------------------------
+Report for cell pll_IP_LNB
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/clkgen0/i_pll_ecp5
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.00         0.0
+                                  LUT4	       1.00         0.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       pll_IP_LNB_inst	          1         0.0
+---------------------------------------------------
+Report for cell pll_IP_LNB_inst
+   Instance path: IP_LNB_Lattice_top/i_orpsoc_top/clkgen0/i_pll_ecp5/pll_IP_LNB_inst_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.00         0.0
+                                  LUT4	       1.00         0.0
+---------------------------------------------------
+Report for cell hostif
+   Instance path: IP_LNB_Lattice_top/i_hostif
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      45.00         0.4
+                                  LUT4	      51.00         0.4
+                                PFUREG	         45         0.7
+                                RIPPLE	         17         2.0

@@ -1,0 +1,11 @@
+C:\lscc\diamond\3.2_x64\synpbase\bin64\c_ver.exe  -osyn  E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\synwork\pll_IP_LNB_inst_comp.srs  -top  pll_IP_LNB_inst  -prodtype  synplify_pro  -dspmac -fixsmult -infer_seqShift -nram -divnmod -I E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\  -I C:\lscc\diamond\3.2_x64\synpbase\lib  -v2001  -devicelib  C:\lscc\diamond\3.2_x64\synpbase\lib\lucent\ecp5um.v  -devicelib  C:\lscc\diamond\3.2_x64\synpbase\lib\lucent\pmi_def.v  -encrypt  -pro  -dmgen  E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\dm  -ui -fid2 -ram -sharing on  -ll 2000 -autosm -lib work C:\lscc\diamond\3.2_x64\cae_library\synthesis\verilog\ecp5um.v -lib work C:\lscc\diamond\3.2_x64\cae_library\synthesis\verilog\pmi_def.v -lib work E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\pll_IP_LNB_inst.v -loga  E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\pll_IP_LNB_inst.srr 
+rc:1 success:1
+E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\synwork\pll_IP_LNB_inst_comp.srs|o|1412159788|5835
+C:\lscc\diamond\3.2_x64\synpbase\lib\lucent\ecp5um.v|i|1398331464|85662
+C:\lscc\diamond\3.2_x64\synpbase\lib\lucent\pmi_def.v|i|1397635498|40584
+C:\lscc\diamond\3.2_x64\cae_library\synthesis\verilog\ecp5um.v|i|1393934264|85662
+C:\lscc\diamond\3.2_x64\cae_library\synthesis\verilog\pmi_def.v|i|1400339446|39414
+E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\pll_IP_LNB_inst.v|i|1412159780|4199
+E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\pll_IP_LNB_inst.srr|o|1412159788|2646
+C:\lscc\diamond\3.2_x64\synpbase\bin64\c_ver.exe|i|1397602914|5735936
+C:\lscc\diamond\3.2_x64\synpbase\bin\c_ver.exe|i|1397602696|2207232

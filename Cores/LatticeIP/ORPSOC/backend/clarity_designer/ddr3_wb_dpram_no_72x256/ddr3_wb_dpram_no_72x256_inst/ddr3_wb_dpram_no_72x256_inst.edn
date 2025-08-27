@@ -1,0 +1,2403 @@
+(edif ddr3_wb_dpram_no_72x256_inst
+  (edifVersion 2 0 0)
+  (edifLevel 0)
+  (keywordMap (keywordLevel 0))
+  (status
+    (written
+      (timestamp 2014 11 25 10 50 30)
+      (program "SCUBA" (version "Diamond (64-bit) 3.3.0.109  Patch Version(s) 122746,123095"))))
+      (comment "C:\lscc\diamond\3.3_x64\ispfpga\bin\nt64\scuba.exe -w -n ddr3_wb_dpram_no_72x256_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type bram -wp 11 -rp 1010 -data_width 72 -rdata_width 72 -num_rows 256 -byte 9 -outdataB REGISTERED -cascade -1 -resetmode SYNC -sync_reset -mem_init0 -writemodeA READBEFOREWRITE -writemodeB NORMAL -fdc E:/work/customer/triax/1410/30_latest_build/Cores/LatticeIP/ORPSOC/backend/clarity_designer/ddr3_wb_dpram_no_72x256/ddr3_wb_dpram_no_72x256_inst/ddr3_wb_dpram_no_72x256_inst.fdc ")
+  (library ORCLIB
+    (edifLevel 0)
+    (technology
+      (numberDefinition))
+    (cell VHI
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port Z
+            (direction OUTPUT)))))
+    (cell VLO
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port Z
+            (direction OUTPUT)))))
+    (cell DP16KD
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port DIA17
+            (direction INPUT))
+          (port DIA16
+            (direction INPUT))
+          (port DIA15
+            (direction INPUT))
+          (port DIA14
+            (direction INPUT))
+          (port DIA13
+            (direction INPUT))
+          (port DIA12
+            (direction INPUT))
+          (port DIA11
+            (direction INPUT))
+          (port DIA10
+            (direction INPUT))
+          (port DIA9
+            (direction INPUT))
+          (port DIA8
+            (direction INPUT))
+          (port DIA7
+            (direction INPUT))
+          (port DIA6
+            (direction INPUT))
+          (port DIA5
+            (direction INPUT))
+          (port DIA4
+            (direction INPUT))
+          (port DIA3
+            (direction INPUT))
+          (port DIA2
+            (direction INPUT))
+          (port DIA1
+            (direction INPUT))
+          (port DIA0
+            (direction INPUT))
+          (port ADA13
+            (direction INPUT))
+          (port ADA12
+            (direction INPUT))
+          (port ADA11
+            (direction INPUT))
+          (port ADA10
+            (direction INPUT))
+          (port ADA9
+            (direction INPUT))
+          (port ADA8
+            (direction INPUT))
+          (port ADA7
+            (direction INPUT))
+          (port ADA6
+            (direction INPUT))
+          (port ADA5
+            (direction INPUT))
+          (port ADA4
+            (direction INPUT))
+          (port ADA3
+            (direction INPUT))
+          (port ADA2
+            (direction INPUT))
+          (port ADA1
+            (direction INPUT))
+          (port ADA0
+            (direction INPUT))
+          (port CEA
+            (direction INPUT))
+          (port OCEA
+            (direction INPUT))
+          (port CLKA
+            (direction INPUT))
+          (port WEA
+            (direction INPUT))
+          (port CSA2
+            (direction INPUT))
+          (port CSA1
+            (direction INPUT))
+          (port CSA0
+            (direction INPUT))
+          (port RSTA
+            (direction INPUT))
+          (port DIB17
+            (direction INPUT))
+          (port DIB16
+            (direction INPUT))
+          (port DIB15
+            (direction INPUT))
+          (port DIB14
+            (direction INPUT))
+          (port DIB13
+            (direction INPUT))
+          (port DIB12
+            (direction INPUT))
+          (port DIB11
+            (direction INPUT))
+          (port DIB10
+            (direction INPUT))
+          (port DIB9
+            (direction INPUT))
+          (port DIB8
+            (direction INPUT))
+          (port DIB7
+            (direction INPUT))
+          (port DIB6
+            (direction INPUT))
+          (port DIB5
+            (direction INPUT))
+          (port DIB4
+            (direction INPUT))
+          (port DIB3
+            (direction INPUT))
+          (port DIB2
+            (direction INPUT))
+          (port DIB1
+            (direction INPUT))
+          (port DIB0
+            (direction INPUT))
+          (port ADB13
+            (direction INPUT))
+          (port ADB12
+            (direction INPUT))
+          (port ADB11
+            (direction INPUT))
+          (port ADB10
+            (direction INPUT))
+          (port ADB9
+            (direction INPUT))
+          (port ADB8
+            (direction INPUT))
+          (port ADB7
+            (direction INPUT))
+          (port ADB6
+            (direction INPUT))
+          (port ADB5
+            (direction INPUT))
+          (port ADB4
+            (direction INPUT))
+          (port ADB3
+            (direction INPUT))
+          (port ADB2
+            (direction INPUT))
+          (port ADB1
+            (direction INPUT))
+          (port ADB0
+            (direction INPUT))
+          (port CEB
+            (direction INPUT))
+          (port OCEB
+            (direction INPUT))
+          (port CLKB
+            (direction INPUT))
+          (port WEB
+            (direction INPUT))
+          (port CSB2
+            (direction INPUT))
+          (port CSB1
+            (direction INPUT))
+          (port CSB0
+            (direction INPUT))
+          (port RSTB
+            (direction INPUT))
+          (port DOA17
+            (direction OUTPUT))
+          (port DOA16
+            (direction OUTPUT))
+          (port DOA15
+            (direction OUTPUT))
+          (port DOA14
+            (direction OUTPUT))
+          (port DOA13
+            (direction OUTPUT))
+          (port DOA12
+            (direction OUTPUT))
+          (port DOA11
+            (direction OUTPUT))
+          (port DOA10
+            (direction OUTPUT))
+          (port DOA9
+            (direction OUTPUT))
+          (port DOA8
+            (direction OUTPUT))
+          (port DOA7
+            (direction OUTPUT))
+          (port DOA6
+            (direction OUTPUT))
+          (port DOA5
+            (direction OUTPUT))
+          (port DOA4
+            (direction OUTPUT))
+          (port DOA3
+            (direction OUTPUT))
+          (port DOA2
+            (direction OUTPUT))
+          (port DOA1
+            (direction OUTPUT))
+          (port DOA0
+            (direction OUTPUT))
+          (port DOB17
+            (direction OUTPUT))
+          (port DOB16
+            (direction OUTPUT))
+          (port DOB15
+            (direction OUTPUT))
+          (port DOB14
+            (direction OUTPUT))
+          (port DOB13
+            (direction OUTPUT))
+          (port DOB12
+            (direction OUTPUT))
+          (port DOB11
+            (direction OUTPUT))
+          (port DOB10
+            (direction OUTPUT))
+          (port DOB9
+            (direction OUTPUT))
+          (port DOB8
+            (direction OUTPUT))
+          (port DOB7
+            (direction OUTPUT))
+          (port DOB6
+            (direction OUTPUT))
+          (port DOB5
+            (direction OUTPUT))
+          (port DOB4
+            (direction OUTPUT))
+          (port DOB3
+            (direction OUTPUT))
+          (port DOB2
+            (direction OUTPUT))
+          (port DOB1
+            (direction OUTPUT))
+          (port DOB0
+            (direction OUTPUT)))))
+    (cell ddr3_wb_dpram_no_72x256_inst
+      (cellType GENERIC)
+      (view view1
+        (viewType NETLIST)
+        (interface
+          (port (array (rename DataInA "DataInA(71:0)") 72)
+            (direction INPUT))
+          (port (array (rename DataInB "DataInB(71:0)") 72)
+            (direction INPUT))
+          (port (array (rename ByteEnA "ByteEnA(7:0)") 8)
+            (direction INPUT))
+          (port (array (rename ByteEnB "ByteEnB(7:0)") 8)
+            (direction INPUT))
+          (port (array (rename AddressA "AddressA(7:0)") 8)
+            (direction INPUT))
+          (port (array (rename AddressB "AddressB(7:0)") 8)
+            (direction INPUT))
+          (port ClockA
+            (direction INPUT))
+          (port ClockB
+            (direction INPUT))
+          (port ClockEnA
+            (direction INPUT))
+          (port ClockEnB
+            (direction INPUT))
+          (port WrA
+            (direction INPUT))
+          (port WrB
+            (direction INPUT))
+          (port ResetA
+            (direction INPUT))
+          (port ResetB
+            (direction INPUT))
+          (port (array (rename QA "QA(71:0)") 72)
+            (direction OUTPUT))
+          (port (array (rename QB "QB(71:0)") 72)
+            (direction OUTPUT)))
+        (property NGD_DRC_MASK (integer 1))
+        (contents
+          (instance scuba_vhi_inst
+            (viewRef view1 
+              (cellRef VHI)))
+          (instance ddr3_wb_dpram_no_72x256_inst_0_0_3
+            (viewRef view1 
+              (cellRef DP16KD))
+            (property INIT_DATA
+              (string "STATIC"))
+            (property ASYNC_RESET_RELEASE
+              (string "SYNC"))
+            (property MEM_LPC_FILE
+              (string "ddr3_wb_dpram_no_72x256_inst.lpc"))
+            (property MEM_INIT_FILE
+              (string "INIT_ALL_0s"))
+            (property INITVAL_3F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_39
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_38
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_37
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_36
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_35
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_34
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_33
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_32
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_31
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_30
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_29
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_28
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_27
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_26
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_25
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_24
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_23
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_22
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_21
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_20
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_19
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_18
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_17
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_16
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_15
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_14
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_13
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_12
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_11
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_10
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_09
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_08
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_07
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_06
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_05
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_04
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_03
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_02
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_01
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_00
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property CSDECODE_B
+              (string "0b000"))
+            (property CSDECODE_A
+              (string "0b000"))
+            (property WRITEMODE_B
+              (string "NORMAL"))
+            (property WRITEMODE_A
+              (string "READBEFOREWRITE"))
+            (property GSR
+              (string "ENABLED"))
+            (property RESETMODE
+              (string "SYNC"))
+            (property REGMODE_B
+              (string "OUTREG"))
+            (property REGMODE_A
+              (string "NOREG"))
+            (property DATA_WIDTH_B
+              (string "18"))
+            (property DATA_WIDTH_A
+              (string "18")))
+          (instance ddr3_wb_dpram_no_72x256_inst_0_1_2
+            (viewRef view1 
+              (cellRef DP16KD))
+            (property INIT_DATA
+              (string "STATIC"))
+            (property ASYNC_RESET_RELEASE
+              (string "SYNC"))
+            (property MEM_LPC_FILE
+              (string "ddr3_wb_dpram_no_72x256_inst.lpc"))
+            (property MEM_INIT_FILE
+              (string "INIT_ALL_0s"))
+            (property INITVAL_3F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_39
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_38
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_37
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_36
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_35
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_34
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_33
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_32
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_31
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_30
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_29
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_28
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_27
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_26
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_25
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_24
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_23
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_22
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_21
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_20
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_19
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_18
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_17
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_16
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_15
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_14
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_13
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_12
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_11
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_10
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_09
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_08
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_07
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_06
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_05
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_04
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_03
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_02
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_01
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_00
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property CSDECODE_B
+              (string "0b000"))
+            (property CSDECODE_A
+              (string "0b000"))
+            (property WRITEMODE_B
+              (string "NORMAL"))
+            (property WRITEMODE_A
+              (string "READBEFOREWRITE"))
+            (property GSR
+              (string "ENABLED"))
+            (property RESETMODE
+              (string "SYNC"))
+            (property REGMODE_B
+              (string "OUTREG"))
+            (property REGMODE_A
+              (string "NOREG"))
+            (property DATA_WIDTH_B
+              (string "18"))
+            (property DATA_WIDTH_A
+              (string "18")))
+          (instance ddr3_wb_dpram_no_72x256_inst_0_2_1
+            (viewRef view1 
+              (cellRef DP16KD))
+            (property INIT_DATA
+              (string "STATIC"))
+            (property ASYNC_RESET_RELEASE
+              (string "SYNC"))
+            (property MEM_LPC_FILE
+              (string "ddr3_wb_dpram_no_72x256_inst.lpc"))
+            (property MEM_INIT_FILE
+              (string "INIT_ALL_0s"))
+            (property INITVAL_3F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_39
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_38
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_37
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_36
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_35
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_34
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_33
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_32
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_31
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_30
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_29
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_28
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_27
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_26
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_25
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_24
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_23
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_22
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_21
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_20
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_19
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_18
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_17
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_16
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_15
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_14
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_13
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_12
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_11
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_10
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_09
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_08
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_07
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_06
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_05
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_04
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_03
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_02
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_01
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_00
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property CSDECODE_B
+              (string "0b000"))
+            (property CSDECODE_A
+              (string "0b000"))
+            (property WRITEMODE_B
+              (string "NORMAL"))
+            (property WRITEMODE_A
+              (string "READBEFOREWRITE"))
+            (property GSR
+              (string "ENABLED"))
+            (property RESETMODE
+              (string "SYNC"))
+            (property REGMODE_B
+              (string "OUTREG"))
+            (property REGMODE_A
+              (string "NOREG"))
+            (property DATA_WIDTH_B
+              (string "18"))
+            (property DATA_WIDTH_A
+              (string "18")))
+          (instance scuba_vlo_inst
+            (viewRef view1 
+              (cellRef VLO)))
+          (instance ddr3_wb_dpram_no_72x256_inst_0_3_0
+            (viewRef view1 
+              (cellRef DP16KD))
+            (property INIT_DATA
+              (string "STATIC"))
+            (property ASYNC_RESET_RELEASE
+              (string "SYNC"))
+            (property MEM_LPC_FILE
+              (string "ddr3_wb_dpram_no_72x256_inst.lpc"))
+            (property MEM_INIT_FILE
+              (string "INIT_ALL_0s"))
+            (property INITVAL_3F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_3A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_39
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_38
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_37
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_36
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_35
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_34
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_33
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_32
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_31
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_30
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_2A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_29
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_28
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_27
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_26
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_25
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_24
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_23
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_22
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_21
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_20
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_1A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_19
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_18
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_17
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_16
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_15
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_14
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_13
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_12
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_11
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_10
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0F
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0E
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0D
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0C
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0B
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_0A
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_09
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_08
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_07
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_06
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_05
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_04
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_03
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_02
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_01
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property INITVAL_00
+              (string "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000"))
+            (property CSDECODE_B
+              (string "0b000"))
+            (property CSDECODE_A
+              (string "0b000"))
+            (property WRITEMODE_B
+              (string "NORMAL"))
+            (property WRITEMODE_A
+              (string "READBEFOREWRITE"))
+            (property GSR
+              (string "ENABLED"))
+            (property RESETMODE
+              (string "SYNC"))
+            (property REGMODE_B
+              (string "OUTREG"))
+            (property REGMODE_A
+              (string "NOREG"))
+            (property DATA_WIDTH_B
+              (string "18"))
+            (property DATA_WIDTH_A
+              (string "18")))
+          (net scuba_vhi
+            (joined
+              (portRef Z (instanceRef scuba_vhi_inst))))
+          (net scuba_vlo
+            (joined
+              (portRef Z (instanceRef scuba_vlo_inst))
+              (portRef CSB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CSB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CSB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CSB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CSA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CSB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CSA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CSB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CSA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef ADA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout171
+            (joined
+              (portRef (member QB 0))
+              (portRef DOB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout170
+            (joined
+              (portRef (member QB 1))
+              (portRef DOB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout169
+            (joined
+              (portRef (member QB 2))
+              (portRef DOB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout168
+            (joined
+              (portRef (member QB 3))
+              (portRef DOB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout167
+            (joined
+              (portRef (member QB 4))
+              (portRef DOB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout166
+            (joined
+              (portRef (member QB 5))
+              (portRef DOB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout165
+            (joined
+              (portRef (member QB 6))
+              (portRef DOB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout164
+            (joined
+              (portRef (member QB 7))
+              (portRef DOB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout163
+            (joined
+              (portRef (member QB 8))
+              (portRef DOB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout162
+            (joined
+              (portRef (member QB 9))
+              (portRef DOB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout161
+            (joined
+              (portRef (member QB 10))
+              (portRef DOB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout160
+            (joined
+              (portRef (member QB 11))
+              (portRef DOB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout159
+            (joined
+              (portRef (member QB 12))
+              (portRef DOB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout158
+            (joined
+              (portRef (member QB 13))
+              (portRef DOB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout157
+            (joined
+              (portRef (member QB 14))
+              (portRef DOB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout156
+            (joined
+              (portRef (member QB 15))
+              (portRef DOB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout155
+            (joined
+              (portRef (member QB 16))
+              (portRef DOB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout154
+            (joined
+              (portRef (member QB 17))
+              (portRef DOB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout153
+            (joined
+              (portRef (member QB 18))
+              (portRef DOB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout152
+            (joined
+              (portRef (member QB 19))
+              (portRef DOB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout151
+            (joined
+              (portRef (member QB 20))
+              (portRef DOB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout150
+            (joined
+              (portRef (member QB 21))
+              (portRef DOB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout149
+            (joined
+              (portRef (member QB 22))
+              (portRef DOB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout148
+            (joined
+              (portRef (member QB 23))
+              (portRef DOB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout147
+            (joined
+              (portRef (member QB 24))
+              (portRef DOB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout146
+            (joined
+              (portRef (member QB 25))
+              (portRef DOB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout145
+            (joined
+              (portRef (member QB 26))
+              (portRef DOB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout144
+            (joined
+              (portRef (member QB 27))
+              (portRef DOB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout143
+            (joined
+              (portRef (member QB 28))
+              (portRef DOB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout142
+            (joined
+              (portRef (member QB 29))
+              (portRef DOB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout141
+            (joined
+              (portRef (member QB 30))
+              (portRef DOB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout140
+            (joined
+              (portRef (member QB 31))
+              (portRef DOB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout139
+            (joined
+              (portRef (member QB 32))
+              (portRef DOB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout138
+            (joined
+              (portRef (member QB 33))
+              (portRef DOB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout137
+            (joined
+              (portRef (member QB 34))
+              (portRef DOB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout136
+            (joined
+              (portRef (member QB 35))
+              (portRef DOB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout135
+            (joined
+              (portRef (member QB 36))
+              (portRef DOB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout134
+            (joined
+              (portRef (member QB 37))
+              (portRef DOB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout133
+            (joined
+              (portRef (member QB 38))
+              (portRef DOB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout132
+            (joined
+              (portRef (member QB 39))
+              (portRef DOB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout131
+            (joined
+              (portRef (member QB 40))
+              (portRef DOB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout130
+            (joined
+              (portRef (member QB 41))
+              (portRef DOB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout129
+            (joined
+              (portRef (member QB 42))
+              (portRef DOB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout128
+            (joined
+              (portRef (member QB 43))
+              (portRef DOB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout127
+            (joined
+              (portRef (member QB 44))
+              (portRef DOB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout126
+            (joined
+              (portRef (member QB 45))
+              (portRef DOB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout125
+            (joined
+              (portRef (member QB 46))
+              (portRef DOB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout124
+            (joined
+              (portRef (member QB 47))
+              (portRef DOB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout123
+            (joined
+              (portRef (member QB 48))
+              (portRef DOB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout122
+            (joined
+              (portRef (member QB 49))
+              (portRef DOB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout121
+            (joined
+              (portRef (member QB 50))
+              (portRef DOB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout120
+            (joined
+              (portRef (member QB 51))
+              (portRef DOB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout119
+            (joined
+              (portRef (member QB 52))
+              (portRef DOB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout118
+            (joined
+              (portRef (member QB 53))
+              (portRef DOB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout117
+            (joined
+              (portRef (member QB 54))
+              (portRef DOB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout116
+            (joined
+              (portRef (member QB 55))
+              (portRef DOB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout115
+            (joined
+              (portRef (member QB 56))
+              (portRef DOB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout114
+            (joined
+              (portRef (member QB 57))
+              (portRef DOB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout113
+            (joined
+              (portRef (member QB 58))
+              (portRef DOB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout112
+            (joined
+              (portRef (member QB 59))
+              (portRef DOB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout111
+            (joined
+              (portRef (member QB 60))
+              (portRef DOB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout110
+            (joined
+              (portRef (member QB 61))
+              (portRef DOB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout19
+            (joined
+              (portRef (member QB 62))
+              (portRef DOB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout18
+            (joined
+              (portRef (member QB 63))
+              (portRef DOB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout17
+            (joined
+              (portRef (member QB 64))
+              (portRef DOB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout16
+            (joined
+              (portRef (member QB 65))
+              (portRef DOB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout15
+            (joined
+              (portRef (member QB 66))
+              (portRef DOB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout14
+            (joined
+              (portRef (member QB 67))
+              (portRef DOB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout13
+            (joined
+              (portRef (member QB 68))
+              (portRef DOB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout12
+            (joined
+              (portRef (member QB 69))
+              (portRef DOB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout11
+            (joined
+              (portRef (member QB 70))
+              (portRef DOB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout10
+            (joined
+              (portRef (member QB 71))
+              (portRef DOB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout071
+            (joined
+              (portRef (member QA 0))
+              (portRef DOA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout070
+            (joined
+              (portRef (member QA 1))
+              (portRef DOA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout069
+            (joined
+              (portRef (member QA 2))
+              (portRef DOA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout068
+            (joined
+              (portRef (member QA 3))
+              (portRef DOA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout067
+            (joined
+              (portRef (member QA 4))
+              (portRef DOA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout066
+            (joined
+              (portRef (member QA 5))
+              (portRef DOA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout065
+            (joined
+              (portRef (member QA 6))
+              (portRef DOA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout064
+            (joined
+              (portRef (member QA 7))
+              (portRef DOA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout063
+            (joined
+              (portRef (member QA 8))
+              (portRef DOA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout062
+            (joined
+              (portRef (member QA 9))
+              (portRef DOA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout061
+            (joined
+              (portRef (member QA 10))
+              (portRef DOA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout060
+            (joined
+              (portRef (member QA 11))
+              (portRef DOA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout059
+            (joined
+              (portRef (member QA 12))
+              (portRef DOA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout058
+            (joined
+              (portRef (member QA 13))
+              (portRef DOA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout057
+            (joined
+              (portRef (member QA 14))
+              (portRef DOA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout056
+            (joined
+              (portRef (member QA 15))
+              (portRef DOA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout055
+            (joined
+              (portRef (member QA 16))
+              (portRef DOA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout054
+            (joined
+              (portRef (member QA 17))
+              (portRef DOA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net dataout053
+            (joined
+              (portRef (member QA 18))
+              (portRef DOA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout052
+            (joined
+              (portRef (member QA 19))
+              (portRef DOA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout051
+            (joined
+              (portRef (member QA 20))
+              (portRef DOA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout050
+            (joined
+              (portRef (member QA 21))
+              (portRef DOA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout049
+            (joined
+              (portRef (member QA 22))
+              (portRef DOA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout048
+            (joined
+              (portRef (member QA 23))
+              (portRef DOA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout047
+            (joined
+              (portRef (member QA 24))
+              (portRef DOA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout046
+            (joined
+              (portRef (member QA 25))
+              (portRef DOA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout045
+            (joined
+              (portRef (member QA 26))
+              (portRef DOA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout044
+            (joined
+              (portRef (member QA 27))
+              (portRef DOA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout043
+            (joined
+              (portRef (member QA 28))
+              (portRef DOA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout042
+            (joined
+              (portRef (member QA 29))
+              (portRef DOA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout041
+            (joined
+              (portRef (member QA 30))
+              (portRef DOA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout040
+            (joined
+              (portRef (member QA 31))
+              (portRef DOA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout039
+            (joined
+              (portRef (member QA 32))
+              (portRef DOA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout038
+            (joined
+              (portRef (member QA 33))
+              (portRef DOA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout037
+            (joined
+              (portRef (member QA 34))
+              (portRef DOA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout036
+            (joined
+              (portRef (member QA 35))
+              (portRef DOA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net dataout035
+            (joined
+              (portRef (member QA 36))
+              (portRef DOA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout034
+            (joined
+              (portRef (member QA 37))
+              (portRef DOA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout033
+            (joined
+              (portRef (member QA 38))
+              (portRef DOA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout032
+            (joined
+              (portRef (member QA 39))
+              (portRef DOA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout031
+            (joined
+              (portRef (member QA 40))
+              (portRef DOA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout030
+            (joined
+              (portRef (member QA 41))
+              (portRef DOA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout029
+            (joined
+              (portRef (member QA 42))
+              (portRef DOA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout028
+            (joined
+              (portRef (member QA 43))
+              (portRef DOA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout027
+            (joined
+              (portRef (member QA 44))
+              (portRef DOA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout026
+            (joined
+              (portRef (member QA 45))
+              (portRef DOA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout025
+            (joined
+              (portRef (member QA 46))
+              (portRef DOA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout024
+            (joined
+              (portRef (member QA 47))
+              (portRef DOA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout023
+            (joined
+              (portRef (member QA 48))
+              (portRef DOA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout022
+            (joined
+              (portRef (member QA 49))
+              (portRef DOA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout021
+            (joined
+              (portRef (member QA 50))
+              (portRef DOA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout020
+            (joined
+              (portRef (member QA 51))
+              (portRef DOA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout019
+            (joined
+              (portRef (member QA 52))
+              (portRef DOA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout018
+            (joined
+              (portRef (member QA 53))
+              (portRef DOA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net dataout017
+            (joined
+              (portRef (member QA 54))
+              (portRef DOA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout016
+            (joined
+              (portRef (member QA 55))
+              (portRef DOA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout015
+            (joined
+              (portRef (member QA 56))
+              (portRef DOA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout014
+            (joined
+              (portRef (member QA 57))
+              (portRef DOA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout013
+            (joined
+              (portRef (member QA 58))
+              (portRef DOA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout012
+            (joined
+              (portRef (member QA 59))
+              (portRef DOA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout011
+            (joined
+              (portRef (member QA 60))
+              (portRef DOA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout010
+            (joined
+              (portRef (member QA 61))
+              (portRef DOA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout09
+            (joined
+              (portRef (member QA 62))
+              (portRef DOA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout08
+            (joined
+              (portRef (member QA 63))
+              (portRef DOA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout07
+            (joined
+              (portRef (member QA 64))
+              (portRef DOA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout06
+            (joined
+              (portRef (member QA 65))
+              (portRef DOA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout05
+            (joined
+              (portRef (member QA 66))
+              (portRef DOA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout04
+            (joined
+              (portRef (member QA 67))
+              (portRef DOA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout03
+            (joined
+              (portRef (member QA 68))
+              (portRef DOA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout02
+            (joined
+              (portRef (member QA 69))
+              (portRef DOA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout01
+            (joined
+              (portRef (member QA 70))
+              (portRef DOA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net dataout00
+            (joined
+              (portRef (member QA 71))
+              (portRef DOA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net ResetB
+            (joined
+              (portRef ResetB)
+              (portRef RSTB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef RSTB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef RSTB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef RSTB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net ResetA
+            (joined
+              (portRef ResetA)
+              (portRef RSTA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef RSTA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef RSTA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef RSTA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net wren1
+            (joined
+              (portRef WrB)
+              (portRef WEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef WEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef WEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef WEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net wren0
+            (joined
+              (portRef WrA)
+              (portRef WEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef WEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef WEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef WEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net ClockEnB
+            (joined
+              (portRef ClockEnB)
+              (portRef OCEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef OCEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef OCEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef OCEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CEB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net ClockEnA
+            (joined
+              (portRef ClockEnA)
+              (portRef OCEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef OCEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef OCEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef OCEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))
+              (portRef CEA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net clk1
+            (joined
+              (portRef ClockB)
+              (portRef CLKB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CLKB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CLKB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CLKB (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net clk0
+            (joined
+              (portRef ClockA)
+              (portRef CLKA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef CLKA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef CLKA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef CLKA (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr17
+            (joined
+              (portRef (member AddressB 0))
+              (portRef ADB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr16
+            (joined
+              (portRef (member AddressB 1))
+              (portRef ADB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr15
+            (joined
+              (portRef (member AddressB 2))
+              (portRef ADB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr14
+            (joined
+              (portRef (member AddressB 3))
+              (portRef ADB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr13
+            (joined
+              (portRef (member AddressB 4))
+              (portRef ADB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr12
+            (joined
+              (portRef (member AddressB 5))
+              (portRef ADB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr11
+            (joined
+              (portRef (member AddressB 6))
+              (portRef ADB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr10
+            (joined
+              (portRef (member AddressB 7))
+              (portRef ADB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr07
+            (joined
+              (portRef (member AddressA 0))
+              (portRef ADA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr06
+            (joined
+              (portRef (member AddressA 1))
+              (portRef ADA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr05
+            (joined
+              (portRef (member AddressA 2))
+              (portRef ADA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr04
+            (joined
+              (portRef (member AddressA 3))
+              (portRef ADA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr03
+            (joined
+              (portRef (member AddressA 4))
+              (portRef ADA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr02
+            (joined
+              (portRef (member AddressA 5))
+              (portRef ADA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr01
+            (joined
+              (portRef (member AddressA 6))
+              (portRef ADA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net addr00
+            (joined
+              (portRef (member AddressA 7))
+              (portRef ADA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))
+              (portRef ADA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))
+              (portRef ADA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))
+              (portRef ADA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net byteenb7
+            (joined
+              (portRef (member ByteEnB 0))
+              (portRef ADB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net byteenb6
+            (joined
+              (portRef (member ByteEnB 1))
+              (portRef ADB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net byteenb5
+            (joined
+              (portRef (member ByteEnB 2))
+              (portRef ADB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net byteenb4
+            (joined
+              (portRef (member ByteEnB 3))
+              (portRef ADB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net byteenb3
+            (joined
+              (portRef (member ByteEnB 4))
+              (portRef ADB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net byteenb2
+            (joined
+              (portRef (member ByteEnB 5))
+              (portRef ADB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net byteenb1
+            (joined
+              (portRef (member ByteEnB 6))
+              (portRef ADB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net byteenb0
+            (joined
+              (portRef (member ByteEnB 7))
+              (portRef ADB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net byteena7
+            (joined
+              (portRef (member ByteEnA 0))
+              (portRef ADA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net byteena6
+            (joined
+              (portRef (member ByteEnA 1))
+              (portRef ADA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net byteena5
+            (joined
+              (portRef (member ByteEnA 2))
+              (portRef ADA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net byteena4
+            (joined
+              (portRef (member ByteEnA 3))
+              (portRef ADA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net byteena3
+            (joined
+              (portRef (member ByteEnA 4))
+              (portRef ADA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net byteena2
+            (joined
+              (portRef (member ByteEnA 5))
+              (portRef ADA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net byteena1
+            (joined
+              (portRef (member ByteEnA 6))
+              (portRef ADA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net byteena0
+            (joined
+              (portRef (member ByteEnA 7))
+              (portRef ADA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain171
+            (joined
+              (portRef (member DataInB 0))
+              (portRef DIB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain170
+            (joined
+              (portRef (member DataInB 1))
+              (portRef DIB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain169
+            (joined
+              (portRef (member DataInB 2))
+              (portRef DIB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain168
+            (joined
+              (portRef (member DataInB 3))
+              (portRef DIB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain167
+            (joined
+              (portRef (member DataInB 4))
+              (portRef DIB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain166
+            (joined
+              (portRef (member DataInB 5))
+              (portRef DIB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain165
+            (joined
+              (portRef (member DataInB 6))
+              (portRef DIB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain164
+            (joined
+              (portRef (member DataInB 7))
+              (portRef DIB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain163
+            (joined
+              (portRef (member DataInB 8))
+              (portRef DIB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain162
+            (joined
+              (portRef (member DataInB 9))
+              (portRef DIB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain161
+            (joined
+              (portRef (member DataInB 10))
+              (portRef DIB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain160
+            (joined
+              (portRef (member DataInB 11))
+              (portRef DIB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain159
+            (joined
+              (portRef (member DataInB 12))
+              (portRef DIB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain158
+            (joined
+              (portRef (member DataInB 13))
+              (portRef DIB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain157
+            (joined
+              (portRef (member DataInB 14))
+              (portRef DIB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain156
+            (joined
+              (portRef (member DataInB 15))
+              (portRef DIB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain155
+            (joined
+              (portRef (member DataInB 16))
+              (portRef DIB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain154
+            (joined
+              (portRef (member DataInB 17))
+              (portRef DIB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain153
+            (joined
+              (portRef (member DataInB 18))
+              (portRef DIB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain152
+            (joined
+              (portRef (member DataInB 19))
+              (portRef DIB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain151
+            (joined
+              (portRef (member DataInB 20))
+              (portRef DIB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain150
+            (joined
+              (portRef (member DataInB 21))
+              (portRef DIB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain149
+            (joined
+              (portRef (member DataInB 22))
+              (portRef DIB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain148
+            (joined
+              (portRef (member DataInB 23))
+              (portRef DIB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain147
+            (joined
+              (portRef (member DataInB 24))
+              (portRef DIB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain146
+            (joined
+              (portRef (member DataInB 25))
+              (portRef DIB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain145
+            (joined
+              (portRef (member DataInB 26))
+              (portRef DIB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain144
+            (joined
+              (portRef (member DataInB 27))
+              (portRef DIB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain143
+            (joined
+              (portRef (member DataInB 28))
+              (portRef DIB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain142
+            (joined
+              (portRef (member DataInB 29))
+              (portRef DIB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain141
+            (joined
+              (portRef (member DataInB 30))
+              (portRef DIB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain140
+            (joined
+              (portRef (member DataInB 31))
+              (portRef DIB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain139
+            (joined
+              (portRef (member DataInB 32))
+              (portRef DIB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain138
+            (joined
+              (portRef (member DataInB 33))
+              (portRef DIB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain137
+            (joined
+              (portRef (member DataInB 34))
+              (portRef DIB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain136
+            (joined
+              (portRef (member DataInB 35))
+              (portRef DIB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain135
+            (joined
+              (portRef (member DataInB 36))
+              (portRef DIB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain134
+            (joined
+              (portRef (member DataInB 37))
+              (portRef DIB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain133
+            (joined
+              (portRef (member DataInB 38))
+              (portRef DIB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain132
+            (joined
+              (portRef (member DataInB 39))
+              (portRef DIB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain131
+            (joined
+              (portRef (member DataInB 40))
+              (portRef DIB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain130
+            (joined
+              (portRef (member DataInB 41))
+              (portRef DIB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain129
+            (joined
+              (portRef (member DataInB 42))
+              (portRef DIB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain128
+            (joined
+              (portRef (member DataInB 43))
+              (portRef DIB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain127
+            (joined
+              (portRef (member DataInB 44))
+              (portRef DIB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain126
+            (joined
+              (portRef (member DataInB 45))
+              (portRef DIB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain125
+            (joined
+              (portRef (member DataInB 46))
+              (portRef DIB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain124
+            (joined
+              (portRef (member DataInB 47))
+              (portRef DIB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain123
+            (joined
+              (portRef (member DataInB 48))
+              (portRef DIB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain122
+            (joined
+              (portRef (member DataInB 49))
+              (portRef DIB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain121
+            (joined
+              (portRef (member DataInB 50))
+              (portRef DIB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain120
+            (joined
+              (portRef (member DataInB 51))
+              (portRef DIB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain119
+            (joined
+              (portRef (member DataInB 52))
+              (portRef DIB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain118
+            (joined
+              (portRef (member DataInB 53))
+              (portRef DIB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain117
+            (joined
+              (portRef (member DataInB 54))
+              (portRef DIB17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain116
+            (joined
+              (portRef (member DataInB 55))
+              (portRef DIB16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain115
+            (joined
+              (portRef (member DataInB 56))
+              (portRef DIB15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain114
+            (joined
+              (portRef (member DataInB 57))
+              (portRef DIB14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain113
+            (joined
+              (portRef (member DataInB 58))
+              (portRef DIB13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain112
+            (joined
+              (portRef (member DataInB 59))
+              (portRef DIB12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain111
+            (joined
+              (portRef (member DataInB 60))
+              (portRef DIB11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain110
+            (joined
+              (portRef (member DataInB 61))
+              (portRef DIB10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain19
+            (joined
+              (portRef (member DataInB 62))
+              (portRef DIB9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain18
+            (joined
+              (portRef (member DataInB 63))
+              (portRef DIB8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain17
+            (joined
+              (portRef (member DataInB 64))
+              (portRef DIB7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain16
+            (joined
+              (portRef (member DataInB 65))
+              (portRef DIB6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain15
+            (joined
+              (portRef (member DataInB 66))
+              (portRef DIB5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain14
+            (joined
+              (portRef (member DataInB 67))
+              (portRef DIB4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain13
+            (joined
+              (portRef (member DataInB 68))
+              (portRef DIB3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain12
+            (joined
+              (portRef (member DataInB 69))
+              (portRef DIB2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain11
+            (joined
+              (portRef (member DataInB 70))
+              (portRef DIB1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain10
+            (joined
+              (portRef (member DataInB 71))
+              (portRef DIB0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain071
+            (joined
+              (portRef (member DataInA 0))
+              (portRef DIA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain070
+            (joined
+              (portRef (member DataInA 1))
+              (portRef DIA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain069
+            (joined
+              (portRef (member DataInA 2))
+              (portRef DIA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain068
+            (joined
+              (portRef (member DataInA 3))
+              (portRef DIA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain067
+            (joined
+              (portRef (member DataInA 4))
+              (portRef DIA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain066
+            (joined
+              (portRef (member DataInA 5))
+              (portRef DIA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain065
+            (joined
+              (portRef (member DataInA 6))
+              (portRef DIA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain064
+            (joined
+              (portRef (member DataInA 7))
+              (portRef DIA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain063
+            (joined
+              (portRef (member DataInA 8))
+              (portRef DIA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain062
+            (joined
+              (portRef (member DataInA 9))
+              (portRef DIA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain061
+            (joined
+              (portRef (member DataInA 10))
+              (portRef DIA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain060
+            (joined
+              (portRef (member DataInA 11))
+              (portRef DIA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain059
+            (joined
+              (portRef (member DataInA 12))
+              (portRef DIA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain058
+            (joined
+              (portRef (member DataInA 13))
+              (portRef DIA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain057
+            (joined
+              (portRef (member DataInA 14))
+              (portRef DIA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain056
+            (joined
+              (portRef (member DataInA 15))
+              (portRef DIA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain055
+            (joined
+              (portRef (member DataInA 16))
+              (portRef DIA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain054
+            (joined
+              (portRef (member DataInA 17))
+              (portRef DIA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_3_0))))
+          (net datain053
+            (joined
+              (portRef (member DataInA 18))
+              (portRef DIA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain052
+            (joined
+              (portRef (member DataInA 19))
+              (portRef DIA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain051
+            (joined
+              (portRef (member DataInA 20))
+              (portRef DIA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain050
+            (joined
+              (portRef (member DataInA 21))
+              (portRef DIA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain049
+            (joined
+              (portRef (member DataInA 22))
+              (portRef DIA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain048
+            (joined
+              (portRef (member DataInA 23))
+              (portRef DIA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain047
+            (joined
+              (portRef (member DataInA 24))
+              (portRef DIA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain046
+            (joined
+              (portRef (member DataInA 25))
+              (portRef DIA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain045
+            (joined
+              (portRef (member DataInA 26))
+              (portRef DIA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain044
+            (joined
+              (portRef (member DataInA 27))
+              (portRef DIA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain043
+            (joined
+              (portRef (member DataInA 28))
+              (portRef DIA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain042
+            (joined
+              (portRef (member DataInA 29))
+              (portRef DIA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain041
+            (joined
+              (portRef (member DataInA 30))
+              (portRef DIA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain040
+            (joined
+              (portRef (member DataInA 31))
+              (portRef DIA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain039
+            (joined
+              (portRef (member DataInA 32))
+              (portRef DIA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain038
+            (joined
+              (portRef (member DataInA 33))
+              (portRef DIA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain037
+            (joined
+              (portRef (member DataInA 34))
+              (portRef DIA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain036
+            (joined
+              (portRef (member DataInA 35))
+              (portRef DIA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_2_1))))
+          (net datain035
+            (joined
+              (portRef (member DataInA 36))
+              (portRef DIA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain034
+            (joined
+              (portRef (member DataInA 37))
+              (portRef DIA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain033
+            (joined
+              (portRef (member DataInA 38))
+              (portRef DIA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain032
+            (joined
+              (portRef (member DataInA 39))
+              (portRef DIA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain031
+            (joined
+              (portRef (member DataInA 40))
+              (portRef DIA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain030
+            (joined
+              (portRef (member DataInA 41))
+              (portRef DIA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain029
+            (joined
+              (portRef (member DataInA 42))
+              (portRef DIA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain028
+            (joined
+              (portRef (member DataInA 43))
+              (portRef DIA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain027
+            (joined
+              (portRef (member DataInA 44))
+              (portRef DIA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain026
+            (joined
+              (portRef (member DataInA 45))
+              (portRef DIA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain025
+            (joined
+              (portRef (member DataInA 46))
+              (portRef DIA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain024
+            (joined
+              (portRef (member DataInA 47))
+              (portRef DIA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain023
+            (joined
+              (portRef (member DataInA 48))
+              (portRef DIA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain022
+            (joined
+              (portRef (member DataInA 49))
+              (portRef DIA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain021
+            (joined
+              (portRef (member DataInA 50))
+              (portRef DIA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain020
+            (joined
+              (portRef (member DataInA 51))
+              (portRef DIA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain019
+            (joined
+              (portRef (member DataInA 52))
+              (portRef DIA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain018
+            (joined
+              (portRef (member DataInA 53))
+              (portRef DIA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_1_2))))
+          (net datain017
+            (joined
+              (portRef (member DataInA 54))
+              (portRef DIA17 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain016
+            (joined
+              (portRef (member DataInA 55))
+              (portRef DIA16 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain015
+            (joined
+              (portRef (member DataInA 56))
+              (portRef DIA15 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain014
+            (joined
+              (portRef (member DataInA 57))
+              (portRef DIA14 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain013
+            (joined
+              (portRef (member DataInA 58))
+              (portRef DIA13 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain012
+            (joined
+              (portRef (member DataInA 59))
+              (portRef DIA12 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain011
+            (joined
+              (portRef (member DataInA 60))
+              (portRef DIA11 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain010
+            (joined
+              (portRef (member DataInA 61))
+              (portRef DIA10 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain09
+            (joined
+              (portRef (member DataInA 62))
+              (portRef DIA9 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain08
+            (joined
+              (portRef (member DataInA 63))
+              (portRef DIA8 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain07
+            (joined
+              (portRef (member DataInA 64))
+              (portRef DIA7 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain06
+            (joined
+              (portRef (member DataInA 65))
+              (portRef DIA6 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain05
+            (joined
+              (portRef (member DataInA 66))
+              (portRef DIA5 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain04
+            (joined
+              (portRef (member DataInA 67))
+              (portRef DIA4 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain03
+            (joined
+              (portRef (member DataInA 68))
+              (portRef DIA3 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain02
+            (joined
+              (portRef (member DataInA 69))
+              (portRef DIA2 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain01
+            (joined
+              (portRef (member DataInA 70))
+              (portRef DIA1 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))
+          (net datain00
+            (joined
+              (portRef (member DataInA 71))
+              (portRef DIA0 (instanceRef ddr3_wb_dpram_no_72x256_inst_0_0_3))))))))
+  (design ddr3_wb_dpram_no_72x256_inst
+    (cellRef ddr3_wb_dpram_no_72x256_inst
+      (libraryRef ORCLIB)))
+)

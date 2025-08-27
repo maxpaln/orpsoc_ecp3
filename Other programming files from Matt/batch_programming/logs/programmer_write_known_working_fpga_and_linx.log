@@ -1,0 +1,32 @@
+			Lattice Semiconductor Corporation.
+			Lattice Programmer Diamond (64-bit) 3.4.1.213  Patch Version(s) 124286 Command Line (Database V3.4.1)
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 7 Service Pack 1
+ 64-bit
+ Intel(R) Core(TM) i7 CPU       Q 840  @ 1.87GHz
+
+
+USB V2.0 detected.
+
+Check configuration setup: Start.
+JTAG Chain Verification. No Errors.
+Check configuration setup: Successful.
+Device1 LFE5UM-85F: MX25L6405: SPI Flash Erase,Program,Verify
+Initializing...
+IDCode Checking...
+Enabling...
+Erasing...
+
+SDR 16   TDI(00A0)
+Expected TDO(00FF)
+Expected MASK(C100)
+Received TDO(FFFF)
+Bits Errors...
+Verification Error...when Processing function: 'ERASE'
+
+Failed to Erase the sector address h00220000. The sector could be secured.
+Operation: unsuccessful.

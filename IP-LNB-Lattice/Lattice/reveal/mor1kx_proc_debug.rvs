@@ -1,0 +1,774 @@
+<Project ModBy="Analyzer" Name="E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/reveal/mor1kx_proc_debug.rvs" Date="2015-04-08">
+ <Core Name="wishbone_domain">
+  <Setting>
+   <Capture SamplesPerTrig="2048" NumTrigsCap="1"/>
+   <Event EventCnt="0" CntEnableRun="0"/>
+   <TrigSetting PreTrgSamples="" AND_ALL="0" PostTrgSamples="" TURadix="0"/>
+  </Setting>
+  <Dataset Name="Base">
+   <Trace>
+    <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req"/>
+    <Bus Name="wb2ddr_req_data_bst_len" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:34"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:35"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:36"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:37"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:38"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:39"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:40"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:41"/>
+    </Bus>
+    <Bus Name="wb2ddr_req_data_ack_early" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:33"/>
+    </Bus>
+    <Bus Name="wb2ddr_req_data_we" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:32"/>
+    </Bus>
+    <Bus Name="wb2ddr_req_data_addr" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:7"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:8"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:9"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:10"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:11"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:12"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:13"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:14"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:15"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:16"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:17"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:18"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:19"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:20"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:21"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:22"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:23"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:24"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:25"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:26"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:27"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:28"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:29"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:30"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/wb2ddr_req_data:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_stb"/>
+    <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_cyc"/>
+    <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_cti" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_cti:0"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_cti:1"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_cti:2"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_bte" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_bte:0"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_bte:1"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_we"/>
+    <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_sel" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_sel:0"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_sel:1"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_sel:2"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_sel:3"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_adr" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:0"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:1"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:2"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:3"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:4"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:5"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:6"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:7"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:8"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:9"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:10"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:11"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:12"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:13"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:14"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:15"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:16"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:17"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:18"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:19"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:20"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:21"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:22"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:23"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:24"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:25"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:26"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:27"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:28"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:29"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:30"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_adr:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/wb_m2s_ddr3A_dat" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:0"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:1"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:2"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:3"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:4"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:5"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:6"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:7"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:8"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:9"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:10"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:11"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:12"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:13"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:14"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:15"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:16"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:17"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:18"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:19"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:20"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:21"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:22"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:23"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:24"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:25"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:26"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:27"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:28"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:29"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:30"/>
+     <Sig Name="i_orpsoc_top/wb_m2s_ddr3A_dat:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_ack"/>
+    <Bus Name="i_orpsoc_top/wb_s2m_ddr3A_dat" Radix="0">
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:0"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:1"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:2"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:3"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:4"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:5"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:6"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:7"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:8"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:9"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:10"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:11"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:12"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:13"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:14"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:15"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:16"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:17"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:18"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:19"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:20"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:21"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:22"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:23"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:24"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:25"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:26"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:27"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:28"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:29"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:30"/>
+     <Sig Name="i_orpsoc_top/wb_s2m_ddr3A_dat:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_epcr:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_ctrl_cappuccino/spr_eear:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_decode_execute_cappuccino/pc_execute_o:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfa_o:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/execute_rfb_o:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rden_i"/>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdad_i:4"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/rdda_o:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rden_i"/>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdad_i:4"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/rdda_o:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wren_i"/>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrad_i:4"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfa/wrda_i:31"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wren_i"/>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrad_i:4"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i" Radix="0">
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:0"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:1"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:2"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:3"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:4"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:5"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:6"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:7"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:8"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:9"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:10"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:11"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:12"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:13"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:14"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:15"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:16"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:17"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:18"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:19"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:20"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:21"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:22"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:23"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:24"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:25"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:26"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:27"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:28"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:29"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:30"/>
+     <Sig Name="i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_rf_cappuccino/rfb/wrda_i:31"/>
+    </Bus>
+   </Trace>
+   <Trigger>
+    <TU Operator="0" Name="MC_STB_ACK" ID="1" Value="11" Radix="0"/>
+    <TU Operator="0" Name="MC_ADR" ID="2" Value="07fffa58" Radix="3"/>
+    <TU Operator="0" Name="MC_WE" ID="3" Value="1" Radix="0"/>
+    <TU Operator="1" Name="EPCR" ID="4" Value="00000000" Radix="3"/>
+    <TU Operator="0" Name="MOR_I_STB_ACK" ID="5" Value="11" Radix="0"/>
+    <TU Operator="0" Name="MOR_I_ADR" ID="6" Value="00002ea0" Radix="3"/>
+    <TU Operator="0" Name="MOR_D_STB_ACK" ID="7" Value="11" Radix="0"/>
+    <TU Operator="0" Name="MOR_D_WE" ID="8" Value="1" Radix="0"/>
+    <TU Operator="0" Name="MOR_D_ADR" ID="9" Value="00000000" Radix="3"/>
+    <TU Operator="0" Name="PC_EXE" ID="10" Value="600" Radix="3"/>
+    <TE Enable="0" Expression="PC_EXE" Name="TE1" ID="1"/>
+    <TE Enable="1" Expression="MC_STB_ACK &amp; MC_ADR" Name="TE2" ID="2"/>
+   </Trigger>
+  </Dataset>
+ </Core>
+ <Core Name="ddr3_domain">
+  <Setting>
+   <Capture SamplesPerTrig="8" NumTrigsCap="1"/>
+   <Event EventCnt="0" CntEnableRun="0"/>
+   <TrigSetting PreTrgSamples="" AND_ALL="0" PostTrgSamples="" TURadix="0"/>
+  </Setting>
+  <Dataset Name="Base">
+   <Trace>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_bst_len:7"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_we"/>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:7"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:8"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:9"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:10"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:11"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:12"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:13"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:14"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:15"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:16"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:17"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:18"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:19"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:20"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:21"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:22"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:23"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:24"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:25"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:26"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:27"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:28"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:29"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:30"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_inst_addr:31"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:7"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:8"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:9"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:10"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:11"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:12"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:13"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:14"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:15"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:16"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:17"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:18"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:19"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:20"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:21"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:22"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:23"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:24"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_addr:25"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_datain_rdy"/>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_data_mask:7"/>
+    </Bus>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:7"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:8"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:9"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:10"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:11"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:12"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:13"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:14"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:15"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:16"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:17"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:18"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:19"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:20"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:21"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:22"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:23"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:24"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:25"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:26"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:27"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:28"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:29"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:30"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:31"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:32"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:33"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:34"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:35"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:36"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:37"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:38"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:39"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:40"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:41"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:42"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:43"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:44"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:45"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:46"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:47"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:48"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:49"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:50"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:51"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:52"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:53"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:54"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:55"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:56"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:57"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:58"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:59"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:60"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:61"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:62"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_wdata:63"/>
+    </Bus>
+    <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_read_data_valid"/>
+    <Bus Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata" Radix="0">
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:0"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:1"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:2"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:3"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:4"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:5"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:6"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:7"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:8"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:9"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:10"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:11"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:12"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:13"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:14"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:15"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:16"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:17"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:18"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:19"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:20"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:21"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:22"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:23"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:24"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:25"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:26"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:27"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:28"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:29"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:30"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:31"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:32"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:33"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:34"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:35"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:36"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:37"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:38"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:39"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:40"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:41"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:42"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:43"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:44"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:45"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:46"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:47"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:48"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:49"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:50"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:51"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:52"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:53"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:54"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:55"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:56"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:57"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:58"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:59"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:60"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:61"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:62"/>
+     <Sig Name="i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/wb_to_ddr3/ddr3_rdata:63"/>
+    </Bus>
+   </Trace>
+   <Trigger>
+    <TU Operator="0" Name="CMD_ACK" ID="1" Value="1" Radix="0"/>
+    <TU Operator="0" Name="INST_ADDR" ID="2" Value="00000100" Radix="3"/>
+    <TU Operator="0" Name="INST_NEW" ID="3" Value="1" Radix="0"/>
+    <TU Operator="0" Name="DIN_RDY" ID="4" Value="1" Radix="0"/>
+    <TU Operator="0" Name="RD_VLD" ID="5" Value="1" Radix="0"/>
+    <TU Operator="0" Name="CMD_WE" ID="6" Value="10" Radix="0"/>
+    <TE Enable="1" Expression="(INST_NEW &amp; INST_ADDR) then (DIN_RDY | RD_VLD)" Name="TE1" ID="1"/>
+   </Trigger>
+  </Dataset>
+ </Core>
+</Project>

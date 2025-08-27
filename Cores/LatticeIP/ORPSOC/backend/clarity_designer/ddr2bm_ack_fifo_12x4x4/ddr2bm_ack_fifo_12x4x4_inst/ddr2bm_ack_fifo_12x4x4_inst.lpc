@@ -1,0 +1,53 @@
+[Device]
+Family=ecp5um
+PartType=LFE5UM-85F
+PartName=LFE5UM-85F-7BG756C
+SpeedGrade=7
+Package=CABGA756
+OperatingCondition=COM
+Status=C
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=FIFO_DC
+CoreRevision=5.7
+ModuleName=ddr2bm_ack_fifo_12x4x4_inst
+SourceFormat=verilog
+ParameterFileVersion=1.0
+Date=08/12/2014
+Time=15:41:21
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+FIFOImp=LUT Based
+Depth=4
+Width=12
+RDepth=4
+RWidth=12
+regout=0
+ClockEn=0
+CtrlByRdEn=0
+EmpFlg=0
+PeMode=Static - Dual Threshold
+PeAssert=10
+PeDeassert=12
+FullFlg=0
+PfMode=Static - Dual Threshold
+PfAssert=508
+PfDeassert=506
+Reset=Async
+Reset1=Sync
+RDataCount=0
+WDataCount=0
+EnECC=0
+
+[Command]
+cmd_line= -w -n ddr2bm_ack_fifo_12x4x4_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type ebfifo -depth 4 -width 12 -pfu_fifo -reset_rel SYNC -pe -1 -pf -1

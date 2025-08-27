@@ -1,0 +1,1072 @@
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Mon Mar 21 13:13:35 2016
+#
+
+
+Top view:               IP_LNB_Lattice_top
+Requested Frequency:    2.4 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |Timing report estimates place and route data. Please look at the place and route timing report for final timing.
+
+@N: MT322 |Clock constraints cover only FF-to-FF paths associated with the clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: -1.240
+
+                                                      Requested     Estimated     Requested     Estimated                 Clock        Clock                
+Starting Clock                                        Frequency     Frequency     Period        Period        Slack       Type         Group                
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+IP_LNB_Lattice_top|RGMIIA_RXC                         389.4 MHz     331.0 MHz     2.568         3.022         -0.453      inferred     Autoconstr_clkgroup_1
+IP_LNB_Lattice_top|RGMIIB_RXC                         389.4 MHz     331.0 MHz     2.568         3.022         -0.453      inferred     Autoconstr_clkgroup_0
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     2.4 MHz       300.8 MHz     412.903       3.325         409.579     inferred     Autoconstr_clkgroup_6
+ddr_clks_ddr3_mem_ctrl|clkos                          443.5 MHz     376.9 MHz     2.255         2.653         -0.398      inferred     Autoconstr_clkgroup_4
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            303.5 MHz     258.0 MHz     3.295         3.877         -0.582      inferred     Autoconstr_clkgroup_3
+orpsoc_top_Z16|clk_125                                255.7 MHz     217.3 MHz     3.911         4.601         -0.690      inferred     Autoconstr_clkgroup_5
+pll_IP_LNB|CLKOS3_inferred_clock                      80.7 MHz      73.8 MHz      12.392        13.558        -1.166      inferred     Autoconstr_clkgroup_2
+System                                                233.0 MHz     198.0 MHz     4.292         5.050         -0.757      system       system_clkgroup      
+============================================================================================================================================================
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                                                                                |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                                           Ending                                             |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                             System                                             |  0.000       0.000   |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             IP_LNB_Lattice_top|RGMIIB_RXC                      |  0.000       -0.128  |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             IP_LNB_Lattice_top|RGMIIA_RXC                      |  0.000       -0.128  |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             pll_IP_LNB|CLKOS3_inferred_clock                   |  0.000       -0.136  |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         |  0.000       -1.240  |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             ddr_clks_ddr3_mem_ctrl|clkos                       |  0.000       -0.030  |  No paths    -      |  No paths    -      |  No paths    -    
+System                                             orpsoc_top_Z16|clk_125                             |  0.000       -1.240  |  No paths    -      |  No paths    -      |  No paths    -    
+IP_LNB_Lattice_top|RGMIIB_RXC                      System                                             |  0.000       0.527   |  No paths    -      |  No paths    -      |  No paths    -    
+IP_LNB_Lattice_top|RGMIIB_RXC                      IP_LNB_Lattice_top|RGMIIB_RXC                      |  0.000       0.379   |  No paths    -      |  No paths    -      |  No paths    -    
+IP_LNB_Lattice_top|RGMIIA_RXC                      System                                             |  0.000       0.527   |  No paths    -      |  No paths    -      |  No paths    -    
+IP_LNB_Lattice_top|RGMIIA_RXC                      IP_LNB_Lattice_top|RGMIIA_RXC                      |  0.000       0.379   |  No paths    -      |  No paths    -      |  No paths    -    
+pll_IP_LNB|CLKOS3_inferred_clock                   System                                             |  0.000       0.411   |  No paths    -      |  No paths    -      |  No paths    -    
+pll_IP_LNB|CLKOS3_inferred_clock                   pll_IP_LNB|CLKOS3_inferred_clock                   |  0.000       -0.717  |  No paths    -      |  No paths    -      |  No paths    -    
+pll_IP_LNB|CLKOS3_inferred_clock                   ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         System                                             |  0.000       0.527   |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         pll_IP_LNB|CLKOS3_inferred_clock                   |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         |  0.000       -0.685  |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         orpsoc_top_Z16|clk_125                             |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock  |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|clkos                       System                                             |  0.000       0.559   |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|clkos                       ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+ddr_clks_ddr3_mem_ctrl|clkos                       ddr_clks_ddr3_mem_ctrl|clkos                       |  0.000       0.379   |  No paths    -      |  No paths    -      |  No paths    -    
+orpsoc_top_Z16|clk_125                             System                                             |  0.000       0.527   |  No paths    -      |  No paths    -      |  No paths    -    
+orpsoc_top_Z16|clk_125                             ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock         |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+orpsoc_top_Z16|clk_125                             orpsoc_top_Z16|clk_125                             |  0.000       -0.717  |  No paths    -      |  No paths    -      |  No paths    -    
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock  System                                             |  0.000       0.587   |  No paths    -      |  No paths    -      |  No paths    -    
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock  pll_IP_LNB|CLKOS3_inferred_clock                   |  Diff grp    -       |  No paths    -      |  No paths    -      |  No paths    -    
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock  |  0.000       0.679   |  No paths    -      |  No paths    -      |  No paths    -    
+=============================================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: IP_LNB_Lattice_top|RGMIIA_RXC
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                              Starting                                                             Arrival          
+Instance                                      Reference                         Type         Pin     Net           Time        Slack
+                                              Clock                                                                                 
+------------------------------------------------------------------------------------------------------------------------------------
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_0             IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout7     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_2             IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout6     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_4             IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout5     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_6             IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout4     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_8             IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout3     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_10            IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout2     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_12            IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout1     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_14            IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX      Q       edataout0     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.fifo_pfu_0_0     IP_LNB_Lattice_top|RGMIIA_RXC     DPR16X4C     DO3     rdataout7     0.527       0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.fifo_pfu_0_1     IP_LNB_Lattice_top|RGMIIA_RXC     DPR16X4C     DO3     rdataout3     0.527       0.379
+====================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                       Starting                                                            Required          
+Instance                               Reference                         Type        Pin     Net           Time         Slack
+                                       Clock                                                                                 
+-----------------------------------------------------------------------------------------------------------------------------
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_0      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       rdataout7     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_1      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout7     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_3      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout6     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_5      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout5     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_7      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout4     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_8      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       rdataout3     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_9      IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout3     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_11     IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout2     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_13     IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout1     0.148        0.379
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_15     IP_LNB_Lattice_top|RGMIIA_RXC     FD1P3DX     D       edataout0     0.148        0.379
+=============================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             0.148
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 0.379
+
+    Number of logic level(s):                0
+    Starting point:                          i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_0 / Q
+    Ending point:                            i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_1 / D
+    The start point is clocked by            IP_LNB_Lattice_top|RGMIIA_RXC [rising] on pin CK
+    The end   point is clocked by            IP_LNB_Lattice_top|RGMIIA_RXC [rising] on pin CK
+
+Instance / Net                                    Pin      Pin               Arrival     No. of    
+Name                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------------------
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_0     FD1P3DX     Q        Out     0.527     0.527       -         
+edataout7                             Net         -        -       -         -           1         
+i_RGMIIA.i0_rgmii_fifo_rx2tx.FF_1     FD1P3DX     D        In      0.000     0.527       -         
+===================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: IP_LNB_Lattice_top|RGMIIB_RXC
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                              Starting                                                             Arrival          
+Instance                                      Reference                         Type         Pin     Net           Time        Slack
+                                              Clock                                                                                 
+------------------------------------------------------------------------------------------------------------------------------------
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_0             IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout7     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_2             IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout6     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_4             IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout5     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_6             IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout4     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_8             IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout3     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_10            IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout2     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_12            IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout1     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_14            IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX      Q       edataout0     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.fifo_pfu_0_0     IP_LNB_Lattice_top|RGMIIB_RXC     DPR16X4C     DO3     rdataout7     0.527       0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.fifo_pfu_0_1     IP_LNB_Lattice_top|RGMIIB_RXC     DPR16X4C     DO3     rdataout3     0.527       0.379
+====================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                       Starting                                                            Required          
+Instance                               Reference                         Type        Pin     Net           Time         Slack
+                                       Clock                                                                                 
+-----------------------------------------------------------------------------------------------------------------------------
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_0      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       rdataout7     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_1      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout7     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_3      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout6     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_5      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout5     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_7      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout4     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_8      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       rdataout3     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_9      IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout3     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_11     IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout2     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_13     IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout1     0.148        0.379
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_15     IP_LNB_Lattice_top|RGMIIB_RXC     FD1P3DX     D       edataout0     0.148        0.379
+=============================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             0.148
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 0.379
+
+    Number of logic level(s):                0
+    Starting point:                          i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_0 / Q
+    Ending point:                            i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_1 / D
+    The start point is clocked by            IP_LNB_Lattice_top|RGMIIB_RXC [rising] on pin CK
+    The end   point is clocked by            IP_LNB_Lattice_top|RGMIIB_RXC [rising] on pin CK
+
+Instance / Net                                    Pin      Pin               Arrival     No. of    
+Name                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------------------
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_0     FD1P3DX     Q        Out     0.527     0.527       -         
+edataout7                             Net         -        -       -         -           1         
+i_RGMIIB.i0_rgmii_fifo_rx2tx.FF_1     FD1P3DX     D        In      0.000     0.527       -         
+===================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                    Starting                                                                                               Arrival          
+Instance                                            Reference                                             Type        Pin     Net                          Time        Slack
+                                                    Clock                                                                                                                   
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_dlyd       clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3AX     Q       ddr3_rst_n                   0.587       0.587
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[0]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_0     0.587       0.679
+i_orpsoc_top.clkgen0.wb_rst_cnt[0]                  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       wb_rst_cnt[0]                0.587       0.679
+i_orpsoc_top.clkgen0.wb_rst_dlyd                    clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       wb_rst_dlyd                  0.662       0.779
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[1]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_1     0.559       0.884
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[2]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_2     0.559       0.884
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[3]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_3     0.559       0.884
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[4]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_4     0.559       0.884
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[5]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_5     0.559       0.884
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[6]     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX     Q       un2_ddr3_rst_cnt_1_axb_6     0.559       0.884
+============================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                                       Starting                                                                                                      Required          
+Instance                                                                                                                               Reference                                             Type              Pin           Net                     Time         Slack
+                                                                                                                                       Clock                                                                                                                           
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_ddr3_mem_ctrl                                           clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     ddr3_mem_ctrl     mem_rst_n     ddr3_rst_n              0.000        0.587
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_ddr3_mem_ctrl                                           clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     ddr3_mem_ctrl     rst_n         ddr3_rst_n              0.000        0.587
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_cnt[0]                                                                                        clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX           D             ddr3_rst_cnt_RNO[0]     0.148        0.679
+i_orpsoc_top.clkgen0.wb_rst_cnt[0]                                                                                                     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     FD1S3IX           D             wb_rst_cnt_0[0]         0.148        0.679
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_alu_0      clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     ALU54B            RST0          or1k_rst                0.000        0.779
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_alu_1      clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     ALU54B            RST0          or1k_rst                0.000        0.779
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_mult_0     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     MULT18X18D        RST0          or1k_rst                0.000        0.779
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_mult_1     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     MULT18X18D        RST0          or1k_rst                0.000        0.779
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_mult_2     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     MULT18X18D        RST0          or1k_rst                0.000        0.779
+i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino\.mor1kx_cpu.mor1kx_execute_alu.genblk2\.mult_32x32_inst.mult_32x32_inst_inst.dsp_mult_3     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     MULT18X18D        RST0          or1k_rst                0.000        0.779
+=======================================================================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.587
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             0.000
+    - Clock delay at ending point:           0.000 (ideal)
+0.000
+    = Slack (non-critical) :                 0.587
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_dlyd / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_ddr3_mem_ctrl / mem_rst_n
+    The start point is clocked by            clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock [rising] on pin CK
+    The end   point is clocked by            System [rising]
+
+Instance / Net                                                                                                     Pin           Pin               Arrival     No. of    
+Name                                                                                             Type              Name          Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.clkgen0.ecp5_ddr3\.ddr3_rst_dlyd                                                    FD1S3AX           Q             Out     0.587     0.587       -         
+ddr3_rst_n                                                                                       Net               -             -       -         -           3         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_ddr3_mem_ctrl     ddr3_mem_ctrl     mem_rst_n     In      0.000     0.587       -         
+=========================================================================================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: ddr_clks_ddr3_mem_ctrl|clkos
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                                                      Starting                                                                 Arrival          
+Instance                                                                                                              Reference                        Type        Pin     Net                 Time        Slack
+                                                                                                                      Clock                                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d1           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX     Q       lock_d1             0.527       0.379
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.dll_rst           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3BX     Q       dll_rst             0.559       0.559
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.cs_memsync[4]     ddr_clks_ddr3_mem_ctrl|clkos     FD1P3DX     Q       cs_memsync_Q[4]     0.641       0.641
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.cs_memsync[5]     ddr_clks_ddr3_mem_ctrl|clkos     FD1P3DX     Q       freeze              0.650       0.650
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.count[1]          ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX     Q       count[1]            0.622       0.714
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.flag[1]           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX     Q       flag[1]             0.622       0.714
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.count[0]          ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX     Q       count[0]            0.636       0.728
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.cs_memsync[3]     ddr_clks_ddr3_mem_ctrl|clkos     FD1P3DX     Q       cs_memsync[3]       0.639       0.732
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.cs_memsync[1]     ddr_clks_ddr3_mem_ctrl|clkos     FD1P3BX     Q       uddcntln_sync       0.641       0.733
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.flag[0]           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX     Q       flag[0]             0.641       0.733
+================================================================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                      Starting                                                                         Required          
+Instance                                                                                                              Reference                        Type              Pin         Net               Time         Slack
+                                                                                                                      Clock                                                                                              
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d2           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX           D           lock_d1           0.148        0.379
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_DDRDLLA                    ddr_clks_ddr3_mem_ctrl|clkos     DDRDLLA           RST         dll_rst           0.000        0.559
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_ECLKSYNCB                  ddr_clks_ddr3_mem_ctrl|clkos     ECLKSYNCB         STOP        stop              0.000        0.641
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_DDRDLLA                    ddr_clks_ddr3_mem_ctrl|clkos     DDRDLLA           FREEZE      freeze            0.000        0.650
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_CLKDIVF                    ddr_clks_ddr3_mem_ctrl|clkos     CLKDIVF           RST         ddr_rst           0.000        0.676
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_ddr3_mem_ctrl                          ddr_clks_ddr3_mem_ctrl|clkos     ddr3_mem_ctrl     ddr_rst     ddr_rst           0.000        0.676
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.count[1]          ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX           D           N_15_i            0.148        0.714
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.flag[1]           ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX           D           N_289_i           0.148        0.714
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.count[0]          ddr_clks_ddr3_mem_ctrl|clkos     FD1S3DX           D           N_17_i            0.148        0.728
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.cs_memsync[3]     ddr_clks_ddr3_mem_ctrl|clkos     FD1P3DX           D           ns_memsync[3]     0.148        0.732
+=========================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             0.148
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 0.379
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d1 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d2 / D
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|clkos [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|clkos [rising] on pin CK
+
+Instance / Net                                                                                                              Pin      Pin               Arrival     No. of    
+Name                                                                                                            Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d1     FD1S3DX     Q        Out     0.527     0.527       -         
+lock_d1                                                                                                         Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.lock_d2     FD1S3DX     D        In      0.000     0.527       -         
+=============================================================================================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                                                                      Starting                                                                               Arrival           
+Instance                                                                                                                              Reference                                      Type        Pin     Net                 Time        Slack 
+                                                                                                                                      Clock                                                                                                    
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_51     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_7              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_52     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_6              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_53     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_5              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_54     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_4              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_55     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_3              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_56     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_2              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_57     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_1              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_58     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       rptr_0              0.559       -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2buf_addr[0]                                                                    ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       ddr2buf_addr[0]     0.604       -0.640
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2buf_addr[1]                                                                    ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     FD1P3DX     Q       ddr2buf_addr[1]     0.604       -0.640
+===============================================================================================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                                              Starting                                                                       Required           
+Instance                                                                                                                                      Reference                                      Type       Pin       Net        Time         Slack 
+                                                                                                                                              Clock                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB5      rptr_0     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB6      rptr_1     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB7      rptr_2     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB8      rptr_3     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB9      rptr_4     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB10     rptr_5     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB11     rptr_6     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB12     rptr_7     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB5      rptr_0     1.244        -0.685
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0     ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock     DP16KD     ADB6      rptr_1     1.244        -0.685
+================================================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.559
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.685
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_51 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / ADB12
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                            Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type        Name      Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_51             FD1P3DX     Q         Out     0.559     0.559       -         
+rptr_7                                                                                                                                        Net         -         -       -         -           2         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD      ADB12     In      0.000     0.559       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 2: 
+    Propagation time:                        0.559
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.685
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_52 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / ADB11
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                            Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type        Name      Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_52             FD1P3DX     Q         Out     0.559     0.559       -         
+rptr_6                                                                                                                                        Net         -         -       -         -           2         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD      ADB11     In      0.000     0.559       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 3: 
+    Propagation time:                        0.559
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.685
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_53 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / ADB10
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                            Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type        Name      Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_53             FD1P3DX     Q         Out     0.559     0.559       -         
+rptr_5                                                                                                                                        Net         -         -       -         -           2         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD      ADB10     In      0.000     0.559       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 4: 
+    Propagation time:                        0.559
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.685
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_54 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / ADB9
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                            Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_54             FD1P3DX     Q        Out     0.559     0.559       -         
+rptr_4                                                                                                                                        Net         -        -       -         -           2         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD      ADB9     In      0.000     0.559       -         
+===========================================================================================================================================================================================================
+
+
+Path information for path number 5: 
+    Propagation time:                        0.559
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.685
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_55 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / ADB8
+    The start point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CK
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                            Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_55             FD1P3DX     Q        Out     0.559     0.559       -         
+rptr_3                                                                                                                                        Net         -        -       -         -           2         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD      ADB8     In      0.000     0.559       -         
+===========================================================================================================================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: orpsoc_top_Z16|clk_125
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                                                                      Starting                                                  Arrival           
+Instance                                                                                                                              Reference                  Type        Pin     Net        Time        Slack 
+                                                                                                                                      Clock                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_60     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_8     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_61     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_7     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_62     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_6     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_63     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_5     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_64     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_4     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_65     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_3     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_66     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_2     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_67     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_1     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_68     orpsoc_top_Z16|clk_125     FD1P3DX     Q       rptr_0     0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.FF_78     orpsoc_top_Z16|clk_125     FD1P3DX     Q       wptr_8     0.587       -0.657
+==================================================================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                                              Starting                                                     Required           
+Instance                                                                                                                                      Reference                  Type         Pin       Net        Time         Slack 
+                                                                                                                                              Clock                                                                           
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR4      rptr_0     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR5      rptr_1     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR6      rptr_2     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR7      rptr_3     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR8      rptr_4     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR9      rptr_5     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR10     rptr_6     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR11     rptr_7     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     PDPW16KD     ADR12     rptr_8     1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     orpsoc_top_Z16|clk_125     DP16KD       ADA4      wptr_0     1.244        -0.657
+==============================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_60 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / ADR12
+    The start point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CK
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name      Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_60             FD1P3DX      Q         Out     0.527     0.527       -         
+rptr_8                                                                                                                                        Net          -         -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     ADR12     In      0.000     0.527       -         
+=============================================================================================================================================================================================================
+
+
+Path information for path number 2: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_61 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / ADR11
+    The start point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CK
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name      Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_61             FD1P3DX      Q         Out     0.527     0.527       -         
+rptr_7                                                                                                                                        Net          -         -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     ADR11     In      0.000     0.527       -         
+=============================================================================================================================================================================================================
+
+
+Path information for path number 3: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_62 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / ADR10
+    The start point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CK
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin       Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name      Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_62             FD1P3DX      Q         Out     0.527     0.527       -         
+rptr_6                                                                                                                                        Net          -         -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     ADR10     In      0.000     0.527       -         
+=============================================================================================================================================================================================================
+
+
+Path information for path number 4: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_63 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / ADR9
+    The start point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CK
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_63             FD1P3DX      Q        Out     0.527     0.527       -         
+rptr_5                                                                                                                                        Net          -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     ADR9     In      0.000     0.527       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 5: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_64 / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / ADR8
+    The start point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CK
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.FF_64             FD1P3DX      Q        Out     0.527     0.527       -         
+rptr_4                                                                                                                                        Net          -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     ADR8     In      0.000     0.527       -         
+============================================================================================================================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: pll_IP_LNB|CLKOS3_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                      Starting                                                                    Arrival           
+Instance                                                              Reference                            Type        Pin     Net                Time        Slack 
+                                                                      Clock                                                                                         
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[0]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[0]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[1]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[1]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[2]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[2]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[3]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[3]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[4]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[4]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[5]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[5]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[6]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[6]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[7]       pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_be[7]       0.527       -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_addr[0]     pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_addr[0]     0.604       -0.640
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_addr[1]     pll_IP_LNB|CLKOS3_inferred_clock     FD1P3DX     Q       wb2buf_addr[1]     0.604       -0.640
+====================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                                                    Starting                                                                    Required           
+Instance                                                                                                                                            Reference                            Type       Pin      Net                Time         Slack 
+                                                                                                                                                    Clock                                                                                          
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA0     wb2buf_be[0]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA1     wb2buf_be[1]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA0     wb2buf_be[2]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA1     wb2buf_be[3]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_2_1     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA0     wb2buf_be[4]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_2_1     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA1     wb2buf_be[5]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_3_0     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA0     wb2buf_be[6]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_3_0     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA1     wb2buf_be[7]       1.244        -0.717
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA4     wb2buf_addr[0]     1.244        -0.640
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     pll_IP_LNB|CLKOS3_inferred_clock     DP16KD     ADA5     wb2buf_addr[1]     1.244        -0.640
+===================================================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[0] / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3 / ADA0
+    The start point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CK
+    The end   point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CLKA
+
+Instance / Net                                                                                                                                                  Pin      Pin               Arrival     No. of    
+Name                                                                                                                                                Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[0]                                                                                     FD1P3DX     Q        Out     0.527     0.527       -         
+wb2buf_be[0]                                                                                                                                        Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     DP16KD      ADA0     In      0.000     0.527       -         
+=================================================================================================================================================================================================================
+
+
+Path information for path number 2: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[1] / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3 / ADA1
+    The start point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CK
+    The end   point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CLKA
+
+Instance / Net                                                                                                                                                  Pin      Pin               Arrival     No. of    
+Name                                                                                                                                                Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[1]                                                                                     FD1P3DX     Q        Out     0.527     0.527       -         
+wb2buf_be[1]                                                                                                                                        Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_0_3     DP16KD      ADA1     In      0.000     0.527       -         
+=================================================================================================================================================================================================================
+
+
+Path information for path number 3: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[2] / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2 / ADA0
+    The start point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CK
+    The end   point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CLKA
+
+Instance / Net                                                                                                                                                  Pin      Pin               Arrival     No. of    
+Name                                                                                                                                                Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[2]                                                                                     FD1P3DX     Q        Out     0.527     0.527       -         
+wb2buf_be[2]                                                                                                                                        Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2     DP16KD      ADA0     In      0.000     0.527       -         
+=================================================================================================================================================================================================================
+
+
+Path information for path number 4: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[3] / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2 / ADA1
+    The start point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CK
+    The end   point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CLKA
+
+Instance / Net                                                                                                                                                  Pin      Pin               Arrival     No. of    
+Name                                                                                                                                                Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[3]                                                                                     FD1P3DX     Q        Out     0.527     0.527       -         
+wb2buf_be[3]                                                                                                                                        Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_1_2     DP16KD      ADA1     In      0.000     0.527       -         
+=================================================================================================================================================================================================================
+
+
+Path information for path number 5: 
+    Propagation time:                        0.527
+    + Clock delay at starting point:         0.000 (ideal)
+    - Requested Period:                      0.000
+    - Hold time:                             1.244
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (non-critical) :                 -0.717
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[4] / Q
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_2_1 / ADA0
+    The start point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CK
+    The end   point is clocked by            pll_IP_LNB|CLKOS3_inferred_clock [rising] on pin CLKA
+
+Instance / Net                                                                                                                                                  Pin      Pin               Arrival     No. of    
+Name                                                                                                                                                Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.wb2buf_be[4]                                                                                     FD1P3DX     Q        Out     0.527     0.527       -         
+wb2buf_be[4]                                                                                                                                        Net         -        -       -         -           1         
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst.ddr3_wb_dpram_no_72x256_inst_0_2_1     DP16KD      ADA0     In      0.000     0.527       -         
+=================================================================================================================================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: System
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                                                                         Starting                                     Arrival           
+Instance                                                                                                                                 Reference     Type     Pin     Net           Time        Slack 
+                                                                                                                                         Clock                                                          
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t19     System        AND2     Z       rden_i        0.000       -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t20     System        AND2     Z       wren_i        0.000       -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t20     System        AND2     Z       rden_i        0.000       -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t21     System        AND2     Z       wren_i        0.000       -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.XOR2_t0                       System        XOR2     Z       r_gdata_1     0.000       -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.XOR2_t1      System        XOR2     Z       r_gdata_7     0.000       -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.XOR2_t1                       System        XOR2     Z       r_gdata_0     0.000       -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.XOR2_t2      System        XOR2     Z       r_gdata_6     0.000       -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.bm2ddr_inst_fifo_41x4x4.bm2ddr_inst_fifo_41x4x4_inst_inst.XOR2_t2                     System        XOR2     Z       r_gdata_1     0.000       -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.XOR2_t2                       System        XOR2     Z       w_gdata_1     0.000       -0.148
+========================================================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                                                                              Starting                                         Required           
+Instance                                                                                                                                      Reference     Type         Pin     Net           Time         Slack 
+                                                                                                                                              Clock                                                               
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     System        DP16KD       CEA     wren_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     System        DP16KD       CEB     rden_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     System        PDPW16KD     CER     rden_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     System        PDPW16KD     CEW     wren_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0     System        DP16KD       CEA     wren_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0     System        DP16KD       CEB     rden_i        1.240        -1.240
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.FF_30                              System        FD1P3DX      D       r_gdata_1     0.148        -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.FF_31                              System        FD1P3DX      D       r_gdata_0     0.148        -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.FF_39                              System        FD1P3DX      D       w_gdata_1     0.148        -0.148
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst.FF_40                              System        FD1P3DX      D       w_gdata_0     0.148        -0.148
+==================================================================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Propagation time:                        0.000
+    + Clock delay at starting point:         0.000 (ideal)
+-0.000
+    - Requested Period:                      0.000
+    - Hold time:                             1.240
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (critical) :                     -1.240
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t19 / Z
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / CEB
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                           Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type       Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t19          AND2       Z        Out     0.000     0.000       -         
+rden_i                                                                                                                                        Net        -        -       -         -           31        
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD     CEB      In      0.000     0.000       -         
+==========================================================================================================================================================================================================
+
+
+Path information for path number 2: 
+    Propagation time:                        0.000
+    + Clock delay at starting point:         0.000 (ideal)
+-0.000
+    - Requested Period:                      0.000
+    - Hold time:                             1.240
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (critical) :                     -1.240
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t20 / Z
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1 / CEA
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKA
+
+Instance / Net                                                                                                                                           Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type       Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t20          AND2       Z        Out     0.000     0.000       -         
+wren_i                                                                                                                                        Net        -        -       -         -           35        
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_0_1     DP16KD     CEA      In      0.000     0.000       -         
+==========================================================================================================================================================================================================
+
+
+Path information for path number 3: 
+    Propagation time:                        0.000
+    + Clock delay at starting point:         0.000 (ideal)
+-0.000
+    - Requested Period:                      0.000
+    - Hold time:                             1.240
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (critical) :                     -1.240
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t20 / Z
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / CER
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t20          AND2         Z        Out     0.000     0.000       -         
+rden_i                                                                                                                                        Net          -        -       -         -           33        
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     CER      In      0.000     0.000       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 4: 
+    Propagation time:                        0.000
+    + Clock delay at starting point:         0.000 (ideal)
+-0.000
+    - Requested Period:                      0.000
+    - Hold time:                             1.240
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (critical) :                     -1.240
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t21 / Z
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1 / CEW
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            orpsoc_top_Z16|clk_125 [rising] on pin CLKR
+
+Instance / Net                                                                                                                                             Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type         Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.AND2_t21          AND2         Z        Out     0.000     0.000       -         
+wren_i                                                                                                                                        Net          -        -       -         -           30        
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.wb_to_ddr3.genblk1\.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst.pdp_ram_0_0_1     PDPW16KD     CEW      In      0.000     0.000       -         
+============================================================================================================================================================================================================
+
+
+Path information for path number 5: 
+    Propagation time:                        0.000
+    + Clock delay at starting point:         0.000 (ideal)
+-0.000
+    - Requested Period:                      0.000
+    - Hold time:                             1.240
+    - Clock delay at ending point:           0.000 (ideal)
+    = Slack (critical) :                     -1.240
+
+    Number of logic level(s):                0
+    Starting point:                          i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t19 / Z
+    Ending point:                            i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0 / CEB
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock [rising] on pin CLKB
+
+Instance / Net                                                                                                                                           Pin      Pin               Arrival     No. of    
+Name                                                                                                                                          Type       Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.AND2_t19          AND2       Z        Out     0.000     0.000       -         
+rden_i                                                                                                                                        Net        -        -       -         -           31        
+i_orpsoc_top.ecp5_ddr3\.lattice_ddr3_if.bm_ddr3_if.genblk1\.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst.pdp_ram_0_1_0     DP16KD     CEB      In      0.000     0.000       -         
+==========================================================================================================================================================================================================
+
+
+
+##### END OF TIMING REPORT #####]
+
+Constraints that could not be applied
+None

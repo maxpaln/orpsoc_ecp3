@@ -1,0 +1,29 @@
+SCUBA, Version Diamond (64-bit) 3.2.0.134
+Wed Aug 20 17:28:08 2014
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2014 Lattice Semiconductor Corporation,  All rights reserved.
+
+    Issued command   : C:\lscc\diamond\3.2_x64\ispfpga\bin\nt64\scuba.exe -w -n mult_32x32_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type dspmult -widtha 32 -widthb 32 -widthp 64 -area -signed -rega -regaclk CLK0 -regace CE0 -regarst RST0 -regb -regbclk CLK0 -regbce CE0 -regbrst RST0 -regp -regpclk CLK0 -regprst RST0 -regpce CE1 -rego -regoclk CLK0 -regorst RST0 -regoce CE1 -enable_sync -clk0 -ce0 -ce1 -rst0 -fdc E:/work/customer/triax/1408/18_orpsoc_new_dir_structure/Cores/LatticeIP/ORPSOC/backend/clarity_designer/mult_32x32/mult_32x32_inst/mult_32x32_inst.fdc 
+    Circuit name     : mult_32x32_inst
+    Module type      : dspmult
+    Module Version   : 4.2
+    Ports            : 
+	Inputs       : CLK0, CE0, CE1, RST0, A[31:0], B[31:0]
+	Outputs      : P[63:0]
+    I/O buffer       : not inserted
+    EDIF output      : mult_32x32_inst.edn
+    Verilog output   : mult_32x32_inst.v
+    Verilog template : mult_32x32_inst_tmpl.v
+    Verilog testbench: tb_mult_32x32_inst_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : mult_32x32_inst.srp
+    Element Usage    :
+     MULT18X18D : 4
+         ALU54B : 2
+    Estimated Resource Usage:
+      DSP_SLICE : 2

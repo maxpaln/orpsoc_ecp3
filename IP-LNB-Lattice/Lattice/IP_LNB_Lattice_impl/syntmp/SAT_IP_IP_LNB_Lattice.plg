@@ -1,0 +1,213 @@
+@P:  Worst Slack : -1.166
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Estimated Frequency : 331.0 MHz
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Requested Frequency : 389.4 MHz
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Estimated Period : 3.022
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Requested Period : 2.568
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Slack : -0.453
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Estimated Frequency : 331.0 MHz
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Requested Frequency : 389.4 MHz
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Estimated Period : 3.022
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Requested Period : 2.568
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Slack : -0.453
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Estimated Frequency : 300.8 MHz
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Requested Frequency : 2.4 MHz
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Estimated Period : 3.325
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Requested Period : 412.903
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Slack : 409.579
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Estimated Frequency : 376.9 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Requested Frequency : 443.5 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Estimated Period : 2.653
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Requested Period : 2.255
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Slack : -0.398
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Estimated Frequency : 258.0 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Requested Frequency : 303.5 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Estimated Period : 3.877
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Requested Period : 3.295
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Slack : -0.582
+@P:  orpsoc_top_Z16|clk_125 - Estimated Frequency : 217.3 MHz
+@P:  orpsoc_top_Z16|clk_125 - Requested Frequency : 255.7 MHz
+@P:  orpsoc_top_Z16|clk_125 - Estimated Period : 4.601
+@P:  orpsoc_top_Z16|clk_125 - Requested Period : 3.911
+@P:  orpsoc_top_Z16|clk_125 - Slack : -0.690
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Estimated Frequency : 73.8 MHz
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Requested Frequency : 80.7 MHz
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Estimated Period : 13.558
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Requested Period : 12.392
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Slack : -1.166
+@P:  System - Estimated Frequency : 198.0 MHz
+@P:  System - Requested Frequency : 233.0 MHz
+@P:  System - Estimated Period : 5.050
+@P:  System - Requested Period : 4.292
+@P:  System - Slack : -0.757
+@P:  Worst Slack(min analysis) : -1.240
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Estimated Frequency(min analysis) : 331.0 MHz
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Requested Frequency(min analysis) : 389.4 MHz
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Estimated Period(min analysis) : 3.022
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Requested Period(min analysis) : 2.568
+@P:  IP_LNB_Lattice_top|RGMIIA_RXC - Slack(min analysis) : -0.453
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Estimated Frequency(min analysis) : 331.0 MHz
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Requested Frequency(min analysis) : 389.4 MHz
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Estimated Period(min analysis) : 3.022
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Requested Period(min analysis) : 2.568
+@P:  IP_LNB_Lattice_top|RGMIIB_RXC - Slack(min analysis) : -0.453
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Estimated Frequency(min analysis) : 300.8 MHz
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Requested Frequency(min analysis) : 2.4 MHz
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Estimated Period(min analysis) : 3.325
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Requested Period(min analysis) : 412.903
+@P:  clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock - Slack(min analysis) : 409.579
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Estimated Frequency(min analysis) : 376.9 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Requested Frequency(min analysis) : 443.5 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Estimated Period(min analysis) : 2.653
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Requested Period(min analysis) : 2.255
+@P:  ddr_clks_ddr3_mem_ctrl|clkos - Slack(min analysis) : -0.398
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Estimated Frequency(min analysis) : 258.0 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Requested Frequency(min analysis) : 303.5 MHz
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Estimated Period(min analysis) : 3.877
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Requested Period(min analysis) : 3.295
+@P:  ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock - Slack(min analysis) : -0.582
+@P:  orpsoc_top_Z16|clk_125 - Estimated Frequency(min analysis) : 217.3 MHz
+@P:  orpsoc_top_Z16|clk_125 - Requested Frequency(min analysis) : 255.7 MHz
+@P:  orpsoc_top_Z16|clk_125 - Estimated Period(min analysis) : 4.601
+@P:  orpsoc_top_Z16|clk_125 - Requested Period(min analysis) : 3.911
+@P:  orpsoc_top_Z16|clk_125 - Slack(min analysis) : -0.690
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Estimated Frequency(min analysis) : 73.8 MHz
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Requested Frequency(min analysis) : 80.7 MHz
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Estimated Period(min analysis) : 13.558
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Requested Period(min analysis) : 12.392
+@P:  pll_IP_LNB|CLKOS3_inferred_clock - Slack(min analysis) : -1.166
+@P:  System - Estimated Frequency(min analysis) : 198.0 MHz
+@P:  System - Requested Frequency(min analysis) : 233.0 MHz
+@P:  System - Estimated Period(min analysis) : 5.050
+@P:  System - Requested Period(min analysis) : 4.292
+@P:  System - Slack(min analysis) : -0.757
+@P:  Total Area : 9307.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  Total Area : 0.0
+@P:  CPU Time : 0h:01m:48s

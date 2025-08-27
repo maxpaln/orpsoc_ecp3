@@ -1,0 +1,1 @@
+@W: MT246 :"e:\work\customer\misc\1503\orpsoc_ecp5_platform_board\cores\latticeip\orpsoc\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\clkgen_pll_inst.v":62:12:62:20|Blackbox EHXPLLL is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) 

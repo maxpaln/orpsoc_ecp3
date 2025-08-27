@@ -1,0 +1,1 @@
+@W: MT246 :"e:\work\customer\triax\1408\18_orpsoc_new_dir_structure\cores\latticeip\orpsoc\backend\clarity_designer\pll_ip_lnb\pll_ip_lnb_inst\pll_ip_lnb_inst.v":62:12:62:20|Blackbox EHXPLLL is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) 

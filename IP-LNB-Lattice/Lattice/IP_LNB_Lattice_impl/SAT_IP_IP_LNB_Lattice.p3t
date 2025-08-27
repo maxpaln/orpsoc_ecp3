@@ -1,0 +1,5 @@
+-rem
+-distrce
+-log "SAT_IP_IP_LNB_Lattice.log"
+-o "SAT_IP_IP_LNB_Lattice.csv"
+-pr "SAT_IP_IP_LNB_Lattice.prf"

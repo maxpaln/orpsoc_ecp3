@@ -1,0 +1,33 @@
+SCUBA, Version Diamond (64-bit) 3.2.0.134
+Mon Aug 18 13:28:27 2014
+  
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2014 Lattice Semiconductor Corporation,  All rights reserved.
+  
+BEGIN SCUBA Module Synthesis
+  
+    Issued command   : C:\lscc\diamond\3.2_x64\ispfpga\bin\nt64\scuba.exe -w -n ddr2bm_data_fifo_256x64x64_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type ebfifo -depth 256 -width 64 -rwidth 64 -reset_rel SYNC -pe -1 -pf -1 -rfill -fill 
+    Circuit name     : ddr2bm_data_fifo_256x64x64_inst
+    Module type      : ebfifo
+    Module Version   : 5.7
+    Ports            : 
+    Inputs       : Data[63:0], WrClock, RdClock, WrEn, RdEn, Reset, RPReset
+    Outputs      : Q[63:0], WCNT[8:0], RCNT[8:0], Empty, Full
+    I/O buffer       : not inserted
+    EDIF output      : ddr2bm_data_fifo_256x64x64_inst.edn
+    Verilog output   : ddr2bm_data_fifo_256x64x64_inst.v
+    Verilog template : ddr2bm_data_fifo_256x64x64_inst_tmpl.v
+    Verilog testbench: tb_ddr2bm_data_fifo_256x64x64_inst_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : ddr2bm_data_fifo_256x64x64_inst.srp
+    Estimated Resource Usage:
+            LUT : 123
+            EBR : 2
+            Reg : 110
+  
+END   SCUBA Module Synthesis
+

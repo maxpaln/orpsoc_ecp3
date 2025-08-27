@@ -1,0 +1,4 @@
+#Start recording tcl command: 1/21/2019 12:17:25
+#Project Location: E:/work/customer/triax/1410/30_latest_build/Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_mem_ctrl/ddr_p_eval/ddr3_mem_ctrl/impl/synplify; Project name: ddr3_mem_ctrl_eval
+prj_project open "E:/work/customer/triax/1410/30_latest_build/Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_mem_ctrl/ddr_p_eval/ddr3_mem_ctrl/impl/synplify/ddr3_mem_ctrl_eval.ldf"
+#Stop recording: 1/21/2019 14:11:24

@@ -1,0 +1,56 @@
+[Device]
+Family=ecp5um
+PartType=LFE5UM-85F
+PartName=LFE5UM-85F-7BG756C
+SpeedGrade=7
+Package=CABGA756
+OperatingCondition=COM
+Status=C
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=RAM_DP_TRUE
+CoreRevision=7.4
+ModuleName=ddr3_wb_dpram_no_72x256_inst
+SourceFormat=Verilog HDL
+ParameterFileVersion=1.0
+Date=11/25/2014
+Time=10:50:28
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+RAddress=256
+RData=72
+WAddress=256
+WData=72
+ROutputEn=0
+RClockEn=0
+WOutputEn=1
+WClockEn=0
+enByte=1
+ByteSize=9
+Optimization=Speed
+Reset=Sync
+Reset1=Sync
+Init=0
+MemFile=
+MemFormat=bin
+EnECC=0
+Pipeline=0
+WriteA=ReadBeforeWrite
+WriteB=Normal
+init_data=0
+
+[FilesGenerated]
+=mem
+
+[Command]
+cmd_line= -w -n ddr3_wb_dpram_no_72x256_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type ramdp -device LFE5UM-85F -aaddr_width 8 -widtha 72 -baddr_width 8 -widthb 72 -anum_words 256 -bnum_words 256 -byte 9 -outdataB REGISTERED -cascade -1 -resetmode SYNC -sync_reset -mem_init0 -writemodeA READBEFOREWRITE -writemodeB NORMAL

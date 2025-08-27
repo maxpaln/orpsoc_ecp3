@@ -1,0 +1,23 @@
+			Lattice Semiconductor Corporation.
+			Lattice Programmer Diamond (64-bit) 3.7.0.96.1  Patch Version(s) 126514 Command Line (Database V3.7.0)
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 8 
+ 64-bit
+ Intel(R) Core(TM) i7-4712HQ CPU @ 2.30GHz
+
+
+Connected to Lattice Cable Server.
+USB V2.0 detected.
+
+Check configuration setup: Start.
+JTAG Chain Verification. No Errors.
+Check configuration setup: Successful.
+Device1 LFE5UM-85F-ES: Erase Only
+Execution time: 00 min : 00 sec
+Operation Done. No errors.
+Elapsed time: 00 min : 00 sec
+Operation: successful.

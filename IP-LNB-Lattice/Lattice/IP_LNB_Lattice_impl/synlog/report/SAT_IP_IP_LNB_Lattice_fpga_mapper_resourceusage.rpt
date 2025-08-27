@@ -1,0 +1,51 @@
+Resource Usage Report
+Part: lfe5um_85f-8
+
+Register bits: 4670 of 83640 (6%)
+PIC Latch:       0
+I/O cells:       69
+
+Details:
+ALU54B:         2
+AND2:           21
+CCU2C:          745
+CLKDIVF:        1
+DDRDLLA:        1
+DELAYG:         8
+DP16KD:         30
+DPR16X4C:       548
+ECLKSYNCB:      1
+FD1P3AX:        918
+FD1P3BX:        123
+FD1P3DX:        1439
+FD1P3IX:        726
+FD1P3JX:        26
+FD1S3AX:        422
+FD1S3AY:        1
+FD1S3BX:        44
+FD1S3DX:        708
+FD1S3IX:        244
+FD1S3JX:        16
+GSR:            1
+IB:             25
+IDDRX1F:        8
+IFS1P3BX:       1
+IFS1P3DX:       2
+INV:            47
+L6MUX21:        358
+MULT18X18D:     4
+MUX41:          72
+OB:             42
+OBZ:            2
+ODDRX1F:        10
+OR2:            4
+ORCALUT4:       9116
+OSCG:           1
+PDPW16KD:       6
+PFUMX:          1086
+PUR:            1
+ROM16X1A:       78
+VHI:            110
+VLO:            28
+XOR2:           45
+pmi_pll_fp:     1

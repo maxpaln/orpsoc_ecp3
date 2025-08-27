@@ -1,0 +1,43 @@
+Synopsys Lattice Technology Pre-mapping, Version maplat, Build 908R, Built Apr 16 2014 10:10:17
+Copyright (C) 1994-2013, Synopsys, Inc. This software and the associated documentation are proprietary to Synopsys, Inc. This software may only be used in accordance with the terms and conditions of a written license agreement with Synopsys, Inc.  All other use or distribution of the software is strictly prohibited.
+Product Version I-2013.09L-SP1-1 
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 100MB)
+
+Reading constraint file: E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\pll_IP_LNB_inst.fdc
+@L: E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\pll_IP_LNB_inst_scck.rpt 
+Printing clock  summary report in "E:\work\customer\triax\1408\18_orpsoc_new_dir_structure\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB_inst\syn_results\pll_IP_LNB_inst_scck.rpt" file 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled 
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 102MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 102MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 111MB peak: 111MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 111MB peak: 114MB)
+
+syn_allowed_resources : blockrams=56  set on top level netlist pll_IP_LNB_inst
+
+
+Clock Summary
+**************
+
+Start      Requested     Requested     Clock      Clock          
+Clock      Frequency     Period        Type       Group          
+-----------------------------------------------------------------
+System     1.0 MHz       1000.000      system     system_clkgroup
+=================================================================
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 75MB peak: 140MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Wed Oct 01 11:36:29 2014
+
+###########################################################]

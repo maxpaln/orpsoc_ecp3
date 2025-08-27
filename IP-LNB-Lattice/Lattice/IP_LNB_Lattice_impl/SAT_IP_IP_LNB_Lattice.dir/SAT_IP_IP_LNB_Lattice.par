@@ -1,0 +1,30 @@
+PAR: Place And Route Diamond (64-bit) 3.7.1.502  Patch Version(s) 126514,.
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2016 Lattice Semiconductor Corporation,  All rights reserved.
+Fri May 27 09:52:48 2016
+
+C:/lscc/diamond/3.7_x64/ispfpga\bin\nt64\par -f SAT_IP_IP_LNB_Lattice.p2t
+SAT_IP_IP_LNB_Lattice_map.ncd SAT_IP_IP_LNB_Lattice.dir
+SAT_IP_IP_LNB_Lattice.prf -gui -msgset
+E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/promote.xml
+
+
+Preference file: SAT_IP_IP_LNB_Lattice.prf.
+
+Level/       Number       Worst        Timing       Worst        Timing       Run          NCD
+Cost [ncd]   Unrouted     Slack        Score        Slack(hold)  Score(hold)  Time         Status
+----------   --------     -----        ------       -----------  -----------  ----         ------
+5_2   *      0            -0.177       2678         -0.076       6620         07:36        Complete
+5_4          0            -0.524       64876        -0.076       5827         07:35        Complete
+5_3          0            -0.991       440306       -0.076       5534         07:04        Complete
+5_1          0            -1.234       1253404      -0.076       6010         07:08        Complete
+
+
+* : Design saved.
+
+Total (real) run time for 4-seed: 7 mins 38 secs 
+
+par done!

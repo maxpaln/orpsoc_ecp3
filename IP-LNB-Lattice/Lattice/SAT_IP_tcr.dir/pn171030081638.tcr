@@ -1,0 +1,6 @@
+#Start recording tcl command: 10/27/2017 10:40:40
+#Project Location: E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice; Project name: SAT_IP
+prj_project open "E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice.ldf"
+sbp_design open -dsgn "E:/work/customer/triax/1410/30_latest_build/Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_controller_wb_compatible.sbx"
+prj_project close
+#Stop recording: 10/30/2017 08:16:38

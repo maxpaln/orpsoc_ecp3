@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildStatus>
+    <Strategy name="Strategy1">
+        <Milestone name="Export" build_result="0" build_time="0">
+            <Task name="IBIS" build_result="0" update_result="3" update_time="0"/>
+            <Task name="TimingSimFileVlg" build_result="0" update_result="3" update_time="0"/>
+            <Task name="TimingSimFileVHD" build_result="0" update_result="3" update_time="0"/>
+            <Task name="Bitgen" build_result="0" update_result="2" update_time="1458566613"/>
+            <Task name="Promgen" build_result="0" update_result="3" update_time="0"/>
+        </Milestone>
+        <Milestone name="Map" build_result="2" build_time="1460457816">
+            <Task name="Map" build_result="2" update_result="0" update_time="1460457816"/>
+            <Task name="MapTrace" build_result="0" update_result="3" update_time="0"/>
+            <Task name="MapVerilogSimFile" build_result="0" update_result="3" update_time="0"/>
+            <Task name="MapVHDLSimFile" build_result="0" update_result="3" update_time="0"/>
+        </Milestone>
+        <Milestone name="PAR" build_result="2" build_time="1464339626">
+            <Task name="PAR" build_result="2" update_result="0" update_time="1464339626"/>
+            <Task name="PARTrace" build_result="2" update_result="0" update_time="1464339649"/>
+            <Task name="IOTiming" build_result="0" update_result="3" update_time="0"/>
+        </Milestone>
+        <Milestone name="Synthesis" build_result="2" build_time="1460457749">
+            <Task name="Synplify_Synthesis" build_result="2" update_result="0" update_time="1460457749"/>
+        </Milestone>
+        <Milestone name="TOOL_Report" build_result="0" build_time="0">
+            <Task name="HDLE" build_result="2" update_result="0" update_time="1564591699"/>
+        </Milestone>
+        <Milestone name="Translate" build_result="2" build_time="1460457769">
+            <Task name="Translate" build_result="2" update_result="0" update_time="1460457769"/>
+        </Milestone>
+        <Report name="SAT_IP_IP_LNB_Lattice.bgn" last_build_time="1458566613" last_build_size="4511"/>
+        <Report name="SAT_IP_IP_LNB_Lattice.bit" last_build_time="1458566613" last_build_size="1930384"/>
+        <Report name="SAT_IP_IP_LNB_Lattice.edi" last_build_time="1458569613" last_build_size="14016708"/>
+        <Report name="SAT_IP_IP_LNB_Lattice.ncd" last_build_time="1464339626" last_build_size="22021116"/>
+        <Report name="SAT_IP_IP_LNB_Lattice.ngd" last_build_time="1460457769" last_build_size="14013748"/>
+        <Report name="SAT_IP_IP_LNB_Lattice.twr" last_build_time="1464339648" last_build_size="2555931"/>
+        <Report name="SAT_IP_IP_LNB_Lattice_map.ncd" last_build_time="1460457816" last_build_size="15768245"/>
+    </Strategy>
+</BuildStatus>

@@ -1,0 +1,617 @@
+#OPTIONS:"|-layerid|0|-orig_srs|E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\IP_LNB_Lattice_impl\\synwork\\SAT_IP_IP_LNB_Lattice_comp.srs|-top|IP_LNB_Lattice_top|-prodtype|synplify_pro|-dspmac|-fixsmult|-infer_seqShift|-nram|-sdff_counter|-divnmod|-nostructver|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\verilog_utils|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\bootrom|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice|-I|E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\IP_LNB_Lattice_impl\\|-I|C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib|-v2001|-devicelib|C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\lucent\\ecp5um.v|-devicelib|C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\lucent\\pmi_def.v|-encrypt|-pro|-DSBP_SYNTHESIS|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-D_MULTIPLE_FILE_COMPILATION_UNIT_|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\bin64\\c_ver.exe":1449716416
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\lucent\\ecp5um.v":1449712182
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\lucent\\pmi_def.v":1449712182
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\vlog\\hypermods.v":1449716046
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\vlog\\umr_capim.v":1449716046
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\vlog\\scemi_objects.v":1449716046
+#CUR:"C:\\lscc\\diamond\\3.7_x64\\synpbase\\lib\\vlog\\scemi_pipes.svh":1449716046
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\IP_LNB_Lattice_top.v":1449058574
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\orpsoc_top\\orpsoc_top.v":1448972419
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon\\wb_intercon.vh":1449058555
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\rom\\rom.v":1448972377
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\bootrom\\bootrom.v":1405442151
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\clkgen\\clkgen.v":1428513151
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\bm_ddr3_if.v":1458565862
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\wb_to_ddr3.v":1458565733
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\lattice_ecp5_ddr3_if.v":1458565790
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\orpsoc-defines.v":1427988811
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_p_eval\\ddr3_mem_ctrl\\src\\params\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689979
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm_read_inst_fifo_8x4x4\\bm_read_inst_fifo_8x4x4_inst\\bm_read_inst_fifo_8x4x4_inst.v":1408372533
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm_read_inst_fifo_8x4x4\\bm_read_inst_fifo_8x4x4.v":1408372599
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_inst_fifo_41x4x4\\bm2ddr_inst_fifo_41x4x4_inst\\bm2ddr_inst_fifo_41x4x4_inst.v":1427108967
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_inst_fifo_41x4x4\\bm2ddr_inst_fifo_41x4x4.v":1427114489
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_data_fifo_256x72x72\\bm2ddr_data_fifo_256x72x72_inst\\bm2ddr_data_fifo_256x72x72_inst.v":1457689393
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_data_fifo_256x72x72\\bm2ddr_data_fifo_256x72x72.v":1457689394
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_data_fifo_512x36x72\\bm2ddr_data_fifo_512x36x72_inst\\bm2ddr_data_fifo_512x36x72_inst.v":1457689412
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\bm2ddr_data_fifo_512x36x72\\bm2ddr_data_fifo_512x36x72.v":1457689414
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_ack_fifo_12x4x4\\ddr2bm_ack_fifo_12x4x4_inst\\ddr2bm_ack_fifo_12x4x4_inst.v":1407858082
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_ack_fifo_12x4x4\\ddr2bm_ack_fifo_12x4x4.v":1407858109
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_data_fifo_256x64x64\\ddr2bm_data_fifo_256x64x64_inst\\ddr2bm_data_fifo_256x64x64_inst.v":1408368508
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_data_fifo_256x64x64\\ddr2bm_data_fifo_256x64x64.v":1408368541
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_data_fifo_256x64x32\\ddr2bm_data_fifo_256x64x32_inst\\ddr2bm_data_fifo_256x64x32_inst.v":1408368395
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr2bm_data_fifo_256x64x32\\ddr2bm_data_fifo_256x64x32.v":1408368427
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\buf2ddr_fifo_64x72\\buf2ddr_fifo_64x72_inst\\buf2ddr_fifo_64x72_inst.v":1457689432
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\buf2ddr_fifo_64x72\\buf2ddr_fifo_64x72.v":1457689433
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr3_wb_dpram_no_72x256\\ddr3_wb_dpram_no_72x256_inst\\ddr3_wb_dpram_no_72x256_inst.v":1416916230
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\ddr3_wb_dpram_no_72x256\\ddr3_wb_dpram_no_72x256.v":1416916235
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\mult_32x32\\mult_32x32_inst\\mult_32x32_inst.v":1408555688
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\mult_32x32\\mult_32x32.v":1408620370
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\pll_IP_LNB\\pll_IP_LNB.v":1412163393
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr3_sdram_mem_top_wrapper_ddr3_mem_ctrl.v":1457689980
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr3_mem_ctrl_bb.v":1457689949
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr_clks_ddr3_mem_ctrl.v":1457690216
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_mem_ctrl\\ddr3_sdram_mem_params_ddr3_mem_ctrl.v":1457689977
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\DDR3\\ddr3_controller_wb_compatible\\ddr3_controller_wb_compatible.v":1457689991
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_execute_ctrl_cappuccino.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_fetch_cappuccino.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_icache.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_immu.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_lsu_cappuccino.v":1406727114
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_pic.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_rf_cappuccino.v":1410776587
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_rf_ram.v":1410776606
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_simple_dpram_sclk.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_store_buffer.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_ticktimer.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_true_dpram_sclk.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_wb_mux_cappuccino.v":1406727114
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx.v":1408622899
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_branch_prediction.v":1406727114
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_bus_if_wb32.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_cache_lru.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_cfgrs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_cpu.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_cpu_cappuccino.v":1410776564
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_ctrl_cappuccino.v":1406727116
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_dcache.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_decode.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_decode_execute_cappuccino.v":1406727115
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_dmmu.v":1406727114
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\verilog\\mor1kx_execute_alu.v":1408627897
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-defines.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\MOR1KX\\rtl\\include\\mor1kx-sprs.v":1406727113
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_rfifo.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_regs.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_receiver.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_debug_if.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\raminfr.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_wb.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_transmitter.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_top.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_tfifo.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\uart_defines.v":1409564583
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\uart16550\\uart_sync_flops.v":1409580473
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\include\\timescale.v":1386950344
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\simple_spi\\simple_spi_top.v":1409582699
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\simple_spi\\fifo4.v":1409582699
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\ram_wb\\ram_wb_b3.v":1408380829
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_status_reg.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_top.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_wb_biu.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_wb_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_wb_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_wb_module.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_wb_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\bytefifo.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\syncflop.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\syncreg.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_crc32.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_jsp_biu.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_jsp_module.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_biu.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_module.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\adv_debug_sys\\rtl\\verilog\\adbg_or1k_defines.v":1409324842
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\jtag_tap\\rtl\\verilog\\tap_top.v":1409328850
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\verilog-arbiter\\src\\arbiter.v":1409325048
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon\\wb_intercon.v":1449058555
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon\\wb_mux.v":1412334474
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\verilog_utils\\verilog_utils.vh":1409913272
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon\\wb_arbiter.v":1412334504
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\verilog_utils\\verilog_utils.vh":1409913272
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\verilog\\wb_intercon\\wb_data_resize.v":1409324212
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\mor1kx_rf_dist_ram\\mor1kx_rf_dist_ram_inst\\mor1kx_rf_dist_ram_inst.v":1410774090
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\Cores\\LatticeIP\\ORPSOC\\backend\\clarity_designer\\mor1kx_rf_dist_ram\\mor1kx_rf_dist_ram.v":1410774149
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\hostif.v":1448979223
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\rgmii_rx.v":1392379941
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\rgmii_tx.v":1391522295
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\rgmii_fifo_rx2tx.v":1391524048
+#CUR:"E:\\work\\customer\\triax\\1410\\30_latest_build\\IP-LNB-Lattice\\Lattice\\rgmii.v":1395863970
+0			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_top.v" verilog
+1		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\include\orpsoc-defines.v" verilog
+2		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_p_eval\ddr3_mem_ctrl\src\params\ddr3_sdram_mem_params_ddr3_mem_ctrl.v" verilog
+3			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\orpsoc_top\orpsoc_top.v" verilog
+4		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_intercon.vh" verilog
+5			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\rom\rom.v" verilog
+6		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\bootrom\bootrom.v" verilog
+7			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\clkgen\clkgen.v" verilog
+8			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v" verilog
+9			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v" verilog
+10			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\lattice_ecp5_ddr3_if.v" verilog
+11			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4_inst\bm_read_inst_fifo_8x4x4_inst.v" verilog
+12			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4.v" verilog
+13			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4_inst\bm2ddr_inst_fifo_41x4x4_inst.v" verilog
+14			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4.v" verilog
+15			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_256x72x72\bm2ddr_data_fifo_256x72x72_inst\bm2ddr_data_fifo_256x72x72_inst.v" verilog
+16			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_256x72x72\bm2ddr_data_fifo_256x72x72.v" verilog
+17			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72_inst\bm2ddr_data_fifo_512x36x72_inst.v" verilog
+18			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72.v" verilog
+19			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4_inst\ddr2bm_ack_fifo_12x4x4_inst.v" verilog
+20			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4.v" verilog
+21			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x64\ddr2bm_data_fifo_256x64x64_inst\ddr2bm_data_fifo_256x64x64_inst.v" verilog
+22			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x64\ddr2bm_data_fifo_256x64x64.v" verilog
+23			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32_inst\ddr2bm_data_fifo_256x64x32_inst.v" verilog
+24			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32.v" verilog
+25			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72_inst\buf2ddr_fifo_64x72_inst.v" verilog
+26			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72.v" verilog
+27			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256_inst\ddr3_wb_dpram_no_72x256_inst.v" verilog
+28			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256.v" verilog
+29			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32_inst\mult_32x32_inst.v" verilog
+30			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32.v" verilog
+31			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB.v" verilog
+32			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr3_sdram_mem_top_wrapper_ddr3_mem_ctrl.v" verilog
+33			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr3_mem_ctrl_bb.v" verilog
+34			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v" verilog
+35		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr3_sdram_mem_params_ddr3_mem_ctrl.v" verilog
+36			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_controller_wb_compatible.v" verilog
+37			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_ctrl_cappuccino.v" verilog
+38		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\include\mor1kx-defines.v" verilog
+39		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\include\mor1kx-sprs.v" verilog
+40			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_fetch_cappuccino.v" verilog
+41			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_icache.v" verilog
+42			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v" verilog
+43			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v" verilog
+44			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_pic.v" verilog
+45			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_cappuccino.v" verilog
+46			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_ram.v" verilog
+47			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v" verilog
+48			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_store_buffer.v" verilog
+49			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ticktimer.v" verilog
+50			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_true_dpram_sclk.v" verilog
+51			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_wb_mux_cappuccino.v" verilog
+52			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v" verilog
+53			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_branch_prediction.v" verilog
+54			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_bus_if_wb32.v" verilog
+55			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cache_lru.v" verilog
+56			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cfgrs.v" verilog
+57			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v" verilog
+58			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu_cappuccino.v" verilog
+59			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v" verilog
+60			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dcache.v" verilog
+61			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode.v" verilog
+62			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode_execute_cappuccino.v" verilog
+63			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v" verilog
+64			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v" verilog
+65			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_rfifo.v" verilog
+66		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\include\uart_defines.v" verilog
+67			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_regs.v" verilog
+68			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_receiver.v" verilog
+69			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_debug_if.v" verilog
+70			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\raminfr.v" verilog
+71			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v" verilog
+72			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_transmitter.v" verilog
+73			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_top.v" verilog
+74			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_tfifo.v" verilog
+75			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_sync_flops.v" verilog
+76		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\include\timescale.v" verilog
+77			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v" verilog
+78			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\fifo4.v" verilog
+79			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\ram_wb\ram_wb_b3.v" verilog
+80			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_status_reg.v" verilog
+81		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_defines.v" verilog
+82			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_top.v" verilog
+83		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_defines.v" verilog
+84			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_biu.v" verilog
+85		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_defines.v" verilog
+86			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_module.v" verilog
+87			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\bytefifo.v" verilog
+88			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\syncflop.v" verilog
+89			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\syncreg.v" verilog
+90			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_crc32.v" verilog
+91			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v" verilog
+92			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_module.v" verilog
+93			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_biu.v" verilog
+94			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_module.v" verilog
+95			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v" verilog
+96			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog-arbiter\src\arbiter.v" verilog
+97			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_intercon.v" verilog
+98			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_mux.v" verilog
+99		*	"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog_utils\verilog_utils.vh" verilog
+100			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_arbiter.v" verilog
+101			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_data_resize.v" verilog
+102			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mor1kx_rf_dist_ram\mor1kx_rf_dist_ram_inst\mor1kx_rf_dist_ram_inst.v" verilog
+103			"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mor1kx_rf_dist_ram\mor1kx_rf_dist_ram.v" verilog
+104			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v" verilog
+105			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_rx.v" verilog
+106			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_tx.v" verilog
+107			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_fifo_rx2tx.v" verilog
+108			"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii.v" verilog
+#Dependency Lists(Uses List)
+0 108 4 3 104 2 1
+1 10 1 9 8 3 4 0 2
+2 10 2 9 8 3 4 0 1
+3 83 82 95 79 10 77 66 73 6 5 39 38 52 97 7 4 2 1
+4 3 2 1
+5 6
+6 -1
+7 31
+8 16 18 14 12 2 1
+9 22 24 20 26 28 2 1
+10 36 9 8 2 1
+11 -1
+12 11
+13 -1
+14 13
+15 -1
+16 15
+17 -1
+18 17
+19 -1
+20 19
+21 -1
+22 21
+23 -1
+24 23
+25 -1
+26 25
+27 -1
+28 27
+29 -1
+30 29
+31 -1
+32 35 34 33
+33 -1
+34 35
+35 34
+36 32
+37 39 38
+38 39
+39 38
+40 42 41 39 38
+41 55 47 39 38
+42 50 39 38
+43 63 60 48 39 38
+44 39 38
+45 46 39 38
+46 39 38
+47 -1
+48 47 39 38
+49 39 38
+50 -1
+51 39 38
+52 54 57 39 38
+53 39 38
+54 39 38
+55 -1
+56 39 38
+57 58 39 38
+58 59 37 45 51 43 64 53 62 61 40 39 38
+59 49 44 56 39 38
+60 55 47 39 38
+61 39 38
+62 39 38
+63 50 39 38
+64 30 39 38
+65 70 66
+66 74 73 72 71 69 68 67 65
+67 68 76 75 72 66
+68 65 66
+69 66
+70 -1
+71 66
+72 74 66
+73 67 71 66
+74 70 66
+75 76
+76 -1
+77 78
+78 -1
+79 -1
+80 81
+81 83
+82 92 81 94 85 86 83
+83 81 85
+84 85
+85 83
+86 90 84 85 83
+87 -1
+88 -1
+89 88
+90 -1
+91 87 89 88
+92 91 83
+93 -1
+94 90 93 80 81 83
+95 -1
+96 -1
+97 101 100 99 98
+98 99
+99 99 98
+100 98 96 99
+101 -1
+102 -1
+103 102
+104 -1
+105 -1
+106 -1
+107 -1
+108 107 106 105
+#Dependency Lists(Users Of)
+0 2 1
+1 10 9 8 4 3 2 1 0
+2 10 9 8 4 3 2 1 0
+3 4 2 1 0
+4 3 2 1 0
+5 3
+6 5 3
+7 3
+8 10 2 1
+9 10 2 1
+10 3 2 1
+11 12
+12 8
+13 14
+14 8
+15 16
+16 8
+17 18
+18 8
+19 20
+20 9
+21 22
+22 9
+23 24
+24 9
+25 26
+26 9
+27 28
+28 9
+29 30
+30 64
+31 7
+32 36
+33 32
+34 35 32
+35 34 32
+36 10
+37 58
+38 64 63 62 61 60 59 58 57 56 54 53 52 51 49 48 46 45 44 43 42 41 40 39 37 3
+39 64 63 62 61 60 59 58 57 56 54 53 52 51 49 48 46 45 44 43 42 41 40 38 37 3
+40 58
+41 40
+42 40
+43 58
+44 59
+45 58
+46 45
+47 60 48 41
+48 43
+49 59
+50 63 42
+51 58
+52 3
+53 58
+54 52
+55 60 41
+56 59
+57 52
+58 57
+59 58
+60 43
+61 58
+62 58
+63 43
+64 58
+65 68 66
+66 74 73 72 71 69 68 67 65 3
+67 73 66
+68 67 66
+69 66
+70 74 65
+71 73 66
+72 67 66
+73 66 3
+74 72 66
+75 67
+76 75 67
+77 3
+78 77
+79 3
+80 94
+81 94 83 82 80
+82 3
+83 94 92 86 85 82 81 3
+84 86
+85 86 84 83 82
+86 82
+87 91
+88 91 89
+89 91
+90 94 86
+91 92
+92 82
+93 94
+94 82
+95 3
+96 100
+97 3
+98 100 99 97
+99 100 99 98 97
+100 97
+101 97
+102 103
+103 -1
+104 0
+105 108
+106 108
+107 108
+108 0
+#Design Unit to File Association
+module work rgmii_fifo_rx2tx 107
+module work rgmii_tx 106
+module work rgmii_rx 105
+module work mor1kx_rf_dist_ram 103
+module work mor1kx_rf_dist_ram_inst 102
+module work wb_data_resize 101
+module work wb_arbiter 100
+module work wb_mux 98
+module work arbiter 96
+module work adbg_or1k_biu 93
+module work adbg_jsp_biu 91
+module work syncreg 89
+module work syncflop 88
+module work bytefifo 87
+module work adbg_crc32 90
+module work adbg_wb_biu 84
+module work adbg_jsp_module 92
+module work adbg_or1k_module 94
+module work adbg_wb_module 86
+module work adbg_or1k_status_reg 80
+module work fifo4 78
+module work uart_tfifo 74
+module work uart_wb 71
+module work uart_debug_if 69
+module work uart_regs 67
+module work uart_receiver 68
+module work uart_sync_flops 75
+module work uart_transmitter 72
+module work uart_rfifo 65
+module work raminfr 70
+module work mor1kx_ctrl_cappuccino 59
+module work mor1kx_execute_alu 64
+module work mor1kx_decode_execute_cappuccino 62
+module work mor1kx_decode 61
+module work mor1kx_cpu_cappuccino 58
+module work mor1kx_cfgrs 56
+module work mor1kx_branch_prediction 53
+module work mor1kx_cpu 57
+module work mor1kx_bus_if_wb32 54
+module work mor1kx_wb_mux_cappuccino 51
+module work mor1kx_ticktimer 49
+module work mor1kx_rf_cappuccino 45
+module work mor1kx_rf_ram 46
+module work mor1kx_pic 44
+module work mor1kx_lsu_cappuccino 43
+module work mor1kx_dmmu 63
+module work mor1kx_dcache 60
+module work mor1kx_store_buffer 48
+module work mor1kx_true_dpram_sclk 50
+module work mor1kx_cache_lru 55
+module work mor1kx_simple_dpram_sclk 47
+module work mor1kx_fetch_cappuccino 40
+module work mor1kx_immu 42
+module work mor1kx_icache 41
+module work mor1kx_execute_ctrl_cappuccino 37
+module work ddr_pll_ddr3_mem_ctrl 34
+module work ddrdll_upd_ddr3_mem_ctrl 34
+module work mem_sync_ddr3_mem_ctrl 34
+module work ddr3_sdram_mem_top_ddr3_mem_ctrl 32
+module work ddr_clks_ddr3_mem_ctrl 34
+module work ddr3_mem_ctrl 33
+module work pll_IP_LNB_inst 31
+module work mult_32x32 30
+module work mult_32x32_inst 29
+module work ddr3_wb_dpram_no_72x256_inst 27
+module work buf2ddr_fifo_64x72_inst 25
+module work ddr2bm_data_fifo_256x64x32_inst 23
+module work ddr2bm_data_fifo_256x64x64_inst 21
+module work ddr2bm_ack_fifo_12x4x4_inst 19
+module work bm2ddr_data_fifo_512x36x72_inst 17
+module work bm2ddr_data_fifo_256x72x72_inst 15
+module work bm2ddr_inst_fifo_41x4x4_inst 13
+module work bm_read_inst_fifo_8x4x4_inst 11
+module work ddr3_controller_wb_compatible 36
+module work wb_to_ddr3 9
+module work ddr2bm_ack_fifo_12x4x4 20
+module work ddr2bm_data_fifo_256x64x64 22
+module work ddr2bm_data_fifo_256x64x32 24
+module work buf2ddr_fifo_64x72 26
+module work ddr3_wb_dpram_no_72x256 28
+module work bm_ddr3_if 8
+module work bm2ddr_inst_fifo_41x4x4 14
+module work bm2ddr_data_fifo_256x72x72 16
+module work bm2ddr_data_fifo_512x36x72 18
+module work bm_read_inst_fifo_8x4x4 12
+module work pll_IP_LNB 31
+module work adbg_top 82
+module work tap_top 95
+module work simple_spi 77
+module work uart_top 73
+module work rom 5
+module work ram_wb_b3 79
+module work lattice_ecp5_ddr3_if 10
+module work mor1kx 52
+module work wb_intercon 97
+module work clkgen 7
+module work IP_LNB_Lattice_top 0
+module work rgmii 108
+module work orpsoc_top 3
+module work hostif 104

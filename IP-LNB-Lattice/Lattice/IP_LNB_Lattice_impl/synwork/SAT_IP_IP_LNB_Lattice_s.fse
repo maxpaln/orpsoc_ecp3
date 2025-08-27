@@ -1,0 +1,421 @@
+
+fsm_encoding {1803603626} sequential
+
+fsm_state_encoding {1803603626} IDLE {00}
+
+fsm_state_encoding {1803603626} WRITE {01}
+
+fsm_state_encoding {1803603626} READ {10}
+
+fsm_state_encoding {1803603626} PAUSE {11}
+
+fsm_registers {1803603626} {wb_state[1]}  {wb_state[0]} 
+
+fsm_encoding {56377337723} sequential
+
+fsm_state_encoding {56377337723} IDLE {00}
+
+fsm_state_encoding {56377337723} READ {01}
+
+fsm_state_encoding {56377337723} TLB_RELOAD {10}
+
+fsm_state_encoding {56377337723} IC_REFILL {11}
+
+fsm_registers {56377337723} {state[1]}  {state[0]} 
+
+fsm_encoding {59260326022} sequential
+
+fsm_state_encoding {59260326022} IDLE {00}
+
+fsm_state_encoding {59260326022} READ {01}
+
+fsm_state_encoding {59260326022} REFILL {10}
+
+fsm_state_encoding {59260326022} INVALIDATE {11}
+
+fsm_registers {59260326022} {state[1]}  {state[0]} 
+
+fsm_encoding {122354835421} sequential
+
+fsm_state_encoding {122354835421} 000 {00}
+
+fsm_state_encoding {122354835421} 001 {01}
+
+fsm_state_encoding {122354835421} 010 {10}
+
+fsm_state_encoding {122354835421} 100 {11}
+
+fsm_registers {122354835421} {genblk2®mul_valid_shr[1]}  {genblk2®mul_valid_shr[0]} 
+
+fsm_encoding {65365336520} onehot
+
+fsm_state_encoding {65365336520} IDLE {00001}
+
+fsm_state_encoding {65365336520} READ {00010}
+
+fsm_state_encoding {65365336520} WRITE {00100}
+
+fsm_state_encoding {65365336520} TLB_RELOAD {01000}
+
+fsm_state_encoding {65365336520} DC_REFILL {10000}
+
+fsm_registers {65365336520} {state[4]}  {state[3]}  {state[2]}  {state[1]}  {state[0]} 
+
+fsm_encoding {110297329719} onehot
+
+fsm_state_encoding {110297329719} IDLE {00001}
+
+fsm_state_encoding {110297329719} READ {00010}
+
+fsm_state_encoding {110297329719} WRITE {00100}
+
+fsm_state_encoding {110297329719} REFILL {01000}
+
+fsm_state_encoding {110297329719} INVALIDATE {10000}
+
+fsm_registers {110297329719} {state[4]}  {state[3]}  {state[2]}  {state[1]}  {state[0]} 
+
+fsm_encoding {10711292112918} onehot
+
+fsm_state_encoding {10711292112918} 00000 {000001}
+
+fsm_state_encoding {10711292112918} 00001 {000010}
+
+fsm_state_encoding {10711292112918} 00010 {000100}
+
+fsm_state_encoding {10711292112918} 00100 {001000}
+
+fsm_state_encoding {10711292112918} 01000 {010000}
+
+fsm_state_encoding {10711292112918} 10000 {100000}
+
+fsm_registers {10711292112918} {du®pstep[5]}  {du®pstep[4]}  {du®pstep[3]}  {du®pstep[2]}  {du®pstep[1]}  {du®pstep[0]} 
+
+fsm_encoding {16285328513} onehot
+
+fsm_state_encoding {16285328513} BM_MAIN_IDLE {00001}
+
+fsm_state_encoding {16285328513} BM_MAIN_WAIT_FOR_TX_DONE {00010}
+
+fsm_state_encoding {16285328513} BM_MAIN_SEND_DDR_WRITE {00100}
+
+fsm_state_encoding {16285328513} BM_MAIN_READ_WAIT_FOR_FIFOS {01000}
+
+fsm_state_encoding {16285328513} BM_MAIN_HOLDOFF {10000}
+
+fsm_registers {16285328513} {bm_main_state[4]}  {bm_main_state[3]}  {bm_main_state[2]}  {bm_main_state[1]}  {bm_main_state[0]} 
+
+fsm_encoding {16540354012} onehot
+
+fsm_state_encoding {16540354012} BM_READ_IDLE {000001}
+
+fsm_state_encoding {16540354012} BM_READ_INST_FIFO_WAIT {000010}
+
+fsm_state_encoding {16540354012} BM_READ_WAIT_FOR_DDR_ACK {000100}
+
+fsm_state_encoding {16540354012} BM_READ_GET_DDR_ACK_WAIT {001000}
+
+fsm_state_encoding {16540354012} BM_READ_GET_DDR_ACK {010000}
+
+fsm_state_encoding {16540354012} BM_READ_PUSH_FIFO_DATA {100000}
+
+fsm_registers {16540354012} {bm_read_state[5]}  {bm_read_state[4]}  {bm_read_state[3]}  {bm_read_state[2]}  {bm_read_state[1]}  {bm_read_state[0]} 
+
+fsm_encoding {19731373111} onehot
+
+fsm_state_encoding {19731373111} WB_IDLE {000001}
+
+fsm_state_encoding {19731373111} WB_WRITE {000010}
+
+fsm_state_encoding {19731373111} WB_WRITE_WAIT_FOR_DDR3 {000100}
+
+fsm_state_encoding {19731373111} WB_WRITE_PAUSE {001000}
+
+fsm_state_encoding {19731373111} WB_READ_BUF_DATA {010000}
+
+fsm_state_encoding {19731373111} WB_WAIT_FOR_BUFFER_CLEAR {100000}
+
+fsm_registers {19731373111} {wb_state[5]}  {wb_state[4]}  {wb_state[3]}  {wb_state[2]}  {wb_state[1]}  {wb_state[0]} 
+
+fsm_encoding {1911273112710} onehot
+
+fsm_state_encoding {1911273112710} DDR_IDLE {0000001}
+
+fsm_state_encoding {1911273112710} DDR_WB_START_CMD_SETUP {0000010}
+
+fsm_state_encoding {1911273112710} DDR_BM_START_CMD_WAIT {0000100}
+
+fsm_state_encoding {1911273112710} DDR_BM_START_CMD_SETUP {0001000}
+
+fsm_state_encoding {1911273112710} DDR_START_CMD {0010000}
+
+fsm_state_encoding {1911273112710} DDR_CMD_MONITOR {0100000}
+
+fsm_state_encoding {1911273112710} DDR_PAUSE {1000000}
+
+fsm_registers {1911273112710} {ddr3_state[6]}  {ddr3_state[5]}  {ddr3_state[4]}  {ddr3_state[3]}  {ddr3_state[2]}  {ddr3_state[1]}  {ddr3_state[0]} 
+
+fsm_encoding {191417314179} sequential
+
+fsm_state_encoding {191417314179} 00 {00}
+
+fsm_state_encoding {191417314179} 01 {01}
+
+fsm_state_encoding {191417314179} 10 {10}
+
+fsm_state_encoding {191417314179} 11 {11}
+
+fsm_registers {191417314179} {ddr3_cmd_bst_cnt_stg[1]}  {ddr3_cmd_bst_cnt_stg[0]} 
+
+fsm_encoding {5060006008} sequential
+
+fsm_state_encoding {5060006008} 00 {00}
+
+fsm_state_encoding {5060006008} 01 {01}
+
+fsm_state_encoding {5060006008} 10 {10}
+
+fsm_registers {5060006008} {flag[1]}  {flag[0]} 
+
+fsm_encoding {5029302937} onehot
+
+fsm_state_encoding {5029302937} 000 {00000001}
+
+fsm_state_encoding {5029302937} 001 {00000010}
+
+fsm_state_encoding {5029302937} 010 {00000100}
+
+fsm_state_encoding {5029302937} 011 {00001000}
+
+fsm_state_encoding {5029302937} 100 {00010000}
+
+fsm_state_encoding {5029302937} 101 {00100000}
+
+fsm_state_encoding {5029302937} 110 {01000000}
+
+fsm_state_encoding {5029302937} 111 {10000000}
+
+fsm_registers {5029302937} {ns_dll_sm[7]}  {ns_dll_sm[6]}  {ns_dll_sm[5]}  {ns_dll_sm[4]}  {ns_dll_sm[3]}  {ns_dll_sm[2]}  {ns_dll_sm[1]}  {ns_dll_sm[0]} 
+
+fsm_encoding {134195019517} sequential
+
+fsm_state_encoding {134195019517} 00 {00}
+
+fsm_state_encoding {134195019517} 01 {01}
+
+fsm_state_encoding {134195019517} 10 {10}
+
+fsm_state_encoding {134195019517} 11 {11}
+
+fsm_registers {134195019517} {wbstate[1]}  {wbstate[0]} 
+
+fsm_encoding {136210021016} onehot
+
+fsm_state_encoding {136210021016} s_idle {000001}
+
+fsm_state_encoding {136210021016} s_send_start {000010}
+
+fsm_state_encoding {136210021016} s_send_byte {000100}
+
+fsm_state_encoding {136210021016} s_send_parity {001000}
+
+fsm_state_encoding {136210021016} s_send_stop {010000}
+
+fsm_state_encoding {136210021016} s_pop_byte {100000}
+
+fsm_registers {136210021016} {tstate_1[5]}  {tstate_1[4]}  {tstate_1[3]}  {tstate_1[2]}  {tstate_1[1]}  {tstate_1[0]} 
+
+fsm_encoding {129275027515} onehot
+
+fsm_state_encoding {129275027515} sr_idle {00000000001}
+
+fsm_state_encoding {129275027515} sr_rec_start {00000000010}
+
+fsm_state_encoding {129275027515} sr_rec_bit {00000000100}
+
+fsm_state_encoding {129275027515} sr_rec_parity {00000001000}
+
+fsm_state_encoding {129275027515} sr_rec_stop {00000010000}
+
+fsm_state_encoding {129275027515} sr_check_parity {00000100000}
+
+fsm_state_encoding {129275027515} sr_rec_prepare {00001000000}
+
+fsm_state_encoding {129275027515} sr_end_bit {00010000000}
+
+fsm_state_encoding {129275027515} sr_ca_lc_parity {00100000000}
+
+fsm_state_encoding {129275027515} sr_wait1 {01000000000}
+
+fsm_state_encoding {129275027515} sr_push {10000000000}
+
+fsm_registers {129275027515} {rstate_1[10]}  {rstate_1[9]}  {rstate_1[8]}  {rstate_1[7]}  {rstate_1[6]}  {rstate_1[5]}  {rstate_1[4]}  {rstate_1[3]}  {rstate_1[2]}  {rstate_1[1]}  {rstate_1[0]} 
+
+fsm_encoding {144267226714} sequential
+
+fsm_state_encoding {144267226714} 00 {00}
+
+fsm_state_encoding {144267226714} 01 {01}
+
+fsm_state_encoding {144267226714} 11 {10}
+
+fsm_registers {144267226714} {state[1]}  {state[0]} 
+
+fsm_encoding {15448234826} onehot
+
+fsm_state_encoding {15448234826} 0000 {00000000001}
+
+fsm_state_encoding {15448234826} 0001 {00000000010}
+
+fsm_state_encoding {15448234826} 0010 {00000000100}
+
+fsm_state_encoding {15448234826} 0011 {00000001000}
+
+fsm_state_encoding {15448234826} 0100 {00000010000}
+
+fsm_state_encoding {15448234826} 0101 {00000100000}
+
+fsm_state_encoding {15448234826} 0110 {00001000000}
+
+fsm_state_encoding {15448234826} 0111 {00010000000}
+
+fsm_state_encoding {15448234826} 1001 {00100000000}
+
+fsm_state_encoding {15448234826} 1010 {01000000000}
+
+fsm_state_encoding {15448234826} 1011 {10000000000}
+
+fsm_registers {15448234826} {module_state[10]}  {module_state[9]}  {module_state[8]}  {module_state[7]}  {module_state[6]}  {module_state[5]}  {module_state[4]}  {module_state[3]}  {module_state[2]}  {module_state[1]}  {module_state[0]} 
+
+fsm_encoding {16742534255} onehot
+
+fsm_state_encoding {16742534255} 0000 {00000000001}
+
+fsm_state_encoding {16742534255} 0001 {00000000010}
+
+fsm_state_encoding {16742534255} 0010 {00000000100}
+
+fsm_state_encoding {16742534255} 0011 {00000001000}
+
+fsm_state_encoding {16742534255} 0100 {00000010000}
+
+fsm_state_encoding {16742534255} 0101 {00000100000}
+
+fsm_state_encoding {16742534255} 0110 {00001000000}
+
+fsm_state_encoding {16742534255} 0111 {00010000000}
+
+fsm_state_encoding {16742534255} 1001 {00100000000}
+
+fsm_state_encoding {16742534255} 1010 {01000000000}
+
+fsm_state_encoding {16742534255} 1011 {10000000000}
+
+fsm_registers {16742534255} {module_state[10]}  {module_state[9]}  {module_state[8]}  {module_state[7]}  {module_state[6]}  {module_state[5]}  {module_state[4]}  {module_state[3]}  {module_state[2]}  {module_state[1]}  {module_state[0]} 
+
+fsm_encoding {16330733072} sequential
+
+fsm_state_encoding {16330733072} 000 {00}
+
+fsm_state_encoding {16330733072} 001 {01}
+
+fsm_state_encoding {16330733072} 010 {10}
+
+fsm_state_encoding {16330733072} 011 {11}
+
+fsm_registers {16330733072} {wr_module_state[1]}  {wr_module_state[0]} 
+
+fsm_encoding {16344434441} sequential
+
+fsm_state_encoding {16344434441} 000 {00}
+
+fsm_state_encoding {16344434441} 001 {01}
+
+fsm_state_encoding {16344434441} 010 {10}
+
+fsm_state_encoding {16344434441} 011 {11}
+
+fsm_registers {16344434441} {rd_module_state[1]}  {rd_module_state[0]} 
+
+fsm_encoding {16236333633} sequential
+
+fsm_state_encoding {16236333633} 00 {00}
+
+fsm_state_encoding {16236333633} 01 {01}
+
+fsm_state_encoding {16236333633} 10 {10}
+
+fsm_registers {16236333633} {wr_fsm_state[1]}  {wr_fsm_state[0]} 
+
+fsm_encoding {16227932794} sequential
+
+fsm_state_encoding {16227932794} 00 {00}
+
+fsm_state_encoding {16227932794} 01 {01}
+
+fsm_state_encoding {16227932794} 10 {10}
+
+fsm_state_encoding {16227932794} 11 {11}
+
+fsm_registers {16227932794} {rd_fsm_state[1]}  {rd_fsm_state[0]} 
+
+fsm_encoding {1718048025} sequential
+
+fsm_state_encoding {1718048025} 01 {0}
+
+fsm_state_encoding {1718048025} 10 {1}
+
+fsm_registers {1718048025} {token[0]} 
+
+fsm_encoding {1718048025} sequential
+
+fsm_state_encoding {1718048025} 01 {0}
+
+fsm_state_encoding {1718048025} 10 {1}
+
+fsm_registers {1718048025} {token[0]} 
+
+fsm_encoding {1718048024} sequential
+
+fsm_state_encoding {1718048024} 001 {00}
+
+fsm_state_encoding {1718048024} 010 {01}
+
+fsm_state_encoding {1718048024} 100 {10}
+
+fsm_registers {1718048024} {token[1]}  {token[0]} 
+[0]} 
+
+fsm_encoding {1718048024} sequential
+
+fsm_state_encoding {1718048024} 001 {00}
+
+fsm_state_encoding {1718048024} 010 {01}
+
+fsm_state_encoding {1718048024} 100 {10}
+
+fsm_registers {1718048024} {token[1]}  {token[0]} 
+
+fsm_encoding {1718048025} sequential
+
+fsm_state_encoding {1718048025} 01 {0}
+
+fsm_state_encoding {1718048025} 10 {1}
+
+fsm_registers {1718048025} {token[0]} 
+
+fsm_encoding {1718048025} sequential
+
+fsm_state_encoding {1718048025} 01 {0}
+
+fsm_state_encoding {1718048025} 10 {1}
+
+fsm_registers {1718048025} {token[0]} 
+
+fsm_encoding {1718048025} sequential
+
+fsm_state_encoding {1718048025} 01 {0}
+
+fsm_state_encoding {1718048025} 10 {1}
+
+fsm_registers {1718048025} {token[0]} 

@@ -1,0 +1,31 @@
+
+
+@S |Clock Optimization Summary
+
+
+#### START OF CLOCK OPTIMIZATION REPORT #####[
+
+3 non-gated/non-generated clock tree(s) driving 677 clock pin(s) of sequential element(s)
+5 gated/generated clock tree(s) driving 4612 clock pin(s) of sequential element(s)
+0 instances converted, 4612 sequential instances remain driven by gated/generated clocks
+
+============================================ Non-Gated/Non-Generated Clocks =============================================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance                                  
+-------------------------------------------------------------------------------------------------------------------------
+@K:CKID0006       DBG[11:0]           port                   619        i_orpsoc_top.jtag_dbg_if.jtag_tap0.idcode_reg[28]
+@K:CKID0007       RGMIIA_RXC          port                   29         i_RGMIIA.rgmii_fifo_rx2tx_re                     
+@K:CKID0008       RGMIIB_RXC          port                   29         i_RGMIIB.rgmii_fifo_rx2tx_re                     
+=========================================================================================================================
+======================================================================================================================================================================================== Gated/Generated Clocks ========================================================================================================================================================================================
+Clock Tree ID     Driving Element                                                                                       Drive Element Type     Fanout     Sample Instance                                                                                                 Explanation                                                                                                                   
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+@K:CKID0001       i_orpsoc_top.clkgen0.i_pll_ecp5.pll_IP_LNB_inst_inst                                                  pll_IP_LNB_inst        3510       i_orpsoc_top.nand_spi.spi1.clkcnt[10]                                                                           Gating structure creates improper gating logic. See the Gated Clocks description in the user guide for conversion requirements
+@K:CKID0002       i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_CLKDIVF     CLKDIVF                794        i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.clocking_good            No gated clock conversion method for cell cell:LUCENT.FD1S3DX                                                                 
+@K:CKID0003       i_orpsoc_top.clkgen0.i_pll_ecp5.pll_IP_LNB_inst_inst                                                  pll_IP_LNB_inst        228        i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.bm2ddr_addr[0]                                                No gated clock conversion method for cell cell:LUCENT.FD1P3DX                                                                 
+@K:CKID0004       i_orpsoc_top.clkgen0.OSCG0                                                                            OSCG                   66         i_orpsoc_top.clkgen0.ecp5_ddr3.ddr3_rst_dlyd                                                                    Gating structure creates improper gating logic. See the Gated Clocks description in the user guide for conversion requirements
+@K:CKID0005       i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.pmi_pll        pmi_pll_fp             14         i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync.count[2]     No gated clock conversion method for cell cell:LUCENT.FD1S3DX                                                                 
+========================================================================================================================================================================================================================================================================================================================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######]
+

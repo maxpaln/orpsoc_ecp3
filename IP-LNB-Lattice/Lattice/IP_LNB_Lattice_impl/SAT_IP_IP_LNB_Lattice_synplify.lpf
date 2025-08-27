@@ -1,0 +1,69 @@
+#
+# Logical Preferences generated for Lattice by Synplify maplat, Build 1368R.
+#
+
+# Period Constraints 
+#FREQUENCY NET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" 443.5 MHz;
+#FREQUENCY PORT "RGMIIB_RXC" 389.4 MHz;
+#FREQUENCY PORT "RGMIIA_RXC" 389.4 MHz;
+#FREQUENCY NET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" 303.5 MHz;
+#FREQUENCY NET "i_orpsoc_top/clk_125_c" 255.7 MHz;
+#FREQUENCY NET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" 80.7 MHz;
+#FREQUENCY NET "i_orpsoc_top/clkgen0/clk_osc" 2.4 MHz;
+
+
+# Output Constraints 
+
+# Input Constraints 
+
+# Point-to-point Delay Constraints 
+
+
+
+# Block Path Constraints 
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "RGMIIB_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "RGMIIB_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "RGMIIB_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/clk_osc" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "RGMIIB_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clk_125_c" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "RGMIIB_RXC_c";
+#BLOCK PATH FROM CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "RGMIIB_RXC_c" TO CLKNET "RGMIIA_RXC_c";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkos";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/sclk";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "i_orpsoc_top/clkgen0/clk_osc";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "i_orpsoc_top/clk_125_c";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "i_orpsoc_top/clkgen0/i_pll_ecp5/CLKOS3";
+#BLOCK PATH FROM CLKNET "RGMIIA_RXC_c" TO CLKNET "RGMIIB_RXC_c";
+
+BLOCK ASYNCPATHS;
+
+# End of generated Logical Preferences.

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- *************************************************************************************
+FILE DESCRIPTION
+Max Top 5 critical clocks will be reported. For rest user needs to refer to Detailed report
+*******************************************************************************************-->
+<report_table display_priority="2" name="Timing Summary">
+<report_link name="Detailed report">
+<data>E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_impl\synlog\SAT_IP_IP_LNB_Lattice_fpga_mapper.srr</data>
+<title>START OF TIMING REPORT</title>
+</report_link>
+<row>
+<data tcl_name="clock_name">Clock Name</data>
+<data tcl_name="req_freq">Req Freq</data>
+<data tcl_name="est_freq">Est Freq</data>
+<data tcl_name="slack">Slack</data>
+</row>
+<row>
+<data>IP_LNB_Lattice_top|RGMIIA_RXC</data>
+<data>389.4 MHz</data>
+<data>331.0 MHz</data>
+<data>-0.453</data>
+</row>
+<row>
+<data>IP_LNB_Lattice_top|RGMIIB_RXC</data>
+<data>389.4 MHz</data>
+<data>331.0 MHz</data>
+<data>-0.453</data>
+</row>
+<row>
+<data>clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock</data>
+<data>2.4 MHz</data>
+<data>300.8 MHz</data>
+<data>409.579</data>
+</row>
+<row>
+<data>ddr_clks_ddr3_mem_ctrl|clkos</data>
+<data>443.5 MHz</data>
+<data>376.9 MHz</data>
+<data>-0.398</data>
+</row>
+<row>
+<data>ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock</data>
+<data>303.5 MHz</data>
+<data>258.0 MHz</data>
+<data>-0.582</data>
+</row>
+<row>
+<data>orpsoc_top_Z16|clk_125</data>
+<data>255.7 MHz</data>
+<data>217.3 MHz</data>
+<data>-0.690</data>
+</row>
+<row>
+<data>pll_IP_LNB|CLKOS3_inferred_clock</data>
+<data>80.7 MHz</data>
+<data>73.8 MHz</data>
+<data>-1.166</data>
+</row>
+<row>
+<data>System</data>
+<data>233.0 MHz</data>
+<data>198.0 MHz</data>
+<data>-0.757</data>
+</row>
+</report_table>

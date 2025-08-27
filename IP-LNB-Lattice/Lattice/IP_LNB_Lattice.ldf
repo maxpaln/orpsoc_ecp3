@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="SAT_IP" device="LFE5UM-85F-8BG381C" default_implementation="IP_LNB_Lattice">
+    <Options/>
+    <Implementation title="IP_LNB_Lattice" dir="IP_LNB_Lattice_impl" description="IP_LNB_Lattice_impl" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="mor1kx_rf_dist_ram">
+            <Option name="include path" value="../../Cores/LatticeIP/ORPSOC/verilog/include;../../Cores/LatticeIP/ORPSOC/verilog/wb_intercon;../../Cores/LatticeIP/ORPSOC/verilog/verilog_utils;../../Cores/LatticeIP/ORPSOC/bootrom;../../Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_mem_ctrl/ddr_p_eval/ddr3_mem_ctrl/src/params;../../Cores/LatticeIP/MOR1KX/rtl/include"/>
+            <Option name="top" value="IP_LNB_Lattice_top"/>
+        </Options>
+        <Source name="IP_LNB_Lattice_top.v" type="Verilog" type_short="Verilog">
+            <Options top_module="IP_LNB_Lattice_top"/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/orpsoc_top/orpsoc_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/rom/rom.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/clkgen/clkgen.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/bm_ddr3_if.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/wb_to_ddr3.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/lattice_ecp5_ddr3_if.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/bm_read_inst_fifo_8x4x4/bm_read_inst_fifo_8x4x4.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/bm2ddr_inst_fifo_41x4x4/bm2ddr_inst_fifo_41x4x4.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/bm2ddr_data_fifo_256x72x72/bm2ddr_data_fifo_256x72x72.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/bm2ddr_data_fifo_512x36x72/bm2ddr_data_fifo_512x36x72.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/ddr2bm_ack_fifo_12x4x4/ddr2bm_ack_fifo_12x4x4.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/ddr2bm_data_fifo_256x64x64/ddr2bm_data_fifo_256x64x64.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/ddr2bm_data_fifo_256x64x32/ddr2bm_data_fifo_256x64x32.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/buf2ddr_fifo_64x72/buf2ddr_fifo_64x72.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/ddr3_wb_dpram_no_72x256/ddr3_wb_dpram_no_72x256.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/mult_32x32/mult_32x32.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/pll_IP_LNB/pll_IP_LNB.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_controller_wb_compatible.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_execute_ctrl_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_fetch_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_icache.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_immu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_lsu_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_pic.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_rf_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_rf_ram.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_simple_dpram_sclk.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_store_buffer.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_ticktimer.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_true_dpram_sclk.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_wb_mux_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_branch_prediction.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_bus_if_wb32.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_cache_lru.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_cfgrs.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_cpu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_cpu_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_ctrl_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_dcache.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_decode.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_decode_execute_cappuccino.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_dmmu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/MOR1KX/rtl/verilog/mor1kx_execute_alu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_rfifo.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_regs.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_receiver.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_debug_if.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/raminfr.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_wb.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_transmitter.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_tfifo.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/uart16550/uart_sync_flops.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/simple_spi/simple_spi_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/simple_spi/fifo4.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/ram_wb/ram_wb_b3.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_or1k_status_reg.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_wb_biu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_wb_defines.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_wb_module.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/bytefifo.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/syncflop.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/syncreg.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_crc32.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_defines.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_jsp_biu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_jsp_module.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_or1k_biu.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_or1k_defines.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/adv_debug_sys/rtl/verilog/adbg_or1k_module.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/jtag_tap/rtl/verilog/tap_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/verilog-arbiter/src/arbiter.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/wb_intercon/wb_intercon.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/wb_intercon/wb_mux.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/wb_intercon/wb_arbiter.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/verilog/wb_intercon/wb_data_resize.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../../Cores/LatticeIP/ORPSOC/backend/clarity_designer/mor1kx_rf_dist_ram/mor1kx_rf_dist_ram.sbx" type="sbx" type_short="SBX">
+            <Options/>
+        </Source>
+        <Source name="hostif.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="rgmii_rx.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="rgmii_tx.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="rgmii_fifo_rx2tx.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="rgmii.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="IP_LNB_Lattice.lpf" type="Logic Preference" type_short="LPF">
+            <Options/>
+        </Source>
+        <Source name="reveal/mor1kx_boot_debug.rvl" type="Reveal" type_short="Reveal" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="reveal/mor1kx_mem_ctrl_debug.rva" type="Reveal Analyzer Project File" type_short="RVA">
+            <Options/>
+        </Source>
+        <Source name="reveal/mor1kx_mem_ctrl_debug.rvl" type="Reveal" type_short="Reveal" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="reveal/mor1kx_proc_debug.rvl" type="Reveal" type_short="Reveal" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="reveal/mor1kx_proc_debug_analyser.rva" type="Reveal Analyzer Project File" type_short="RVA">
+            <Options/>
+        </Source>
+        <Source name="reveal/orpsoc_boot_1.rva" type="Reveal Analyzer Project File" type_short="RVA">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="IP_LNB_Lattice.sty"/>
+</BaliProject>

@@ -1,0 +1,35 @@
+			Lattice Semiconductor Corporation.
+			Lattice Programmer Diamond (64-bit) 3.2.0.134 Command Line
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 7 Service Pack 1
+ 64-bit
+ Intel(R) Core(TM) i7 CPU       Q 840  @ 1.87GHz
+
+
+NOTE: The USB port address EZUSB-0 has been changed to EzUSB-0 by the system.
+USB V2.0 detected.
+
+Check configuration setup: Start.
+JTAG Chain Verification. No Errors.
+Check configuration setup: Successful.
+Device1 LFE5UM-85F: Erase Only
+Execution time: 00 min : 00 sec
+Operation Done. No errors.
+Elapsed time: 00 min : 00 sec
+Operation: successful.
+			Lattice Semiconductor Corporation.
+			Diamond Programmer Diamond (64-bit) 3.2.0.134
+
+
+
+System Information:
+-----------------------------------------------------
+ Microsoft(R) Windows(R) 7 Service Pack 1
+ 64-bit
+ Intel(R) Core(TM) i7 CPU       Q 840  @ 1.87GHz
+
+

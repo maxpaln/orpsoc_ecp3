@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.4_x64\synpbase\bin64\syn_nfilter.exe  -link  -top  clkgen_pll_inst  -multisrs  E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synwork\clkgen_pll_inst_comp.srs  -osyn  E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synwork\clkgen_pll_inst_mult.srs  -log  E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synlog\clkgen_pll_inst_multi_srs_gen.srr 
+rc:0 success:1
+E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synwork\clkgen_pll_inst_comp.srs|i|1427792998|4793
+E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synwork\clkgen_pll_inst_mult.srs|o|1427792999|5000
+E:\work\customer\misc\1503\orpsoc_ecp5_platform_board\Cores\LatticeIP\ORPSOC\backend\clarity_designer\clkgen_pll\clkgen_pll_inst\syn_results\synlog\clkgen_pll_inst_multi_srs_gen.srr|o|1427792999|659
+C:\lscc\diamond\3.4_x64\synpbase\bin\syn_nfilter.exe|i|1415620906|2752000
+C:\lscc\diamond\3.4_x64\synpbase\bin64\syn_nfilter.exe|i|1415621094|6354432

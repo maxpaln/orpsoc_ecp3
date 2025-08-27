@@ -1,0 +1,215 @@
+# Synopsys Constraint Checker, version maplat, Build 1368R, built Jan  8 2016
+# Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+# Written on Mon Mar 21 13:11:46 2016
+
+
+##### DESIGN INFO #######################################################
+
+Top View:                "IP_LNB_Lattice_top"
+Constraint File(s):      (none)
+
+
+
+
+##### SUMMARY ############################################################
+
+Found 0 issues in 0 out of 0 constraints
+
+
+##### DETAILS ############################################################
+
+
+
+Clock Relationships
+*******************
+
+Starting                                              Ending                                                |     rise to rise     |     fall to fall     |     rise to fall     |     fall to rise                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                                System                                                |     3.566            |     No paths         |     No paths         |     3.566                            
+System                                                IP_LNB_Lattice_top|RGMIIB_RXC                         |     1.450            |     No paths         |     No paths         |     No paths                         
+System                                                IP_LNB_Lattice_top|RGMIIA_RXC                         |     1.450            |     No paths         |     No paths         |     No paths                         
+System                                                pll_IP_LNB|CLKOS3_inferred_clock                      |     9.295            |     No paths         |     No paths         |     No paths                         
+System                                                ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            |     2.562            |     No paths         |     No paths         |     No paths                         
+System                                                ddr_clks_ddr3_mem_ctrl|clkos                          |     2.062            |     No paths         |     No paths         |     No paths                         
+System                                                orpsoc_top_Z16|clk_125                                |     2.156            |     No paths         |     No paths         |     No paths                         
+IP_LNB_Lattice_top|RGMIIB_RXC                         System                                                |     1.450            |     No paths         |     No paths         |     No paths                         
+IP_LNB_Lattice_top|RGMIIB_RXC                         IP_LNB_Lattice_top|RGMIIB_RXC                         |     1.450            |     No paths         |     No paths         |     No paths                         
+IP_LNB_Lattice_top|RGMIIA_RXC                         System                                                |     1.450            |     No paths         |     No paths         |     No paths                         
+IP_LNB_Lattice_top|RGMIIA_RXC                         IP_LNB_Lattice_top|RGMIIA_RXC                         |     1.450            |     No paths         |     No paths         |     No paths                         
+pll_IP_LNB|CLKOS3_inferred_clock                      System                                                |     9.295            |     No paths         |     No paths         |     No paths                         
+pll_IP_LNB|CLKOS3_inferred_clock                      pll_IP_LNB|CLKOS3_inferred_clock                      |     9.295            |     No paths         |     No paths         |     No paths                         
+pll_IP_LNB|CLKOS3_inferred_clock                      ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            |     Diff grp         |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            System                                                |     2.562            |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            pll_IP_LNB|CLKOS3_inferred_clock                      |     Diff grp         |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            |     2.562            |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            orpsoc_top_Z16|clk_125                                |     Diff grp         |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     |     Diff grp         |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|clkos                          System                                                |     2.062            |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|clkos                          ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            |     Diff grp         |     No paths         |     No paths         |     No paths                         
+ddr_clks_ddr3_mem_ctrl|clkos                          ddr_clks_ddr3_mem_ctrl|clkos                          |     2.062            |     No paths         |     No paths         |     No paths                         
+orpsoc_top_Z16|clk_125                                System                                                |     2.156            |     No paths         |     No paths         |     No paths                         
+orpsoc_top_Z16|clk_125                                ddr_clks_ddr3_mem_ctrl|sclk_inferred_clock            |     Diff grp         |     No paths         |     No paths         |     No paths                         
+orpsoc_top_Z16|clk_125                                orpsoc_top_Z16|clk_125                                |     2.156            |     No paths         |     No paths         |     No paths                         
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     System                                                |     412.903          |     No paths         |     No paths         |     No paths                         
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     pll_IP_LNB|CLKOS3_inferred_clock                      |     Diff grp         |     No paths         |     No paths         |     No paths                         
+clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     clkgen_TRUE_TRUE_1250_5000|clk_osc_inferred_clock     |     412.903          |     No paths         |     No paths         |     No paths                         
+=======================================================================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+Unconstrained Start/End Points
+******************************
+
+p:DBG[0]
+p:DBG[1]
+p:DBG[2]
+p:DBG[3]
+p:DBG[4]
+p:DBG[5]
+p:DBG[6]
+p:DBG[7]
+p:DBG[8]
+p:DBG[10]
+p:DBG[11]
+p:DDR3A_addr[0]
+p:DDR3A_addr[1]
+p:DDR3A_addr[2]
+p:DDR3A_addr[3]
+p:DDR3A_addr[4]
+p:DDR3A_addr[5]
+p:DDR3A_addr[6]
+p:DDR3A_addr[7]
+p:DDR3A_addr[8]
+p:DDR3A_addr[9]
+p:DDR3A_addr[10]
+p:DDR3A_addr[11]
+p:DDR3A_addr[12]
+p:DDR3A_ba[0]
+p:DDR3A_ba[1]
+p:DDR3A_ba[2]
+p:DDR3A_cas_n
+p:DDR3A_cke[0]
+p:DDR3A_clk[0]
+p:DDR3A_cs_n[0]
+p:DDR3A_data[0] (bidir end point)
+p:DDR3A_data[0] (bidir start point)
+p:DDR3A_data[1] (bidir end point)
+p:DDR3A_data[1] (bidir start point)
+p:DDR3A_data[2] (bidir end point)
+p:DDR3A_data[2] (bidir start point)
+p:DDR3A_data[3] (bidir end point)
+p:DDR3A_data[3] (bidir start point)
+p:DDR3A_data[4] (bidir end point)
+p:DDR3A_data[4] (bidir start point)
+p:DDR3A_data[5] (bidir end point)
+p:DDR3A_data[5] (bidir start point)
+p:DDR3A_data[6] (bidir end point)
+p:DDR3A_data[6] (bidir start point)
+p:DDR3A_data[7] (bidir end point)
+p:DDR3A_data[7] (bidir start point)
+p:DDR3A_data[8] (bidir end point)
+p:DDR3A_data[8] (bidir start point)
+p:DDR3A_data[9] (bidir end point)
+p:DDR3A_data[9] (bidir start point)
+p:DDR3A_data[10] (bidir end point)
+p:DDR3A_data[10] (bidir start point)
+p:DDR3A_data[11] (bidir end point)
+p:DDR3A_data[11] (bidir start point)
+p:DDR3A_data[12] (bidir end point)
+p:DDR3A_data[12] (bidir start point)
+p:DDR3A_data[13] (bidir end point)
+p:DDR3A_data[13] (bidir start point)
+p:DDR3A_data[14] (bidir end point)
+p:DDR3A_data[14] (bidir start point)
+p:DDR3A_data[15] (bidir end point)
+p:DDR3A_data[15] (bidir start point)
+p:DDR3A_dm[0]
+p:DDR3A_dm[1]
+p:DDR3A_dqs[0] (bidir end point)
+p:DDR3A_dqs[0] (bidir start point)
+p:DDR3A_dqs[1] (bidir end point)
+p:DDR3A_dqs[1] (bidir start point)
+p:DDR3A_odt[0]
+p:DDR3A_ras_n
+p:DDR3A_reset_n
+p:DDR3A_we_n
+p:DDR3_p_gnd_K17
+p:DDR3_p_gnd_L5
+p:DDR3_p_gnd_T16
+p:DDR3_p_power_K3
+p:DDR3_p_power_L1
+p:DDR3_p_power_M18
+p:DDR3_p_power_P18
+p:DDR3_p_power_T18
+p:RGMIIA_RXD[0]
+p:RGMIIA_RXD[1]
+p:RGMIIA_RXD[2]
+p:RGMIIA_RXD[3]
+p:RGMIIA_RX_DV
+p:RGMIIA_TXC
+p:RGMIIA_TXD[0]
+p:RGMIIA_TXD[1]
+p:RGMIIA_TXD[2]
+p:RGMIIA_TXD[3]
+p:RGMIIA_TXEN
+p:RGMIIB_RXD[0]
+p:RGMIIB_RXD[1]
+p:RGMIIB_RXD[2]
+p:RGMIIB_RXD[3]
+p:RGMIIB_RX_DV
+p:RGMIIB_TXC
+p:RGMIIB_TXD[0]
+p:RGMIIB_TXD[1]
+p:RGMIIB_TXD[2]
+p:RGMIIB_TXD[3]
+p:RGMIIB_TXEN
+p:clk_pad_i
+p:dummy_i[0]
+p:dummy_i[1]
+p:dummy_i[2]
+p:dummy_i[3]
+p:dummy_i[4]
+p:dummy_o[0]
+p:dummy_o[1]
+p:dummy_o[2]
+p:dummy_o[3]
+p:rst_n_pad_i
+p:spi0_hold_n_o
+p:spi0_miso_i
+p:spi0_mosi_o
+p:spi0_sck_o
+p:spi0_ss_o
+p:spi0_w_n_o
+p:spi1_hold_n_o
+p:spi1_miso_i
+p:spi1_mosi_o
+p:spi1_sck_o
+p:spi1_ss_o
+p:spi1_w_n_o
+
+
+Inapplicable constraints
+************************
+
+(none)
+
+
+Applicable constraints with issues
+**********************************
+
+(none)
+
+
+Constraints with matching wildcard expressions
+**********************************************
+
+(none)
+
+
+Library Report
+**************
+
+
+# End of Constraint Checker Report

@@ -1,0 +1,29 @@
+SCUBA, Version Diamond (64-bit) 3.2.0.134
+Wed Oct 01 11:35:53 2014
+  
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2014 Lattice Semiconductor Corporation,  All rights reserved.
+  
+BEGIN SCUBA Module Synthesis
+  
+    Issued command   : C:\lscc\diamond\3.2_x64\ispfpga\bin\nt64\scuba.exe -w -n pll_IP_LNB_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -type pll -fin 25 -fclkop 375 -fclkop_tol 0.0 -fclkos 93.75 -fclkos_tol 10.0 -phases 0 -fclkos2 125 -fclkos2_tol 0.0 -phases2 0 -fclkos3 68.1818 -fclkos3_tol 0.1 -phases3 0 -phase_cntl STATIC -rst -lock -fb_mode 5 
+    Circuit name     : pll_IP_LNB_inst
+    Module type      : pll
+    Module Version   : 5.6
+    Ports            : 
+    Inputs       : CLKI, RST
+    Outputs      : CLKOP, CLKOS, CLKOS2, CLKOS3, LOCK
+    I/O buffer       : not inserted
+    EDIF output      : pll_IP_LNB_inst.edn
+    Verilog output   : pll_IP_LNB_inst.v
+    Verilog template : pll_IP_LNB_inst_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : pll_IP_LNB_inst.srp
+    Estimated Resource Usage:
+  
+END   SCUBA Module Synthesis
+

@@ -1,0 +1,17 @@
+#Start recording tcl command: 10/30/2017 14:14:44
+#Project Location: E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice; Project name: SAT_IP
+E:/work/customer/triax/1710/20_ddr3_design
+ddr3_test
+#Start recording tcl command: 10/30/2017 14:27:00
+#Project Location: E:/work/customer/triax/1710/20_ddr3_design; Project name: ddr3_test
+prj_project open "E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice.ldf"
+sbp_design open -dsgn "E:/work/customer/triax/1410/30_latest_build/Cores/LatticeIP/DDR3/ddr3_controller_wb_compatible/ddr3_controller_wb_compatible.sbx"
+sbp_builder export_rem -port {ddr3_controller_wb_compatible/ddr3_mem_ctrl/datain_rdy}
+sbp_builder export_add -port {ddr3_controller_wb_compatible/ddr3_mem_ctrl/datain_rdy}
+sbp_builder connect_rem -port {ddr3_controller_wb_compatible/ddr3_mem_ctrl/clk_in} 
+sbp_builder connect_rstnm -comp ddr3_controller_wb_compatible -net {ddr3_mem_ctrl_clk_in}
+sbp_builder connect_add -port {ddr3_controller_wb_compatible/ddr3_mem_ctrl/cmd} -net {ddr3_controller_wb_compatible/ddr3_mem_ctrl_clk_in}
+sbp_builder connect_add -port -net {ddr3_controller_wb_compatible/ddr3_mem_ctrl_clk_in}
+prj_project close
+prj_project open "E:/work/customer/triax/1710/20_ddr3_design/ddr3_test.ldf"
+#Stop recording: 10/30/2017 14:27:01

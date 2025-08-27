@@ -1,0 +1,2 @@
+WARNING - netcheck: Antenna found on signal i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/clkop.
+DRC detected 0 errors and 1 warnings.

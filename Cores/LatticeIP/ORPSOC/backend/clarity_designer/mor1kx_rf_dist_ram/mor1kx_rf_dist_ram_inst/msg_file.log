@@ -1,0 +1,36 @@
+SCUBA, Version Diamond (64-bit) 3.2.0.134
+Mon Sep 15 09:41:23 2014
+  
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2014 Lattice Semiconductor Corporation,  All rights reserved.
+  
+BEGIN SCUBA Module Synthesis
+  
+    Issued command   : C:\lscc\diamond\3.2_x64\ispfpga\bin\nt64\scuba.exe -w -n mor1kx_rf_dist_ram_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -dram -type ramdps -raddr_width 5 -rwidth 32 -waddr_width 5 -wwidth 32 -rnum_words 32 -wnum_words 32 -outData REGISTERED 
+    Circuit name     : mor1kx_rf_dist_ram_inst
+    Module type      : sdpram
+    Module Version   : 3.8
+    Address width    : 5
+    Data width       : 32
+    Ports            : 
+    Inputs       : WrAddress[4:0], Data[31:0], WrClock, WE, WrClockEn, RdAddress[4:0], RdClock, RdClockEn, Reset
+    Outputs      : Q[31:0]
+    I/O buffer       : not inserted
+    Clock edge       : rising edge
+    EDIF output      : mor1kx_rf_dist_ram_inst.edn
+    Verilog output   : mor1kx_rf_dist_ram_inst.v
+    Verilog template : mor1kx_rf_dist_ram_inst_tmpl.v
+    Verilog testbench: tb_mor1kx_rf_dist_ram_inst_tmpl.v
+    Verilog purpose  : for synthesis and simulation
+    Bus notation     : big endian
+    Report output    : mor1kx_rf_dist_ram_inst.srp
+    Estimated Resource Usage:
+            LUT : 34
+           DRAM : 16
+            Reg : 32
+  
+END   SCUBA Module Synthesis
+

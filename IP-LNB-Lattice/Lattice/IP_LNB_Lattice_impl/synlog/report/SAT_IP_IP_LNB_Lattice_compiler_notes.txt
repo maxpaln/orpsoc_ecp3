@@ -1,0 +1,691 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_256x72x72\bm2ddr_data_fifo_256x72x72.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_256x72x72\bm2ddr_data_fifo_256x72x72.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x64\ddr2bm_data_fifo_256x64x64.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x64\ddr2bm_data_fifo_256x64x64.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB.v":3:13:3:24|Read directive translate_on.
+@N: CG346 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":620:34:620:42|Read full_case directive.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":620:44:620:56|Read a parallel_case directive.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_controller_wb_compatible.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_controller_wb_compatible.v":3:13:3:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":291:15:291:27|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":319:15:319:26|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":424:15:424:27|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":446:15:446:26|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":551:15:551:27|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":573:15:573:26|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu_cappuccino.v":1037:13:1037:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu_cappuccino.v":1068:13:1068:24|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":319:15:319:27|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":334:22:334:33|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_rfifo.v":144:12:144:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_rfifo.v":146:12:146:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_regs.v":222:12:222:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_regs.v":224:12:224:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_receiver.v":192:12:192:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_receiver.v":194:12:194:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_debug_if.v":83:12:83:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_debug_if.v":85:12:85:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":137:12:137:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":139:12:139:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_transmitter.v":148:12:148:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_transmitter.v":150:12:150:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_top.v":134:12:134:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_top.v":136:12:136:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_tfifo.v":138:12:138:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_tfifo.v":140:12:140:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":69:12:69:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":71:12:71:23|Read directive translate_on.
+@N: CG346 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":151:28:151:36|Read full_case directive.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":151:38:151:50|Read a parallel_case directive.
+@N: CG346 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":248:30:248:38|Read full_case directive.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":248:40:248:52|Read a parallel_case directive.
+@N: CG346 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":282:33:282:41|Read full_case directive.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":282:43:282:55|Read a parallel_case directive.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\fifo4.v":53:12:53:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\fifo4.v":55:12:55:23|Read directive translate_on.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v":98:12:98:24|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v":100:12:100:23|Read directive translate_on.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v":587:40:587:52|Read a parallel_case directive.
+@N: CG347 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v":613:48:613:60|Read a parallel_case directive.
+@N: CG334 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mor1kx_rf_dist_ram\mor1kx_rf_dist_ram.v":1:13:1:25|Read directive translate_off.
+@N: CG333 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mor1kx_rf_dist_ram\mor1kx_rf_dist_ram.v":3:13:3:24|Read directive translate_on.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":1:7:1:12|Synthesizing module hostif.
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":60:8:60:15|Ignoring system task $display
+@N: CG512 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":62:10:62:16|System task $finish is not supported yet
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":70:12:70:19|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":75:14:75:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":78:14:78:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":81:14:81:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":84:14:84:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":87:14:87:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":90:14:90:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":93:14:93:21|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":99:12:99:19|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":103:12:103:19|Ignoring system task $display
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":107:12:107:19|Ignoring system task $display
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB.v":34:7:34:21|Synthesizing module pll_IP_LNB_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\pll_IP_LNB\pll_IP_LNB.v":11:7:11:16|Synthesizing module pll_IP_LNB.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1746:7:1746:10|Synthesizing module OSCG.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\clkgen\clkgen.v":43:7:43:12|Synthesizing module clkgen.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_mux.v":52:7:52:12|Synthesizing module wb_mux.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_mux.v":52:7:52:12|Synthesizing module wb_mux.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog-arbiter\src\arbiter.v":27:7:27:13|Synthesizing module arbiter.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_arbiter.v":36:7:36:16|Synthesizing module wb_arbiter.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_data_resize.v":1:7:1:20|Synthesizing module wb_data_resize.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog-arbiter\src\arbiter.v":27:7:27:13|Synthesizing module arbiter.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_arbiter.v":36:7:36:16|Synthesizing module wb_arbiter.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_intercon.v":1:7:1:17|Synthesizing module wb_intercon.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":21:7:21:16|Synthesizing module mor1kx_cpu.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_fetch_cappuccino.v":21:7:21:29|Synthesizing module mor1kx_fetch_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":15:7:15:30|Synthesizing module mor1kx_simple_dpram_sclk.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":53:3:53:8|Found RAM mem, depth=256, width=41
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_icache.v":17:7:17:19|Synthesizing module mor1kx_icache.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":15:7:15:30|Synthesizing module mor1kx_simple_dpram_sclk.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":53:3:53:8|Found RAM mem, depth=2048, width=32
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cache_lru.v":86:7:86:22|Synthesizing module mor1kx_cache_lru.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_true_dpram_sclk.v":13:7:13:28|Synthesizing module mor1kx_true_dpram_sclk.
+@N: CG440 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_true_dpram_sclk.v":30:28:30:30|Allowing writes in multiple processes for multi-port RAM
+@N: CL214 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_true_dpram_sclk.v":52:13:52:24|Found multi-write port RAM mem, number of write ports=2, depth=64, width=32
+@N: CL214 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_true_dpram_sclk.v":43:13:43:24|Found multi-write port RAM mem, number of write ports=2, depth=64, width=32
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":15:7:15:17|Synthesizing module mor1kx_immu.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_pagefault is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_req_o is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":164:3:164:8|Register bit genblk1.immucr[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_match_reload_din[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.itlb_trans_reload_din[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":356:3:356:8|Register bit genblk2.tlb_reload_addr_o[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":139:3:139:8|Register bit immucr_spr_cs_r is always 0.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode.v":25:7:25:19|Synthesizing module mor1kx_decode.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode_execute_cappuccino.v":22:7:22:38|Synthesizing module mor1kx_decode_execute_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_branch_prediction.v":19:7:19:30|Synthesizing module mor1kx_branch_prediction.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":20:7:20:24|Synthesizing module mor1kx_execute_alu.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1354:7:1354:12|Synthesizing module ALU54B.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1184:7:1184:16|Synthesizing module MULT18X18D.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":757:7:757:9|Synthesizing module VHI.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":761:7:761:9|Synthesizing module VLO.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32_inst\mult_32x32_inst.v":8:7:8:21|Synthesizing module mult_32x32_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\mult_32x32\mult_32x32.v":11:7:11:16|Synthesizing module mult_32x32.
+@N: CG179 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":360:48:360:60|Removing redundant assignment.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":15:7:15:30|Synthesizing module mor1kx_simple_dpram_sclk.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":53:3:53:8|Found RAM mem, depth=256, width=100
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_store_buffer.v":16:7:16:25|Synthesizing module mor1kx_store_buffer.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":21:7:21:27|Synthesizing module mor1kx_lsu_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":15:7:15:30|Synthesizing module mor1kx_simple_dpram_sclk.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":53:3:53:8|Found RAM mem, depth=256, width=39
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dcache.v":17:7:17:19|Synthesizing module mor1kx_dcache.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":15:7:15:30|Synthesizing module mor1kx_simple_dpram_sclk.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_simple_dpram_sclk.v":53:3:53:8|Found RAM mem, depth=2048, width=32
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":15:7:15:17|Synthesizing module mor1kx_dmmu.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_we is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_we is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_pagefault is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_req_o is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":157:3:157:8|Register bit genblk1.dmmucr[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_match_reload_din[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.dtlb_trans_reload_din[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":354:3:354:8|Register bit genblk2.tlb_reload_addr_o[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":132:3:132:8|Register bit dmmucr_spr_cs_r is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":482:3:482:8|Register bit atomic_gen.atomic_addr[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":482:3:482:8|Register bit atomic_gen.atomic_addr[1] is always 0.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_wb_mux_cappuccino.v":19:7:19:30|Synthesizing module mor1kx_wb_mux_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_ram.v":17:7:17:19|Synthesizing module mor1kx_rf_ram.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_ram.v":49:3:49:8|Found RAM ram, depth=32, width=32
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_cappuccino.v":19:7:19:26|Synthesizing module mor1kx_rf_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_ctrl_cappuccino.v":20:7:20:36|Synthesizing module mor1kx_execute_ctrl_cappuccino.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_ctrl_cappuccino.v":251:3:251:8|Register bit genblk1.ctrl_op_mul_o is always 0.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cfgrs.v":24:7:24:18|Synthesizing module mor1kx_cfgrs.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":29:7:29:28|Synthesizing module mor1kx_ctrl_cappuccino.
+@N: CG179 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":699:18:699:24|Removing redundant assignment.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_pic.v":17:7:17:16|Synthesizing module mor1kx_pic.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ticktimer.v":17:7:17:22|Synthesizing module mor1kx_ticktimer.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[13] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1205:2:1205:7|Register bit du.spr_dmr2[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[8] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[9] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[10] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[11] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":717:3:717:8|Register bit spr_evbar[12] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1198:2:1198:7|Register bit du.spr_dmr1[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1209:2:1209:7|Register bit du.spr_dsr[31] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[14] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[15] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[16] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[17] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[18] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[19] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[20] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[21] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[22] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[23] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[24] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[25] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[26] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[27] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[28] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[29] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[30] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1216:2:1216:7|Register bit du.spr_drr[31] is always 0.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu_cappuccino.v":17:7:17:27|Synthesizing module mor1kx_cpu_cappuccino.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":18:7:18:12|Synthesizing module mor1kx.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_bus_if_wb32.v":19:7:19:24|Synthesizing module mor1kx_bus_if_wb32.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\rom\rom.v":36:7:36:9|Synthesizing module rom.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":142:7:142:13|Synthesizing module uart_wb.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\raminfr.v":83:7:83:13|Synthesizing module raminfr.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\raminfr.v":104:2:104:7|Found RAM ram, depth=16, width=8
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_tfifo.v":144:7:144:16|Synthesizing module uart_tfifo.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_transmitter.v":154:7:154:22|Synthesizing module uart_transmitter.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_sync_flops.v":71:7:71:21|Synthesizing module uart_sync_flops.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_rfifo.v":150:7:150:16|Synthesizing module uart_rfifo.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_receiver.v":198:7:198:19|Synthesizing module uart_receiver.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_regs.v":231:7:231:15|Synthesizing module uart_regs.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_top.v":140:7:140:14|Synthesizing module uart_top.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\fifo4.v":59:7:59:11|Synthesizing module fifo4.
+@N: CL134 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\fifo4.v":114:0:114:5|Found RAM mem, depth=4, width=8
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":73:7:73:16|Synthesizing module simple_spi.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":123:2:123:7|Register bit spcr[4] is always 1.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\orpsoc_top\orpsoc_top.v":38:7:38:16|Synthesizing module orpsoc_top.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":25:7:25:10|Synthesizing module AND2.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":367:7:367:9|Synthesizing module INV.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":810:7:810:10|Synthesizing module XOR2.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":710:7:710:14|Synthesizing module ROM16X1A.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":119:7:119:13|Synthesizing module FD1P3DX.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":160:7:160:13|Synthesizing module FD1S3BX.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":168:7:168:13|Synthesizing module FD1S3DX.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":76:7:76:11|Synthesizing module CCU2C.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1049:7:1049:14|Synthesizing module DPR16X4C.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4_inst\bm_read_inst_fifo_8x4x4_inst.v":8:7:8:34|Synthesizing module bm_read_inst_fifo_8x4x4_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm_read_inst_fifo_8x4x4\bm_read_inst_fifo_8x4x4.v":11:7:11:29|Synthesizing module bm_read_inst_fifo_8x4x4.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":656:7:656:9|Synthesizing module OR2.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":110:7:110:13|Synthesizing module FD1P3BX.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4_inst\bm2ddr_inst_fifo_41x4x4_inst.v":8:7:8:34|Synthesizing module bm2ddr_inst_fifo_41x4x4_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_inst_fifo_41x4x4\bm2ddr_inst_fifo_41x4x4.v":11:7:11:29|Synthesizing module bm2ddr_inst_fifo_41x4x4.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":153:7:153:16|Synthesizing module bm_ddr3_if.
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":447:13:447:20|Ignoring system task $display
+@N: CG512 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":448:13:448:19|System task $finish is not supported yet
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":515:13:515:20|Ignoring system task $display
+@N: CG512 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":516:13:516:19|System task $finish is not supported yet
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":622:15:622:22|Ignoring system task $display
+@N: CG512 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":623:15:623:21|System task $finish is not supported yet
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":866:7:866:12|Synthesizing module DP16KD.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72_inst\bm2ddr_data_fifo_512x36x72_inst.v":8:7:8:37|Synthesizing module bm2ddr_data_fifo_512x36x72_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\bm2ddr_data_fifo_512x36x72\bm2ddr_data_fifo_512x36x72.v":11:7:11:32|Synthesizing module bm2ddr_data_fifo_512x36x72.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256_inst\ddr3_wb_dpram_no_72x256_inst.v":8:7:8:34|Synthesizing module ddr3_wb_dpram_no_72x256_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr3_wb_dpram_no_72x256\ddr3_wb_dpram_no_72x256.v":11:7:11:29|Synthesizing module ddr3_wb_dpram_no_72x256.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":506:7:506:11|Synthesizing module MUX41.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72_inst\buf2ddr_fifo_64x72_inst.v":8:7:8:29|Synthesizing module buf2ddr_fifo_64x72_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\buf2ddr_fifo_64x72\buf2ddr_fifo_64x72.v":11:7:11:24|Synthesizing module buf2ddr_fifo_64x72.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4_inst\ddr2bm_ack_fifo_12x4x4_inst.v":8:7:8:33|Synthesizing module ddr2bm_ack_fifo_12x4x4_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_ack_fifo_12x4x4\ddr2bm_ack_fifo_12x4x4.v":11:7:11:28|Synthesizing module ddr2bm_ack_fifo_12x4x4.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":148:7:148:16|Synthesizing module wb_to_ddr3.
+@N: CG793 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":1604:6:1604:13|Ignoring system task $display
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":959:7:959:14|Synthesizing module PDPW16KD.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32_inst\ddr2bm_data_fifo_256x64x32_inst.v":8:7:8:37|Synthesizing module ddr2bm_data_fifo_256x64x32_inst.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\clarity_designer\ddr2bm_data_fifo_256x64x32\ddr2bm_data_fifo_256x64x32.v":11:7:11:32|Synthesizing module ddr2bm_data_fifo_256x64x32.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr3_mem_ctrl_bb.v":9:7:9:19|Synthesizing module ddr3_mem_ctrl.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\pmi_def.v":1101:7:1101:16|Synthesizing module pmi_pll_fp.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1558:7:1558:15|Synthesizing module ECLKSYNCB.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1608:7:1608:13|Synthesizing module DDRDLLA.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1534:7:1534:13|Synthesizing module CLKDIVF.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":495:7:495:28|Synthesizing module mem_sync_ddr3_mem_ctrl.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":257:7:257:30|Synthesizing module ddrdll_upd_ddr3_mem_ctrl.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":34:7:34:28|Synthesizing module ddr_clks_ddr3_mem_ctrl.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr3_sdram_mem_top_wrapper_ddr3_mem_ctrl.v":9:7:9:38|Synthesizing module ddr3_sdram_mem_top_ddr3_mem_ctrl.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_controller_wb_compatible.v":11:7:11:35|Synthesizing module ddr3_controller_wb_compatible.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\lattice_ecp5_ddr3_if.v":44:7:44:26|Synthesizing module lattice_ecp5_ddr3_if.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\jtag_tap\rtl\verilog\tap_top.v":103:7:103:13|Synthesizing module tap_top.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_biu.v":67:7:67:17|Synthesizing module adbg_wb_biu.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_crc32.v":52:7:52:16|Synthesizing module adbg_crc32.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_module.v":64:7:64:20|Synthesizing module adbg_wb_module.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_status_reg.v":68:7:68:26|Synthesizing module adbg_or1k_status_reg.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_biu.v":60:7:60:19|Synthesizing module adbg_or1k_biu.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_module.v":69:7:69:22|Synthesizing module adbg_or1k_module.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\syncflop.v":62:7:62:14|Synthesizing module syncflop.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\syncreg.v":68:7:68:13|Synthesizing module syncreg.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\bytefifo.v":73:7:73:14|Synthesizing module bytefifo.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":52:7:52:18|Synthesizing module adbg_jsp_biu.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_module.v":44:7:44:21|Synthesizing module adbg_jsp_module.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_top.v":45:7:45:14|Synthesizing module adbg_top.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1621:7:1621:13|Synthesizing module IDDRX1F.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1580:7:1580:12|Synthesizing module DELAYG.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":278:7:278:8|Synthesizing module IB.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_rx.v":8:7:8:14|Synthesizing module rgmii_rx.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":1646:7:1646:13|Synthesizing module ODDRX1F.
+@N: CG364 :"C:\lscc\diamond\3.7_x64\synpbase\lib\lucent\ecp5um.v":591:7:591:8|Synthesizing module OB.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_tx.v":8:7:8:14|Synthesizing module rgmii_tx.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii_fifo_rx2tx.v":8:7:8:22|Synthesizing module rgmii_fifo_rx2tx.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii.v":1:7:1:11|Synthesizing module rgmii.
+@N: CG364 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\IP_LNB_Lattice_top.v":10:7:10:24|Synthesizing module IP_LNB_Lattice_top.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\rgmii.v":2:29:2:36|Input clk_sync is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_top.v":148:11:148:20|Input pause_dr_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_module.v":444:3:444:8|Trying to extract state machine for register rd_module_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_module.v":307:3:307:8|Trying to extract state machine for register wr_module_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":363:3:363:8|Trying to extract state machine for register wr_fsm_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":279:3:279:8|Trying to extract state machine for register rd_fsm_state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":103:11:103:18|Input wb_cab_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":105:17:105:24|Input wb_cti_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_jsp_biu.v":106:17:106:24|Input wb_bte_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_or1k_module.v":425:3:425:8|Trying to extract state machine for register module_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\adv_debug_sys\rtl\verilog\adbg_wb_module.v":482:3:482:8|Trying to extract state machine for register module_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":293:0:293:5|Trying to extract state machine for register ns_dll_sm.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\DDR3\ddr3_controller_wb_compatible\ddr3_mem_ctrl\ddr_clks_ddr3_mem_ctrl.v":600:0:600:5|Trying to extract state machine for register flag.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":1417:3:1417:8|Trying to extract state machine for register ddr3_cmd_bst_cnt_stg.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":1127:3:1127:8|Trying to extract state machine for register ddr3_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":731:3:731:8|Trying to extract state machine for register wb_state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\wb_to_ddr3.v":197:54:197:75|Input bm2ddr_data_fifo_empty is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":540:3:540:8|Trying to extract state machine for register bm_read_state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":285:3:285:8|Trying to extract state machine for register bm_main_state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":185:37:185:58|Input ddr2bm_data_fifo_empty is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\backend\bm_ddr3_if.v":190:37:190:57|Input ddr2bm_ack_fifo_rdata is unused.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":244:2:244:7|Register bit clkcnt[11] is always 0.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\simple_spi\simple_spi_top.v":267:2:267:7|Trying to extract state machine for register state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_top.v":172:19:172:26|Input wb_sel_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_receiver.v":275:0:275:5|Trying to extract state machine for register rstate.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_transmitter.v":210:0:210:5|Trying to extract state machine for register tstate.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":195:0:195:5|Trying to extract state machine for register wbstate.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":175:14:175:23|Input wb_dat32_o is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\uart16550\uart_wb.v":155:14:155:21|Input wb_sel_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\rom\rom.v":45:24:45:31|Input wb_cti_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\rom\rom.v":46:24:46:31|Input wb_bte_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_bus_if_wb32.v":29:9:29:11|Input clk is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_bus_if_wb32.v":29:14:29:16|Input rst is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_bus_if_wb32.v":52:11:52:19|Input wbm_rty_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":143:17:143:32|Input avm_d_readdata_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":147:11:147:29|Input avm_d_waitrequest_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":148:11:148:31|Input avm_d_readdatavalid_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":153:17:153:32|Input avm_i_readdata_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":155:11:155:29|Input avm_i_waitrequest_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx.v":156:11:156:31|Input avm_i_readdatavalid_i is unused.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[0] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[1] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[2] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[3] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[4] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[5] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[6] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[7] is always 0.
+@N: CL189 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":356:3:356:8|Register bit exception_pc_addr[12] is always 0.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":1129:2:1129:7|Trying to extract state machine for register du.pstep.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":203:38:203:54|Input spr_bus_dat_mac_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":204:19:204:35|Input spr_bus_ack_mac_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":205:38:205:54|Input spr_bus_dat_pmu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":206:19:206:35|Input spr_bus_ack_pmu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":207:38:207:54|Input spr_bus_dat_pcu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":208:19:208:35|Input spr_bus_ack_pcu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":209:38:209:54|Input spr_bus_dat_fpu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_ctrl_cappuccino.v":210:19:210:35|Input spr_bus_ack_fpu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_ctrl_cappuccino.v":50:16:50:23|Input op_mul_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_ctrl_cappuccino.v":63:16:63:22|Input op_jr_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_cappuccino.v":34:19:34:32|Input padv_execute_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_rf_ram.v":33:14:33:16|Input rst is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_wb_mux_cappuccino.v":25:19:25:21|Input rst is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_wb_mux_cappuccino.v":37:19:37:29|Input lsu_valid_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":26:16:26:23|Input enable_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":41:16:41:31|Input tlb_reload_ack_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":43:40:43:56|Input tlb_reload_data_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dmmu.v":45:16:45:43|Input tlb_reload_pagefault_clear_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_dcache.v":297:3:297:8|Trying to extract state machine for register state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":365:3:365:8|Trying to extract state machine for register state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":42:19:42:32|Input decode_valid_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_lsu_cappuccino.v":53:19:53:38|Input exec_op_lsu_atomic_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":354:8:354:13|Trying to extract state machine for register genblk2.mul_valid_shr.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":53:19:53:32|Input padv_execute_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":54:19:54:29|Input padv_ctrl_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":60:38:60:44|Input imm16_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":80:19:80:26|Input op_jbr_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":81:19:81:25|Input op_jr_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":82:24:82:37|Input immjbr_upper_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_execute_alu.v":83:38:83:49|Input pc_execute_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_branch_prediction.v":24:11:24:13|Input clk is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_branch_prediction.v":25:11:25:13|Input rst is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode_execute_cappuccino.v":94:16:94:28|Input ctrl_op_mul_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode.v":60:19:60:21|Input clk is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_decode.v":61:19:61:21|Input rst is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":41:16:41:31|Input tlb_reload_ack_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":43:40:43:56|Input tlb_reload_data_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_immu.v":45:16:45:43|Input tlb_reload_pagefault_clear_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_icache.v":260:3:260:8|Trying to extract state machine for register state.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_fetch_cappuccino.v":377:3:377:8|Trying to extract state machine for register state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":152:37:152:54|Input spr_bus_dat_dmmu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":153:17:153:34|Input spr_bus_ack_dmmu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":154:37:154:54|Input spr_bus_dat_immu_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\MOR1KX\rtl\verilog\mor1kx_cpu.v":155:17:155:34|Input spr_bus_ack_immu_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog-arbiter\src\arbiter.v":80:4:80:9|Trying to extract state machine for register token.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\verilog-arbiter\src\arbiter.v":80:4:80:9|Trying to extract state machine for register token.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_mux.v":60:19:60:26|Input wb_rst_i is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\Cores\LatticeIP\ORPSOC\verilog\wb_intercon\wb_mux.v":60:19:60:26|Input wb_rst_i is unused.
+@N: CL201 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":36:0:36:5|Trying to extract state machine for register wb_state.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":6:29:6:44|Input wbs_d_hostif_cti is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":7:29:7:44|Input wbs_d_hostif_bte is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":8:29:8:44|Input wbs_d_hostif_sel is unused.
+@N: CL159 :"E:\work\customer\triax\1410\30_latest_build\IP-LNB-Lattice\Lattice\hostif.v":11:29:11:46|Input wbs_d_hostif_dat_i is unused.
+@N|Running in 64-bit mode
+

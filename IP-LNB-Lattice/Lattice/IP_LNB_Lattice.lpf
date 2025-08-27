@@ -1,0 +1,360 @@
+# Start of Design Preferences - Above this line are the Reveal Necessary Preferences
+SYSCONFIG CONFIG_IOVOLTAGE=3.3 CONFIG_MODE=SPI_SERIAL SLAVE_SPI_PORT=DISABLE MASTER_SPI_PORT=DISABLE SLAVE_PARALLEL_PORT=DISABLE MCCLK_FREQ=62 ;
+COMMERCIAL ;
+BLOCK JTAGPATHS ;
+BLOCK RESETPATHS ;
+BLOCK ASYNCPATHS ;
+##########################################################################
+# Frequency Declarations
+##########################################################################
+FREQUENCY NET "clk_pad_i*" 25.000000 MHz ;
+FREQUENCY NET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" 200.000000 MHz ;
+##########################################################################
+# Block, Maxdelay, Multicycle preferences
+##########################################################################
+BLOCK PATH FROM PORT "rst_n_pad_i*" ;
+BLOCK PATH FROM CLKNET "*ddr3_clk_in" TO CLKNET "*eclk" ;
+BLOCK PATH FROM CLKNET "*ddr3_clk_in" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+BLOCK PATH FROM CLKNET "*U1_clocking/clkos" TO CLKNET "*eclk" ;
+BLOCK PATH FROM CLKNET "*U1_clocking/clkos" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+MAXDELAY NET "*U1_ddr3_sdram_phy/ddr3_read_data_out*" 4.500000 nS ;
+MAXDELAY NET "*U1_ddr3_sdram_phy/datavalid_o[*]" 4.400000 nS ;
+MAXDELAY NET "*/U1_ddr3_sdram_phy/rt_rdclksel[*]" 3.000000 nS ;
+MAXDELAY NET "*/U1_ddr3_sdram_phy/rt_dqs_read[*]" 3.000000 nS ;
+#Preference on ddrin only needed when Write Levelling used
+#MAXDELAY NET "*U1_ddr3_sdram_phy/ddrin[*]" 2.500000 nS ;
+##########################################################################
+# DDR3 Interface B IO Type Declarations
+##########################################################################
+# IOBUF ALLPORTS IO_TYPE=LVCMOS15 ;
+# DEFINE PORT GROUP "EM_DDR_DQS_GRP_B" "DDR3B_dqs*";
+# IOBUF GROUP "EM_DDR_DQS_GRP_B" IO_TYPE=SSTL15D_I DIFFRESISTOR=100 TERMINATION=OFF SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_DATA_GRP_B" "DDR3B_data*";
+# IOBUF GROUP "EM_DDR_DATA_GRP_B" IO_TYPE=SSTL15_I TERMINATION=75 SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_DM_GRP_B" "DDR3B_dm*" ;
+# IOBUF GROUP "EM_DDR_DM_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_ADDR_GRP_B" "DDR3B_addr*" ;
+# IOBUF GROUP "EM_DDR_ADDR_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_BA_GRP_B" "DDR3B_ba*" ;
+# IOBUF GROUP "EM_DDR_BA_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# IOBUF PORT "DDR3B_ras_n" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# IOBUF PORT "DDR3B_cas_n" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# IOBUF PORT "DDR3B_we_n" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_CS_GRP_B" "DDR3B_cs_n*" ;
+# IOBUF GROUP "EM_DDR_CS_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_ODT_GRP_B" "DDR3B_odt*" ;
+# IOBUF GROUP "EM_DDR_ODT_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_CKE_GRP_B" "DDR3B_cke*" ;
+# IOBUF GROUP "EM_DDR_CKE_GRP_B" IO_TYPE=SSTL15_I SLEWRATE=FAST;
+# DEFINE PORT GROUP "EM_DDR_CLK_GRP_B" "DDR3B_clk*" ;
+# IOBUF GROUP "EM_DDR_CLK_GRP_B" IO_TYPE=SSTL15D_I SLEWRATE=FAST;
+# IOBUF PORT "DDR3B_reset_n" IO_TYPE=LVCMOS15 SLEWRATE=FAST;
+########################################################################
+# DDR3B ADDR/CMD/CTRL/CLK
+########################################################################
+# LOCATE COMP "DDR3B_addr[0]"  SITE "H5" ; 
+# LOCATE COMP "DDR3B_addr[1]"  SITE "H4" ;
+# LOCATE COMP "DDR3B_addr[2]"  SITE "H3" ;
+# LOCATE COMP "DDR3B_addr[3]"  SITE "G5" ;
+# LOCATE COMP "DDR3B_addr[4]"  SITE "G3" ;
+# LOCATE COMP "DDR3B_addr[5]"  SITE "F5" ; 
+# LOCATE COMP "DDR3B_addr[6]"  SITE "F4" ;
+# LOCATE COMP "DDR3B_addr[7]"  SITE "F3" ;
+# LOCATE COMP "DDR3B_addr[8]"  SITE "E5" ;
+# LOCATE COMP "DDR3B_addr[9]"  SITE "E4" ;
+# LOCATE COMP "DDR3B_addr[10]" SITE "E3" ;
+# LOCATE COMP "DDR3B_addr[11]" SITE "D5" ;
+# LOCATE COMP "DDR3B_addr[12]" SITE "D3" ;
+# LOCATE COMP "DDR3B_cas_n"    SITE "D2" ;
+# LOCATE COMP "DDR3B_ras_n"    SITE "B5" ;
+# LOCATE COMP "DDR3B_cke[0]"   SITE "L4" ;
+# LOCATE COMP "DDR3B_clk[0]"   SITE "M4" ;
+# LOCATE COMP "DDR3B_cs_n[0]"  SITE "L2" ;
+# LOCATE COMP "DDR3B_odt[0]"   SITE "L3" ;
+# LOCATE COMP "DDR3B_reset_n"  SITE "C4" ;
+# LOCATE COMP "DDR3B_we_n"     SITE "C5" ;
+# LOCATE COMP "DDR3B_ba[0]"    SITE "D1" ;
+# LOCATE COMP "DDR3B_ba[1]"    SITE "E1" ;
+# LOCATE COMP "DDR3B_ba[2]"    SITE "E2" ;
+# LOCATE COMP "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/U1_DDRDLLA" SITE "DDRDLL_BL" ;#DDRB
+##########################################################################
+# DIMM DQ, DQS, DM
+##########################################################################
+# LOCATE COMP "DDR3B_data[0]"  SITE "F1" ;
+# LOCATE COMP "DDR3B_data[1]"  SITE "G1" ;
+# LOCATE COMP "DDR3B_data[2]"  SITE "J3" ;
+# LOCATE COMP "DDR3B_data[3]"  SITE "K4" ;
+# LOCATE COMP "DDR3B_data[4]"  SITE "J4" ;
+# LOCATE COMP "DDR3B_data[5]"  SITE "H2" ;
+# LOCATE COMP "DDR3B_data[6]"  SITE "J5" ;
+# LOCATE COMP "DDR3B_data[7]"  SITE "H1" ;
+# LOCATE COMP "DDR3B_data[8]"  SITE "N4" ;
+# LOCATE COMP "DDR3B_data[9]"  SITE "N1" ;
+# LOCATE COMP "DDR3B_data[10]" SITE "P1" ;
+# LOCATE COMP "DDR3B_data[11]" SITE "P3" ;
+# LOCATE COMP "DDR3B_data[12]" SITE "P2" ;
+# LOCATE COMP "DDR3B_data[13]" SITE "P5" ;
+# LOCATE COMP "DDR3B_data[14]" SITE "M3" ;
+# LOCATE COMP "DDR3B_data[15]" SITE "N3" ;
+# LOCATE COMP "DDR3B_dm[0]"    SITE "K1" ;
+# LOCATE COMP "DDR3B_dm[1]"    SITE "P4" ;
+# LOCATE COMP "DDR3B_dqs[0]"   SITE "K2" ;
+# LOCATE COMP "DDR3B_dqs[1]"   SITE "N2" ;
+###########################################################################
+# DDR3 Interface A IO Type Declarations
+###########################################################################
+IOBUF ALLPORTS IO_TYPE=LVCMOS15 ;
+DEFINE PORT GROUP "EM_DDR_DQS_GRP_A" "DDR3A_dqs*" ;
+IOBUF GROUP "EM_DDR_DQS_GRP_A" IO_TYPE=SSTL15D_I DIFFRESISTOR=100 TERMINATION=OFF SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_DATA_GRP_A" "DDR3A_data*" ;
+IOBUF GROUP "EM_DDR_DATA_GRP_A" IO_TYPE=SSTL15_I TERMINATION=75 SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_DM_GRP_A" "DDR3A_dm*" ;
+IOBUF GROUP "EM_DDR_DM_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_ADDR_GRP_A" "DDR3A_addr*" ;
+IOBUF GROUP "EM_DDR_ADDR_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_BA_GRP_A" "DDR3A_ba*" ;
+IOBUF GROUP "EM_DDR_BA_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+IOBUF PORT "DDR3A_ras_n" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+IOBUF PORT "DDR3A_cas_n" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+IOBUF PORT "DDR3A_we_n" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_CS_GRP_A" "DDR3A_cs_n*" ;
+IOBUF GROUP "EM_DDR_CS_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_ODT_GRP_A" "DDR3A_odt*" ;
+IOBUF GROUP "EM_DDR_ODT_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_CKE_GRP_A" "DDR3A_cke*" ;
+IOBUF GROUP "EM_DDR_CKE_GRP_A" IO_TYPE=SSTL15_I SLEWRATE=FAST ;
+DEFINE PORT GROUP "EM_DDR_CLK_GRP_A" "DDR3A_clk*" ;
+IOBUF GROUP "EM_DDR_CLK_GRP_A" IO_TYPE=SSTL15D_I SLEWRATE=FAST ;
+IOBUF PORT "DDR3A_reset_n" IO_TYPE=LVCMOS15 SLEWRATE=FAST ;
+###########################################################################
+# DIMM ADDR/CMD/CTRL/CLK
+###########################################################################
+LOCATE COMP "DDR3A_addr[0]" SITE "K20" ;
+LOCATE COMP "DDR3A_addr[1]" SITE "K19" ;
+LOCATE COMP "DDR3A_addr[2]" SITE "K18" ;
+LOCATE COMP "DDR3A_addr[3]" SITE "J20" ;
+LOCATE COMP "DDR3A_addr[4]" SITE "J18" ;
+LOCATE COMP "DDR3A_addr[5]" SITE "G20" ;
+LOCATE COMP "DDR3A_addr[6]" SITE "G19" ;
+LOCATE COMP "DDR3A_addr[7]" SITE "F20" ;
+LOCATE COMP "DDR3A_addr[8]" SITE "F19" ;
+LOCATE COMP "DDR3A_addr[9]" SITE "J16" ;
+LOCATE COMP "DDR3A_addr[10]" SITE "H17" ;
+LOCATE COMP "DDR3A_addr[11]" SITE "H16" ;
+LOCATE COMP "DDR3A_addr[12]" SITE "F18" ;
+LOCATE COMP "DDR3A_cas_n" SITE "N18" ;
+LOCATE COMP "DDR3A_ras_n" SITE "G18" ;
+LOCATE COMP "DDR3A_cke[0]" SITE "P17" ;
+LOCATE COMP "DDR3A_clk[0]" SITE "N19" ;
+LOCATE COMP "DDR3A_cs_n[0]" SITE "H20" ;
+LOCATE COMP "DDR3A_odt[0]" SITE "H18" ;
+LOCATE COMP "DDR3A_reset_n" SITE "T17" ;
+LOCATE COMP "DDR3A_we_n" SITE "J17" ;
+LOCATE COMP "DDR3A_ba[0]" SITE "G16" ;
+LOCATE COMP "DDR3A_ba[1]" SITE "F16" ;
+LOCATE COMP "DDR3A_ba[2]" SITE "F17" ;
+LOCATE COMP "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_clocking/U1_DDRDLLA" SITE "DDRDLL_BR" ;#DDRA
+##########################################################################
+# DIMM DQ, DQS, DM
+##########################################################################
+LOCATE COMP "DDR3A_data[0]" SITE "U18" ;
+LOCATE COMP "DDR3A_data[1]" SITE "P20" ;
+LOCATE COMP "DDR3A_data[2]" SITE "R20" ;
+LOCATE COMP "DDR3A_data[3]" SITE "T20" ;
+LOCATE COMP "DDR3A_data[4]" SITE "U20" ;
+LOCATE COMP "DDR3A_data[5]" SITE "U16" ;
+LOCATE COMP "DDR3A_data[6]" SITE "U17" ;
+LOCATE COMP "DDR3A_data[7]" SITE "U19" ;
+LOCATE COMP "DDR3A_data[8]" SITE "L20" ;
+LOCATE COMP "DDR3A_data[9]" SITE "M20" ;
+LOCATE COMP "DDR3A_data[10]" SITE "R16" ;
+LOCATE COMP "DDR3A_data[11]" SITE "M19" ;
+LOCATE COMP "DDR3A_data[12]" SITE "L18" ;
+LOCATE COMP "DDR3A_data[13]" SITE "N17" ;
+LOCATE COMP "DDR3A_data[14]" SITE "L16" ;
+LOCATE COMP "DDR3A_data[15]" SITE "L17" ;
+LOCATE COMP "DDR3A_dm[0]" SITE "P19" ;
+LOCATE COMP "DDR3A_dm[1]" SITE "R17" ;
+LOCATE COMP "DDR3A_dqs[0]" SITE "T19" ;
+LOCATE COMP "DDR3A_dqs[1]" SITE "N16" ;
+###############################################################################################
+## UARTs and SPIs
+###############################################################################################
+#LOCATE COMP "uart0_srx_pad_i" SITE "D14" ;#DBG10
+#LOCATE COMP "uart0_stx_pad_o" SITE "E14" ;#DBG11
+LOCATE COMP "spi0_miso_i" SITE "V2" ;
+LOCATE COMP "spi0_sck_o" SITE "T2" ;
+LOCATE COMP "spi0_ss_o" SITE "R2" ;
+LOCATE COMP "spi0_mosi_o" SITE "W2" ;
+LOCATE COMP "spi0_hold_n_o" SITE "E10" ;
+LOCATE COMP "spi0_w_n_o" SITE "G2" ;// Added For Completeness
+LOCATE COMP "spi1_miso_i" SITE "T3" ;
+LOCATE COMP "spi1_sck_o" SITE "U2" ;
+LOCATE COMP "spi1_ss_o" SITE "W1" ;
+LOCATE COMP "spi1_mosi_o" SITE "Y2" ;
+LOCATE COMP "spi1_hold_n_o" SITE "U1" ;
+LOCATE COMP "spi1_w_n_o" SITE "V1" ;
+#IOBUF PORT "uart0_srx_pad_i" IO_TYPE=LVCMOS33 ;
+#IOBUF PORT "uart0_stx_pad_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi0_miso_i" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi0_sck_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi0_ss_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi0_mosi_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi0_hold_n_o" IO_TYPE=LVCMOS18 PULLMODE=NONE ;
+IOBUF PORT "spi1_miso_i" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi1_sck_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi1_ss_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi1_mosi_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi1_hold_n_o" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "spi1_w_n_o" IO_TYPE=LVCMOS33 ;
+###############################################################################################
+## RGMII Instances
+################################################################################################
+IOBUF PORT "RGMIIA_RXC" IO_TYPE=LVCMOS15 ;
+IOBUF PORT "RGMIIA_RX_DV" IO_TYPE=LVCMOS15 ;
+IOBUF PORT "RGMIIA_TXEN" IO_TYPE=LVCMOS15 ;
+#IOBUF PORT "RGMIIB_RXC" IO_TYPE=LVCMOS15 ;
+#IOBUF PORT "RGMIIB_RX_DV" IO_TYPE=LVCMOS15 ;
+#IOBUF PORT "RGMIIB_TXEN" IO_TYPE=LVCMOS15 ;
+LOCATE COMP "RGMIIA_RXC" SITE "J19" ;
+LOCATE COMP "RGMIIA_RX_DV" SITE "C20" ;
+LOCATE COMP "RGMIIA_RXD[0]" SITE "D20" ;
+LOCATE COMP "RGMIIA_RXD[1]" SITE "D19" ;
+LOCATE COMP "RGMIIA_RXD[2]" SITE "E20" ;
+LOCATE COMP "RGMIIA_RXD[3]" SITE "E19" ;
+LOCATE COMP "RGMIIA_TXC" SITE "E17" ;
+LOCATE COMP "RGMIIA_TXEN" SITE "E16" ;
+LOCATE COMP "RGMIIA_TXD[0]" SITE "E18" ;
+LOCATE COMP "RGMIIA_TXD[1]" SITE "D17" ;
+LOCATE COMP "RGMIIA_TXD[2]" SITE "C18" ;
+LOCATE COMP "RGMIIA_TXD[3]" SITE "D18" ;
+#LOCATE COMP "RGMIIB_RXC" SITE "F2" ;
+LOCATE COMP "RGMIIB_RX_DV" SITE "B1" ;
+LOCATE COMP "RGMIIB_RXD[0]" SITE "A2" ;
+LOCATE COMP "RGMIIB_RXD[1]" SITE "A3" ;
+LOCATE COMP "RGMIIB_RXD[2]" SITE "B2" ;
+LOCATE COMP "RGMIIB_RXD[3]" SITE "B3" ;
+LOCATE COMP "RGMIIB_TXC" SITE "C1" ;
+LOCATE COMP "RGMIIB_TXEN" SITE "B4" ;
+LOCATE COMP "RGMIIB_TXD[0]" SITE "C2" ;
+LOCATE COMP "RGMIIB_TXD[1]" SITE "C3" ;
+LOCATE COMP "RGMIIB_TXD[2]" SITE "A4" ;
+LOCATE COMP "RGMIIB_TXD[3]" SITE "A5" ;
+###########################################################################
+# Resets and Clocks
+##########################################################################
+#LOCATE COMP "clk_pad_i" SITE "D11" ;		# Matt ECP5 DDRB
+#LOCATE COMP "clk_pad_i" SITE "G2" ;			# Tim REF_B_CLK
+LOCATE COMP "clk_pad_i" SITE "L19" ;# Tim REF_A_CLK
+LOCATE COMP "rst_n_pad_i" SITE "R1" ;
+IOBUF PORT "clk_pad_i" IO_TYPE=LVCMOS15 ;
+IOBUF PORT "rst_n_pad_i" IO_TYPE=LVCMOS33 ;
+FREQUENCY NET "RGMIIA_RXC_c" 125.000000 MHz ;
+FREQUENCY NET "RGMIIB_RXC_c" 125.000000 MHz ;
+FREQUENCY NET "tck_pad_i" 20 MHz HOLD_MARGIN 250 ps;
+FREQUENCY NET "DDR3PLL_wb_clk_o" 68.1818 MHz PAR_ADJ 10 ;
+BLOCK PATH FROM CLKNET "clk_125_c" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" TO CLKNET "clk_125_c" ;
+BLOCK PATH FROM CLKNET "DDR3PLL_wb_clk_o" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+BLOCK PATH FROM CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" TO CLKNET "DDR3PLL_wb_clk_o" ;
+BLOCK PATH FROM CLKNET "*clk_osc" TO CLKNET "DDR3PLL_wb_clk_o" ;
+BLOCK PATH FROM CLKNET "*clk_osc" TO CLKNET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+BLOCK PATH FROM CLKNET "*clk_osc" TO CLKNET "tck_pad_i" ;
+USE PRIMARY NET "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_if_clk" ;
+USE PRIMARY NET "DDR3PLL_wb_clk_o" ;
+USE PRIMARY NET "clk_pad_i_c" ;
+#-------------------------------------------------------------------------------
+# DEBUG connector
+#-------------------------------------------------------------------------------
+LOCATE COMP "DBG[0]" SITE "R3" ;
+LOCATE COMP "DBG[1]" SITE "E12" ;
+LOCATE COMP "DBG[2]" SITE "A12" ;
+LOCATE COMP "DBG[3]" SITE "A13" ;
+LOCATE COMP "DBG[4]" SITE "B13" ;
+LOCATE COMP "DBG[5]" SITE "C13" ;
+LOCATE COMP "DBG[6]" SITE "D13" ;
+LOCATE COMP "DBG[7]" SITE "E13" ;
+LOCATE COMP "DBG[8]" SITE "A14" ;
+LOCATE COMP "DBG[9]" SITE "C14" ;
+LOCATE COMP "DBG[10]" SITE "D14" ;# Permanent UART Connection
+LOCATE COMP "DBG[11]" SITE "E14" ;# Permanent UART Connection
+##########################################################################
+### JTAG Debug Wires
+##########################################################################
+#IOBUF PORT "tdo_pad_o" IO_TYPE=LVCMOS33 ;
+#IOBUF PORT "tms_pad_i" IO_TYPE=LVCMOS33 ;
+#IOBUF PORT "tck_pad_i" IO_TYPE=LVCMOS33 ;
+#IOBUF PORT "tdi_pad_i" IO_TYPE=LVCMOS33 ;
+#LOCATE COMP "tck_pad_i" SITE "E12" ;
+#LOCATE COMP "tms_pad_i" SITE "E13" ;
+#LOCATE COMP "tdo_pad_o" SITE "A14" ;
+#LOCATE COMP "tdi_pad_i" SITE "A12" ;
+##########################################################################
+# DUMMY WIRES FOR MATTS BUFFER MANAGER LOGIC
+##########################################################################
+LOCATE COMP "dummy_i[0]" SITE "C8" ;
+LOCATE COMP "dummy_i[1]" SITE "B8" ;
+LOCATE COMP "dummy_i[2]" SITE "D9" ;
+LOCATE COMP "dummy_i[3]" SITE "E9" ;
+LOCATE COMP "dummy_i[4]" SITE "B9" ;
+LOCATE COMP "dummy_o[0]" SITE "C10" ;
+LOCATE COMP "dummy_o[1]" SITE "A9" ;
+LOCATE COMP "dummy_o[2]" SITE "B10" ;
+LOCATE COMP "dummy_o[3]" SITE "A11" ;
+IOBUF PORT "dummy_i[0]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_i[1]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_i[2]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_i[3]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_i[4]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_o[0]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_o[1]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_o[2]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "dummy_o[3]" IO_TYPE=LVCMOS18 ;
+IOBUF PORT "DBG[0]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[1]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[2]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[3]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[4]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[5]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[6]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[7]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[8]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[9]" IO_TYPE=LVCMOS33 ;
+IOBUF PORT "DBG[10]" IO_TYPE=LVCMOS33 ;# Permanent UART Connection
+IOBUF PORT "DBG[11]" IO_TYPE=LVCMOS33 ;# Permanent UART Connection
+#-------------------------------------------------------------------------------
+# BANK 2 & 3 pseudo power
+#-------------------------------------------------------------------------------
+LOCATE COMP "DDR3_p_gnd_K17" SITE "K17" ;
+LOCATE COMP "DDR3_p_gnd_T16" SITE "T16" ;
+LOCATE COMP "DDR3_p_power_M18" SITE "M18" ;
+LOCATE COMP "DDR3_p_power_P18" SITE "P18" ;
+LOCATE COMP "DDR3_p_power_T18" SITE "T18" ;
+#-------------------------------------------------------------------------------
+# BANK 6 pseudo power
+#-------------------------------------------------------------------------------
+LOCATE COMP "DDR3_p_power_K3" SITE "K3" ;
+LOCATE COMP "DDR3_p_power_L1" SITE "L1" ;
+LOCATE COMP "DDR3_p_gnd_L5" SITE "L5" ;
+#-------------------------------------------------------------------------------
+IOBUF PORT "DDR3_p_power_K3" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_power_L1" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_power_M18" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_power_P18" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_power_T18" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_gnd_L5"  IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_gnd_K17" IO_TYPE=SSTL15_I ;
+IOBUF PORT "DDR3_p_gnd_T16"IO_TYPE=SSTL15_I  ;
+#-------------------------------------------------------------------------------
+# Matt LPF ends here
+#-------------------------------------------------------------------------------
+##########################################################################
+### Logic Groups
+##########################################################################
+#LOCATE UGROUP "i_orpsoc_top/ecp5_ddr3.lattice_ddr3_if/ddr3_mem_ctrl_cd/ddr3_mem_ctrl_inst/U1_ddr3_mem_ctrl/U1_ddr3_sdram_core/ddr3_core" SITE "R59C98D" ;
+#UGROUP "G_orpsoc" BBOX 47 49 
+#	BLKNAME i_orpsoc_top;
+#LOCATE UGROUP "G_orpsoc" SITE "R47C76D" ;
+#UGROUP "G_or1200_gmultp2_32x32" BBOX 3 20 
+#	BLKNAME i_orpsoc_top/mor1kx0/mor1kx_cpu/cappuccino.mor1kx_cpu/mor1kx_execute_alu/genblk2.mult_32x32_inst/mult_32x32_inst_inst;
+#LOCATE UGROUP "G_or1200_gmultp2_32x32" SITE "R57C60D" ;

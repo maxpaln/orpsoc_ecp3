@@ -1,0 +1,2569 @@
+----------------------------------------------------------------------
+Report for cell IP_LNB_Lattice_top.verilog
+
+Register bits: 4670 of 83640 (6%)
+PIC Latch:       0
+I/O cells:       69
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                               AND2       21       100.0
+                              CCU2C      745       100.0
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                             DELAYG        8       100.0
+                             DP16KD       30       100.0
+                           DPR16X4C      548       100.0
+                          ECLKSYNCB        1       100.0
+                            FD1P3AX      918       100.0
+                            FD1P3BX      123       100.0
+                            FD1P3DX     1439       100.0
+                            FD1P3IX      726       100.0
+                            FD1P3JX       26       100.0
+                            FD1S3AX      422       100.0
+                            FD1S3AY        1       100.0
+                            FD1S3BX       44       100.0
+                            FD1S3DX      708       100.0
+                            FD1S3IX      244       100.0
+                            FD1S3JX       16       100.0
+                                GSR        1       100.0
+                                 IB       25       100.0
+                            IDDRX1F        8       100.0
+                           IFS1P3BX        1       100.0
+                           IFS1P3DX        2       100.0
+                                INV       47       100.0
+                            L6MUX21      358       100.0
+                         MULT18X18D        4       100.0
+                              MUX41       72       100.0
+                                 OB       42       100.0
+                                OBZ        2       100.0
+                            ODDRX1F       10       100.0
+                                OR2        4       100.0
+                           ORCALUT4     9116       100.0
+                               OSCG        1       100.0
+                           PDPW16KD        6       100.0
+                              PFUMX     1086       100.0
+                                PUR        1       100.0
+                           ROM16X1A       78       100.0
+                                VHI      110       100.0
+                                VLO       28       100.0
+                               XOR2       45       100.0
+                      ddr3_mem_ctrl        1       100.0
+                    pll_IP_LNB_inst        1       100.0
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+                         adbg_crc32        1       100.0
+                       adbg_crc32_0        1       100.0
+                       adbg_jsp_biu        1       100.0
+                    adbg_jsp_module        1       100.0
+                      adbg_or1k_biu        1       100.0
+                   adbg_or1k_module        1       100.0
+               adbg_or1k_status_reg        1       100.0
+                           adbg_top        1       100.0
+                        adbg_wb_biu        1       100.0
+                     adbg_wb_module        1       100.0
+                      arbiter_2s_4s        1       100.0
+                    arbiter_2s_4s_1        1       100.0
+                    arbiter_2s_4s_2        1       100.0
+                    arbiter_2s_4s_3        1       100.0
+                    arbiter_2s_4s_4        1       100.0
+                      arbiter_3s_6s        1       100.0
+          bm2ddr_data_fifo_512x36x72        1       100.0
+          bm2ddr_data_fifo_512x36x72_inst        1       100.0
+            bm2ddr_inst_fifo_41x4x4        1       100.0
+          bm2ddr_inst_fifo_41x4x4_inst        1       100.0
+                     bm_ddr3_if_Z17        1       100.0
+            bm_read_inst_fifo_8x4x4        1       100.0
+          bm_read_inst_fifo_8x4x4_inst        1       100.0
+                 buf2ddr_fifo_64x72        1       100.0
+            buf2ddr_fifo_64x72_inst        1       100.0
+                         bytefifo_0        1       100.0
+                         bytefifo_1        1       100.0
+          clkgen_TRUE_TRUE_1250_5000        1       100.0
+             ddr2bm_ack_fifo_12x4x4        1       100.0
+          ddr2bm_ack_fifo_12x4x4_inst        1       100.0
+          ddr2bm_data_fifo_256x64x32        1       100.0
+          ddr2bm_data_fifo_256x64x32_inst        1       100.0
+          ddr3_controller_wb_compatible        1       100.0
+          ddr3_sdram_mem_top_ddr3_mem_ctrl        1       100.0
+            ddr3_wb_dpram_no_72x256        1       100.0
+          ddr3_wb_dpram_no_72x256_inst        1       100.0
+             ddr_clks_ddr3_mem_ctrl        1       100.0
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+                           fifo4_8s        1       100.0
+                         fifo4_8s_0        1       100.0
+                         fifo4_8s_1        1       100.0
+                         fifo4_8s_2        1       100.0
+                             hostif        1       100.0
+          lattice_ecp5_ddr3_if_32s_32s_32s_0s_28s_32s        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                         mor1kx_Z15        1       100.0
+          mor1kx_branch_prediction_32s        1       100.0
+             mor1kx_cache_lru_2s_1s        1       100.0
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+                      mor1kx_cpu_Z3        1       100.0
+          mor1kx_cpu_cappuccino_Z14        1       100.0
+          mor1kx_ctrl_cappuccino_Z13        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+                   mor1kx_decode_Z6        1       100.0
+          mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+              mor1kx_execute_alu_Z8        1       100.0
+          mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11        1       100.0
+          mor1kx_fetch_cappuccino_Z4        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+           mor1kx_lsu_cappuccino_Z9        1       100.0
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+          mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s        1       100.0
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+          mor1kx_wb_mux_cappuccino_32s        1       100.0
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                     orpsoc_top_Z16        1       100.0
+                         pll_IP_LNB        1       100.0
+                  raminfr_4s_8s_16s        1       100.0
+                raminfr_4s_8s_16s_0        1       100.0
+                            rgmii_0        1       100.0
+                            rgmii_1        1       100.0
+                 rgmii_fifo_rx2tx_0        1       100.0
+                 rgmii_fifo_rx2tx_1        1       100.0
+                           rgmii_rx        1       100.0
+                         rgmii_rx_0        1       100.0
+                           rgmii_tx        1       100.0
+                         rgmii_tx_0        1       100.0
+                         rom_10s_0s        1       100.0
+                      simple_spi_1s        1       100.0
+                    simple_spi_1s_0        1       100.0
+                           syncflop        1       100.0
+                         syncflop_0        1       100.0
+                       syncflop_0_0        1       100.0
+                       syncflop_0_1        1       100.0
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            syncreg        1       100.0
+                          syncreg_0        1       100.0
+                            tap_top        1       100.0
+                      uart_receiver        1       100.0
+                          uart_regs        1       100.0
+           uart_rfifo_11s_16s_4s_5s        1       100.0
+            uart_sync_flops_1s_1s_1        1       100.0
+                         uart_tfifo        1       100.0
+                           uart_top        1       100.0
+                   uart_transmitter        1       100.0
+                            uart_wb        1       100.0
+           wb_arbiter_32s_32s_2s_1s        1       100.0
+          wb_arbiter_32s_32s_2s_1s_0        1       100.0
+          wb_arbiter_32s_32s_2s_1s_1        1       100.0
+          wb_arbiter_32s_32s_2s_1s_2        1       100.0
+          wb_arbiter_32s_32s_2s_1s_4        1       100.0
+           wb_arbiter_32s_32s_3s_2s        1       100.0
+          wb_data_resize_32s_32s_8s        1       100.0
+          wb_data_resize_32s_32s_8s_0        1       100.0
+          wb_data_resize_32s_32s_8s_1        1       100.0
+                        wb_intercon        1       100.0
+            wb_mux_32s_32s_2s_1s_Z1        1       100.0
+            wb_mux_32s_32s_6s_3s_Z2        1       100.0
+          wb_mux_32s_32s_6s_3s_Z2_1        1       100.0
+                     wb_to_ddr3_Z18        1       100.0
+                            
+                         TOTAL         17203           
+----------------------------------------------------------------------
+Report for cell rgmii_0.netlist
+  Original Cell name rgmii
+     Instance path:  i_RGMIIB
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       15         2.0
+                             DELAYG        4        50.0
+                           DPR16X4C        2         0.4
+                            FD1P3DX       23         1.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        3         0.4
+                                 IB        4        16.0
+                            IDDRX1F        4        50.0
+                                INV        5        10.6
+                                 OB        5        11.9
+                            ODDRX1F        5        50.0
+                           ORCALUT4        1         0.0
+                           ROM16X1A        3         3.8
+                                VHI        3         2.7
+                                VLO        2         7.1
+                               XOR2        1         2.2
+SUB MODULES 
+                 rgmii_fifo_rx2tx_1        1       100.0
+                         rgmii_rx_0        1       100.0
+                         rgmii_tx_0        1       100.0
+                            
+                         TOTAL            87           
+----------------------------------------------------------------------
+Report for cell rgmii_fifo_rx2tx_1.netlist
+  Original Cell name rgmii_fifo_rx2tx
+     Instance path:  i_RGMIIB.i0_rgmii_fifo_rx2tx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       15         2.0
+                           DPR16X4C        2         0.4
+                            FD1P3DX       23         1.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        1         0.1
+                                INV        5        10.6
+                           ROM16X1A        3         3.8
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+                            
+                         TOTAL            56           
+----------------------------------------------------------------------
+Report for cell rgmii_tx_0.netlist
+  Original Cell name rgmii_tx
+     Instance path:  i_RGMIIB.i0_rgmii_tx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                                 OB        5        11.9
+                            ODDRX1F        5        50.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell rgmii_rx_0.netlist
+  Original Cell name rgmii_rx
+     Instance path:  i_RGMIIB.i_rgmii_rx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DELAYG        4        50.0
+                                 IB        4        16.0
+                            IDDRX1F        4        50.0
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell rgmii_1.netlist
+  Original Cell name rgmii
+     Instance path:  i_RGMIIA
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       15         2.0
+                             DELAYG        4        50.0
+                           DPR16X4C        2         0.4
+                            FD1P3DX       23         1.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        3         0.4
+                                 IB        4        16.0
+                            IDDRX1F        4        50.0
+                                INV        5        10.6
+                                 OB        5        11.9
+                            ODDRX1F        5        50.0
+                           ORCALUT4        1         0.0
+                           ROM16X1A        3         3.8
+                                VHI        3         2.7
+                                VLO        2         7.1
+                               XOR2        1         2.2
+SUB MODULES 
+                 rgmii_fifo_rx2tx_0        1       100.0
+                           rgmii_rx        1       100.0
+                           rgmii_tx        1       100.0
+                            
+                         TOTAL            87           
+----------------------------------------------------------------------
+Report for cell rgmii_fifo_rx2tx_0.netlist
+  Original Cell name rgmii_fifo_rx2tx
+     Instance path:  i_RGMIIA.i0_rgmii_fifo_rx2tx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       15         2.0
+                           DPR16X4C        2         0.4
+                            FD1P3DX       23         1.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        1         0.1
+                                INV        5        10.6
+                           ROM16X1A        3         3.8
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+                            
+                         TOTAL            56           
+----------------------------------------------------------------------
+Report for cell rgmii_tx.netlist
+  Original Cell name rgmii_tx
+     Instance path:  i_RGMIIA.i0_rgmii_tx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                                 OB        5        11.9
+                            ODDRX1F        5        50.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell rgmii_rx.netlist
+  Original Cell name rgmii_rx
+     Instance path:  i_RGMIIA.i_rgmii_rx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DELAYG        4        50.0
+                                 IB        4        16.0
+                            IDDRX1F        4        50.0
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell orpsoc_top_Z16.netlist
+     Instance path:  i_orpsoc_top
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                               AND2       15        71.4
+                              CCU2C      698        93.7
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                             DP16KD       30       100.0
+                           DPR16X4C      544        99.3
+                          ECLKSYNCB        1       100.0
+                            FD1P3AX      918       100.0
+                            FD1P3BX      123       100.0
+                            FD1P3DX     1351        93.9
+                            FD1P3IX      726       100.0
+                            FD1P3JX       26       100.0
+                            FD1S3AX      422       100.0
+                            FD1S3AY        1       100.0
+                            FD1S3BX       42        95.5
+                            FD1S3DX      699        98.7
+                            FD1S3IX      244       100.0
+                            FD1S3JX       16       100.0
+                                INV       36        76.6
+                            L6MUX21      358       100.0
+                         MULT18X18D        4       100.0
+                              MUX41       72       100.0
+                                OR2        4       100.0
+                           ORCALUT4     8960        98.3
+                               OSCG        1       100.0
+                           PDPW16KD        6       100.0
+                              PFUMX     1086       100.0
+                           ROM16X1A       72        92.3
+                                VHI      102        92.7
+                                VLO       23        82.1
+                               XOR2       43        95.6
+                      ddr3_mem_ctrl        1       100.0
+                    pll_IP_LNB_inst        1       100.0
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+                         adbg_crc32        1       100.0
+                       adbg_crc32_0        1       100.0
+                       adbg_jsp_biu        1       100.0
+                    adbg_jsp_module        1       100.0
+                      adbg_or1k_biu        1       100.0
+                   adbg_or1k_module        1       100.0
+               adbg_or1k_status_reg        1       100.0
+                           adbg_top        1       100.0
+                        adbg_wb_biu        1       100.0
+                     adbg_wb_module        1       100.0
+                      arbiter_2s_4s        1       100.0
+                    arbiter_2s_4s_1        1       100.0
+                    arbiter_2s_4s_2        1       100.0
+                    arbiter_2s_4s_3        1       100.0
+                    arbiter_2s_4s_4        1       100.0
+                      arbiter_3s_6s        1       100.0
+          bm2ddr_data_fifo_512x36x72        1       100.0
+          bm2ddr_data_fifo_512x36x72_inst        1       100.0
+            bm2ddr_inst_fifo_41x4x4        1       100.0
+          bm2ddr_inst_fifo_41x4x4_inst        1       100.0
+                     bm_ddr3_if_Z17        1       100.0
+            bm_read_inst_fifo_8x4x4        1       100.0
+          bm_read_inst_fifo_8x4x4_inst        1       100.0
+                 buf2ddr_fifo_64x72        1       100.0
+            buf2ddr_fifo_64x72_inst        1       100.0
+                         bytefifo_0        1       100.0
+                         bytefifo_1        1       100.0
+          clkgen_TRUE_TRUE_1250_5000        1       100.0
+             ddr2bm_ack_fifo_12x4x4        1       100.0
+          ddr2bm_ack_fifo_12x4x4_inst        1       100.0
+          ddr2bm_data_fifo_256x64x32        1       100.0
+          ddr2bm_data_fifo_256x64x32_inst        1       100.0
+          ddr3_controller_wb_compatible        1       100.0
+          ddr3_sdram_mem_top_ddr3_mem_ctrl        1       100.0
+            ddr3_wb_dpram_no_72x256        1       100.0
+          ddr3_wb_dpram_no_72x256_inst        1       100.0
+             ddr_clks_ddr3_mem_ctrl        1       100.0
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+                           fifo4_8s        1       100.0
+                         fifo4_8s_0        1       100.0
+                         fifo4_8s_1        1       100.0
+                         fifo4_8s_2        1       100.0
+          lattice_ecp5_ddr3_if_32s_32s_32s_0s_28s_32s        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                         mor1kx_Z15        1       100.0
+          mor1kx_branch_prediction_32s        1       100.0
+             mor1kx_cache_lru_2s_1s        1       100.0
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+                      mor1kx_cpu_Z3        1       100.0
+          mor1kx_cpu_cappuccino_Z14        1       100.0
+          mor1kx_ctrl_cappuccino_Z13        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+                   mor1kx_decode_Z6        1       100.0
+          mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+              mor1kx_execute_alu_Z8        1       100.0
+          mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11        1       100.0
+          mor1kx_fetch_cappuccino_Z4        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+           mor1kx_lsu_cappuccino_Z9        1       100.0
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+          mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s        1       100.0
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+          mor1kx_wb_mux_cappuccino_32s        1       100.0
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                         pll_IP_LNB        1       100.0
+                  raminfr_4s_8s_16s        1       100.0
+                raminfr_4s_8s_16s_0        1       100.0
+                         rom_10s_0s        1       100.0
+                      simple_spi_1s        1       100.0
+                    simple_spi_1s_0        1       100.0
+                           syncflop        1       100.0
+                         syncflop_0        1       100.0
+                       syncflop_0_0        1       100.0
+                       syncflop_0_1        1       100.0
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            syncreg        1       100.0
+                          syncreg_0        1       100.0
+                            tap_top        1       100.0
+                      uart_receiver        1       100.0
+                          uart_regs        1       100.0
+           uart_rfifo_11s_16s_4s_5s        1       100.0
+            uart_sync_flops_1s_1s_1        1       100.0
+                         uart_tfifo        1       100.0
+                           uart_top        1       100.0
+                   uart_transmitter        1       100.0
+                            uart_wb        1       100.0
+           wb_arbiter_32s_32s_2s_1s        1       100.0
+          wb_arbiter_32s_32s_2s_1s_0        1       100.0
+          wb_arbiter_32s_32s_2s_1s_1        1       100.0
+          wb_arbiter_32s_32s_2s_1s_2        1       100.0
+          wb_arbiter_32s_32s_2s_1s_4        1       100.0
+           wb_arbiter_32s_32s_3s_2s        1       100.0
+          wb_data_resize_32s_32s_8s        1       100.0
+          wb_data_resize_32s_32s_8s_0        1       100.0
+          wb_data_resize_32s_32s_8s_1        1       100.0
+                        wb_intercon        1       100.0
+            wb_mux_32s_32s_2s_1s_Z1        1       100.0
+            wb_mux_32s_32s_6s_3s_Z2        1       100.0
+          wb_mux_32s_32s_6s_3s_Z2_1        1       100.0
+                     wb_to_ddr3_Z18        1       100.0
+                            
+                         TOTAL         16749           
+----------------------------------------------------------------------
+Report for cell wb_intercon.netlist
+     Instance path:  i_orpsoc_top.wb_intercon0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX       26         6.2
+                            FD1S3IX        3         1.2
+                           ORCALUT4      857         9.4
+                              PFUMX       48         4.4
+                                VHI       18        16.4
+SUB MODULES 
+                      arbiter_2s_4s        1       100.0
+                    arbiter_2s_4s_1        1       100.0
+                    arbiter_2s_4s_2        1       100.0
+                    arbiter_2s_4s_3        1       100.0
+                    arbiter_2s_4s_4        1       100.0
+                      arbiter_3s_6s        1       100.0
+           wb_arbiter_32s_32s_2s_1s        1       100.0
+          wb_arbiter_32s_32s_2s_1s_0        1       100.0
+          wb_arbiter_32s_32s_2s_1s_1        1       100.0
+          wb_arbiter_32s_32s_2s_1s_2        1       100.0
+          wb_arbiter_32s_32s_2s_1s_4        1       100.0
+           wb_arbiter_32s_32s_3s_2s        1       100.0
+          wb_data_resize_32s_32s_8s        1       100.0
+          wb_data_resize_32s_32s_8s_0        1       100.0
+          wb_data_resize_32s_32s_8s_1        1       100.0
+            wb_mux_32s_32s_2s_1s_Z1        1       100.0
+            wb_mux_32s_32s_6s_3s_Z2        1       100.0
+          wb_mux_32s_32s_6s_3s_Z2_1        1       100.0
+                            
+                         TOTAL           970           
+----------------------------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s_1.netlist
+  Original Cell name wb_data_resize_32s_32s_8s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_data_resize_spi1
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4       52         0.6
+                              PFUMX       16         1.5
+                                VHI        1         0.9
+                            
+                         TOTAL            69           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_1.netlist
+  Original Cell name wb_arbiter_32s_32s_2s_1s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_spi1
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       20         0.2
+                                VHI        2         1.8
+SUB MODULES 
+                    arbiter_2s_4s_4        1       100.0
+                            
+                         TOTAL            27           
+----------------------------------------------------------------------
+Report for cell arbiter_2s_4s_4.netlist
+  Original Cell name arbiter_2s_4s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_spi1.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       16         0.2
+                                VHI        1         0.9
+                            
+                         TOTAL            21           
+----------------------------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s_0.netlist
+  Original Cell name wb_data_resize_32s_32s_8s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_data_resize_uart0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4       38         0.4
+                              PFUMX       16         1.5
+                                VHI        1         0.9
+                            
+                         TOTAL            55           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_0.netlist
+  Original Cell name wb_arbiter_32s_32s_2s_1s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_uart0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       23         0.3
+                                VHI        2         1.8
+SUB MODULES 
+                    arbiter_2s_4s_3        1       100.0
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell arbiter_2s_4s_3.netlist
+  Original Cell name arbiter_2s_4s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_uart0.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       17         0.2
+                                VHI        1         0.9
+                            
+                         TOTAL            22           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_2.netlist
+  Original Cell name wb_arbiter_32s_32s_2s_1s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_hostif0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       64         0.7
+                                VHI        2         1.8
+SUB MODULES 
+                    arbiter_2s_4s_2        1       100.0
+                            
+                         TOTAL            71           
+----------------------------------------------------------------------
+Report for cell arbiter_2s_4s_2.netlist
+  Original Cell name arbiter_2s_4s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_hostif0.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       59         0.6
+                                VHI        1         0.9
+                            
+                         TOTAL            64           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_3s_2s.netlist
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_ddr3A
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        6         1.4
+                           ORCALUT4       71         0.8
+                                VHI        2         1.8
+SUB MODULES 
+                      arbiter_3s_6s        1       100.0
+                            
+                         TOTAL            80           
+----------------------------------------------------------------------
+Report for cell arbiter_3s_6s.netlist
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_ddr3A.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        6         1.4
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            17           
+----------------------------------------------------------------------
+Report for cell wb_data_resize_32s_32s_8s.netlist
+  Original Cell name wb_data_resize_32s_32s_8s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_data_resize_spi0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4       50         0.5
+                              PFUMX       16         1.5
+                                VHI        1         0.9
+                            
+                         TOTAL            67           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s.netlist
+  Original Cell name wb_arbiter_32s_32s_2s_1s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_spi0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       19         0.2
+                                VHI        2         1.8
+SUB MODULES 
+                    arbiter_2s_4s_1        1       100.0
+                            
+                         TOTAL            26           
+----------------------------------------------------------------------
+Report for cell arbiter_2s_4s_1.netlist
+  Original Cell name arbiter_2s_4s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_spi0.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       15         0.2
+                                VHI        1         0.9
+                            
+                         TOTAL            20           
+----------------------------------------------------------------------
+Report for cell wb_arbiter_32s_32s_2s_1s_4.netlist
+  Original Cell name wb_arbiter_32s_32s_2s_1s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_ddr3B
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       77         0.8
+                                VHI        2         1.8
+SUB MODULES 
+                      arbiter_2s_4s        1       100.0
+                            
+                         TOTAL            84           
+----------------------------------------------------------------------
+Report for cell arbiter_2s_4s.netlist
+  Original Cell name arbiter_2s_4s
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_arbiter_ddr3B.arbiter0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX        4         0.9
+                           ORCALUT4       72         0.8
+                                VHI        1         0.9
+                            
+                         TOTAL            77           
+----------------------------------------------------------------------
+Report for cell wb_mux_32s_32s_6s_3s_Z2_1.netlist
+  Original Cell name wb_mux_32s_32s_6s_3s_Z2
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_mux_dbg
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3IX        1         0.4
+                           ORCALUT4      192         2.1
+                                VHI        1         0.9
+                            
+                         TOTAL           194           
+----------------------------------------------------------------------
+Report for cell wb_mux_32s_32s_6s_3s_Z2.netlist
+  Original Cell name wb_mux_32s_32s_6s_3s_Z2
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_mux_or1k_d
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3IX        1         0.4
+                           ORCALUT4      206         2.3
+                                VHI        1         0.9
+                            
+                         TOTAL           208           
+----------------------------------------------------------------------
+Report for cell wb_mux_32s_32s_2s_1s_Z1.netlist
+     Instance path:  i_orpsoc_top.wb_intercon0.wb_mux_or1k_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3IX        1         0.4
+                           ORCALUT4       45         0.5
+                                VHI        1         0.9
+                            
+                         TOTAL            47           
+----------------------------------------------------------------------
+Report for cell adbg_top.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       73         9.8
+                            FD1P3BX       98        79.7
+                            FD1P3DX      478        33.2
+                            FD1S3BX        4         9.1
+                            FD1S3DX       84        11.9
+                                INV        3         6.4
+                           ORCALUT4      735         8.1
+                              PFUMX       17         1.6
+                                VHI       20        18.2
+SUB MODULES 
+                         adbg_crc32        1       100.0
+                       adbg_crc32_0        1       100.0
+                       adbg_jsp_biu        1       100.0
+                    adbg_jsp_module        1       100.0
+                      adbg_or1k_biu        1       100.0
+                   adbg_or1k_module        1       100.0
+               adbg_or1k_status_reg        1       100.0
+                        adbg_wb_biu        1       100.0
+                     adbg_wb_module        1       100.0
+                         bytefifo_0        1       100.0
+                         bytefifo_1        1       100.0
+                           syncflop        1       100.0
+                         syncflop_0        1       100.0
+                       syncflop_0_0        1       100.0
+                       syncflop_0_1        1       100.0
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            syncreg        1       100.0
+                          syncreg_0        1       100.0
+                            
+                         TOTAL          1531           
+----------------------------------------------------------------------
+Report for cell adbg_jsp_module.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                            FD1P3DX       44         3.1
+                            FD1S3BX        2         4.5
+                            FD1S3DX       40         5.6
+                                INV        1         2.1
+                           ORCALUT4      102         1.1
+                                VHI       12        10.9
+SUB MODULES 
+                       adbg_jsp_biu        1       100.0
+                         bytefifo_0        1       100.0
+                         bytefifo_1        1       100.0
+                           syncflop        1       100.0
+                         syncflop_0        1       100.0
+                       syncflop_0_0        1       100.0
+                       syncflop_0_1        1       100.0
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            syncreg        1       100.0
+                          syncreg_0        1       100.0
+                            
+                         TOTAL           215           
+----------------------------------------------------------------------
+Report for cell adbg_jsp_biu.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                            FD1P3DX       20         1.4
+                            FD1S3BX        2         4.5
+                            FD1S3DX       33         4.7
+                                INV        1         2.1
+                           ORCALUT4       42         0.5
+                                VHI       11        10.0
+SUB MODULES 
+                         bytefifo_0        1       100.0
+                         bytefifo_1        1       100.0
+                           syncflop        1       100.0
+                         syncflop_0        1       100.0
+                       syncflop_0_0        1       100.0
+                       syncflop_0_1        1       100.0
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            syncreg        1       100.0
+                          syncreg_0        1       100.0
+                            
+                         TOTAL           122           
+----------------------------------------------------------------------
+Report for cell bytefifo_0.netlist
+  Original Cell name bytefifo
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.rd_fifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                            FD1S3DX        4         0.6
+                           ORCALUT4        5         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            13           
+----------------------------------------------------------------------
+Report for cell bytefifo_1.netlist
+  Original Cell name bytefifo
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.wr_fifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX        4         0.6
+                           ORCALUT4        7         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell syncreg_0.netlist
+  Original Cell name syncreg
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.bytesavail_syncreg
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        9         0.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        7         1.0
+                           ORCALUT4        9         0.1
+                                VHI        3         2.7
+SUB MODULES 
+                       syncflop_0_2        1       100.0
+                         syncflop_1        1       100.0
+                            
+                         TOTAL            31           
+----------------------------------------------------------------------
+Report for cell syncflop_0_2.netlist
+  Original Cell name syncflop_0
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.bytesavail_syncreg.ack_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        1         0.1
+                            FD1S3DX        3         0.4
+                           ORCALUT4        2         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             7           
+----------------------------------------------------------------------
+Report for cell syncflop_1.netlist
+  Original Cell name syncflop
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.bytesavail_syncreg.strobe_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX        3         0.4
+                           ORCALUT4        1         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             5           
+----------------------------------------------------------------------
+Report for cell syncreg.netlist
+  Original Cell name syncreg
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.freespace_syncreg
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        9         0.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX        7         1.0
+                           ORCALUT4       11         0.1
+                                VHI        3         2.7
+SUB MODULES 
+                           syncflop        1       100.0
+                       syncflop_0_1        1       100.0
+                            
+                         TOTAL            33           
+----------------------------------------------------------------------
+Report for cell syncflop_0_1.netlist
+  Original Cell name syncflop_0
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.freespace_syncreg.ack_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        1         0.1
+                            FD1S3DX        3         0.4
+                           ORCALUT4        2         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             7           
+----------------------------------------------------------------------
+Report for cell syncflop.netlist
+  Original Cell name syncflop
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.freespace_syncreg.strobe_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX        3         0.4
+                           ORCALUT4        1         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             5           
+----------------------------------------------------------------------
+Report for cell syncflop_0_0.netlist
+  Original Cell name syncflop_0
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.ren_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        1         0.1
+                            FD1S3DX        3         0.4
+                           ORCALUT4        2         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             7           
+----------------------------------------------------------------------
+Report for cell syncflop_0.netlist
+  Original Cell name syncflop
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_jsp.jsp_biu_i.wen_sff
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        1         0.1
+                            FD1S3DX        3         0.4
+                                INV        1         2.1
+                           ORCALUT4        1         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             7           
+----------------------------------------------------------------------
+Report for cell adbg_or1k_module.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_cpu_or1k
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       31         4.2
+                            FD1P3BX       49        39.8
+                            FD1P3DX      154        10.7
+                            FD1S3BX        1         2.3
+                            FD1S3DX       25         3.5
+                                INV        1         2.1
+                           ORCALUT4      191         2.1
+                              PFUMX        1         0.1
+                                VHI        4         3.6
+SUB MODULES 
+                       adbg_crc32_0        1       100.0
+                      adbg_or1k_biu        1       100.0
+               adbg_or1k_status_reg        1       100.0
+                            
+                         TOTAL           460           
+----------------------------------------------------------------------
+Report for cell adbg_crc32_0.netlist
+  Original Cell name adbg_crc32
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_cpu_or1k.or1k_crc_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX       32        26.0
+                           ORCALUT4       38         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL            71           
+----------------------------------------------------------------------
+Report for cell adbg_or1k_biu.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_cpu_or1k.or1k_biu_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1         0.8
+                            FD1P3DX       80         5.6
+                            FD1S3DX        9         1.3
+                                INV        1         2.1
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL           102           
+----------------------------------------------------------------------
+Report for cell adbg_or1k_status_reg.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_cpu_or1k.or1k_statusreg_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3DX        3         0.2
+                            FD1S3DX        6         0.8
+                           ORCALUT4        6         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            16           
+----------------------------------------------------------------------
+Report for cell adbg_wb_module.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_wb
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       39         5.2
+                            FD1P3BX       49        39.8
+                            FD1P3DX      225        15.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX       19         2.7
+                                INV        1         2.1
+                           ORCALUT4      442         4.8
+                              PFUMX       16         1.5
+                                VHI        3         2.7
+SUB MODULES 
+                         adbg_crc32        1       100.0
+                        adbg_wb_biu        1       100.0
+                            
+                         TOTAL           797           
+----------------------------------------------------------------------
+Report for cell adbg_crc32.netlist
+  Original Cell name adbg_crc32
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_wb.wb_crc_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX       32        26.0
+                           ORCALUT4       38         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL            71           
+----------------------------------------------------------------------
+Report for cell adbg_wb_biu.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.dbg_if0.i_dbg_wb.wb_biu_i
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1         0.8
+                            FD1P3DX      102         7.1
+                            FD1S3DX        9         1.3
+                                INV        1         2.1
+                           ORCALUT4      125         1.4
+                              PFUMX       14         1.3
+                                VHI        1         0.9
+                            
+                         TOTAL           253           
+----------------------------------------------------------------------
+Report for cell tap_top.netlist
+     Instance path:  i_orpsoc_top.jtag_dbg_if.jtag_tap0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1         0.8
+                            FD1P3DX        8         0.6
+                            FD1S3AX       11         2.6
+                            FD1S3BX        1         2.3
+                            FD1S3DX       15         2.1
+                            FD1S3IX       20         8.2
+                            FD1S3JX       12        75.0
+                                INV        1         2.1
+                           ORCALUT4       38         0.4
+                              PFUMX        1         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL           109           
+----------------------------------------------------------------------
+Report for cell simple_spi_1s_0.netlist
+  Original Cell name simple_spi_1s
+     Instance path:  i_orpsoc_top.nand_spi.spi1
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        6         0.8
+                           DPR16X4C        4         0.7
+                            FD1P3DX        4         0.3
+                            FD1P3IX       27         3.7
+                            FD1S3AX       17         4.0
+                            FD1S3DX        4         0.6
+                            FD1S3IX       15         6.1
+                                INV        1         2.1
+                           ORCALUT4      102         1.1
+                              PFUMX        7         0.6
+                                VHI        3         2.7
+SUB MODULES 
+                         fifo4_8s_1        1       100.0
+                         fifo4_8s_2        1       100.0
+                            
+                         TOTAL           192           
+----------------------------------------------------------------------
+Report for cell fifo4_8s_2.netlist
+  Original Cell name fifo4_8s
+     Instance path:  i_orpsoc_top.nand_spi.spi1.wfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                            FD1P3DX        2         0.1
+                            FD1P3IX        1         0.1
+                            FD1S3DX        2         0.3
+                           ORCALUT4       13         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            21           
+----------------------------------------------------------------------
+Report for cell fifo4_8s_1.netlist
+  Original Cell name fifo4_8s
+     Instance path:  i_orpsoc_top.nand_spi.spi1.rfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                            FD1P3DX        2         0.1
+                            FD1P3IX        1         0.1
+                            FD1S3DX        2         0.3
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            18           
+----------------------------------------------------------------------
+Report for cell simple_spi_1s.netlist
+  Original Cell name simple_spi_1s
+     Instance path:  i_orpsoc_top.spi0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        6         0.8
+                           DPR16X4C        4         0.7
+                            FD1P3DX        4         0.3
+                            FD1P3IX       27         3.7
+                            FD1S3AX       17         4.0
+                            FD1S3DX        4         0.6
+                            FD1S3IX       15         6.1
+                                INV        1         2.1
+                           ORCALUT4      100         1.1
+                              PFUMX        7         0.6
+                                VHI        3         2.7
+SUB MODULES 
+                           fifo4_8s        1       100.0
+                         fifo4_8s_0        1       100.0
+                            
+                         TOTAL           190           
+----------------------------------------------------------------------
+Report for cell fifo4_8s_0.netlist
+  Original Cell name fifo4_8s
+     Instance path:  i_orpsoc_top.spi0.wfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                            FD1P3DX        2         0.1
+                            FD1P3IX        1         0.1
+                            FD1S3DX        2         0.3
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            18           
+----------------------------------------------------------------------
+Report for cell fifo4_8s.netlist
+  Original Cell name fifo4_8s
+     Instance path:  i_orpsoc_top.spi0.rfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                            FD1P3DX        2         0.1
+                            FD1P3IX        1         0.1
+                            FD1S3DX        2         0.3
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            18           
+----------------------------------------------------------------------
+Report for cell uart_top.netlist
+     Instance path:  i_orpsoc_top.uart16550_0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       38         5.1
+                           DPR16X4C        4         0.7
+                            FD1P3BX        7         5.7
+                            FD1P3DX      165        11.5
+                            FD1S3BX       22        50.0
+                            FD1S3DX      109        15.4
+                            L6MUX21        9         2.5
+                           ORCALUT4      478         5.2
+                              PFUMX       17         1.6
+                                VHI        9         8.2
+SUB MODULES 
+                  raminfr_4s_8s_16s        1       100.0
+                raminfr_4s_8s_16s_0        1       100.0
+                      uart_receiver        1       100.0
+                          uart_regs        1       100.0
+           uart_rfifo_11s_16s_4s_5s        1       100.0
+            uart_sync_flops_1s_1s_1        1       100.0
+                         uart_tfifo        1       100.0
+                   uart_transmitter        1       100.0
+                            uart_wb        1       100.0
+                            
+                         TOTAL           867           
+----------------------------------------------------------------------
+Report for cell uart_regs.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       38         5.1
+                           DPR16X4C        4         0.7
+                            FD1P3BX        7         5.7
+                            FD1P3DX      165        11.5
+                            FD1S3BX       21        47.7
+                            FD1S3DX       84        11.9
+                            L6MUX21        9         2.5
+                           ORCALUT4      472         5.2
+                              PFUMX       17         1.6
+                                VHI        8         7.3
+SUB MODULES 
+                  raminfr_4s_8s_16s        1       100.0
+                raminfr_4s_8s_16s_0        1       100.0
+                      uart_receiver        1       100.0
+           uart_rfifo_11s_16s_4s_5s        1       100.0
+            uart_sync_flops_1s_1s_1        1       100.0
+                         uart_tfifo        1       100.0
+                   uart_transmitter        1       100.0
+                            
+                         TOTAL           832           
+----------------------------------------------------------------------
+Report for cell uart_receiver.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs.receiver
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       14         1.9
+                           DPR16X4C        2         0.4
+                            FD1P3BX        1         0.8
+                            FD1P3DX       95         6.6
+                            FD1S3BX       14        31.8
+                            FD1S3DX       13         1.8
+                            L6MUX21        9         2.5
+                           ORCALUT4      199         2.2
+                              PFUMX       15         1.4
+                                VHI        3         2.7
+SUB MODULES 
+                raminfr_4s_8s_16s_0        1       100.0
+           uart_rfifo_11s_16s_4s_5s        1       100.0
+                            
+                         TOTAL           367           
+----------------------------------------------------------------------
+Report for cell uart_rfifo_11s_16s_4s_5s.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs.receiver.fifo_rx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                           DPR16X4C        2         0.4
+                            FD1P3DX       57         4.0
+                            FD1S3DX        5         0.7
+                            L6MUX21        9         2.5
+                           ORCALUT4       93         1.0
+                              PFUMX       12         1.1
+                                VHI        2         1.8
+SUB MODULES 
+                raminfr_4s_8s_16s_0        1       100.0
+                            
+                         TOTAL           184           
+----------------------------------------------------------------------
+Report for cell raminfr_4s_8s_16s_0.netlist
+  Original Cell name raminfr_4s_8s_16s
+     Instance path:  i_orpsoc_top.uart16550_0.regs.receiver.fifo_rx.rfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL             3           
+----------------------------------------------------------------------
+Report for cell uart_sync_flops_1s_1s_1.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs.i_uart_sync_flops
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3BX        1         2.3
+                                VHI        1         0.9
+                            
+                         TOTAL             2           
+----------------------------------------------------------------------
+Report for cell uart_transmitter.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs.transmitter
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        6         0.8
+                           DPR16X4C        2         0.4
+                            FD1P3BX        2         1.6
+                            FD1P3DX       23         1.6
+                            FD1S3DX       13         1.8
+                           ORCALUT4       85         0.9
+                              PFUMX        1         0.1
+                                VHI        3         2.7
+SUB MODULES 
+                  raminfr_4s_8s_16s        1       100.0
+                         uart_tfifo        1       100.0
+                            
+                         TOTAL           137           
+----------------------------------------------------------------------
+Report for cell uart_tfifo.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.regs.transmitter.fifo_tx
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                           DPR16X4C        2         0.4
+                            FD1P3DX        8         0.6
+                            FD1S3DX        5         0.7
+                           ORCALUT4       22         0.2
+                                VHI        2         1.8
+SUB MODULES 
+                  raminfr_4s_8s_16s        1       100.0
+                            
+                         TOTAL            43           
+----------------------------------------------------------------------
+Report for cell raminfr_4s_8s_16s.netlist
+  Original Cell name raminfr_4s_8s_16s
+     Instance path:  i_orpsoc_top.uart16550_0.regs.transmitter.fifo_tx.tfifo
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C        2         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL             3           
+----------------------------------------------------------------------
+Report for cell uart_wb.netlist
+     Instance path:  i_orpsoc_top.uart16550_0.wb_interface
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3BX        1         2.3
+                            FD1S3DX       25         3.5
+                           ORCALUT4        6         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL            33           
+----------------------------------------------------------------------
+Report for cell rom_10s_0s.netlist
+     Instance path:  i_orpsoc_top.rom0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3BX        1         2.3
+                            FD1S3DX       33         4.7
+                           ORCALUT4        2         0.0
+                           PDPW16KD        1        16.7
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            39           
+----------------------------------------------------------------------
+Report for cell lattice_ecp5_ddr3_if_32s_32s_32s_0s_28s_32s.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2       15        71.4
+                              CCU2C      255        34.2
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                             DP16KD        6        20.0
+                           DPR16X4C       84        15.3
+                          ECLKSYNCB        1       100.0
+                            FD1P3BX       17        13.8
+                            FD1P3DX      692        48.1
+                            FD1S3BX       12        27.3
+                            FD1S3DX      450        63.6
+                                INV       26        55.3
+                              MUX41       72       100.0
+                                OR2        4       100.0
+                           ORCALUT4      914        10.0
+                           PDPW16KD        1        16.7
+                              PFUMX       19         1.7
+                           ROM16X1A       72        92.3
+                                VHI       13        11.8
+                                VLO       10        35.7
+                               XOR2       43        95.6
+                      ddr3_mem_ctrl        1       100.0
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+          bm2ddr_data_fifo_512x36x72        1       100.0
+          bm2ddr_data_fifo_512x36x72_inst        1       100.0
+            bm2ddr_inst_fifo_41x4x4        1       100.0
+          bm2ddr_inst_fifo_41x4x4_inst        1       100.0
+                     bm_ddr3_if_Z17        1       100.0
+            bm_read_inst_fifo_8x4x4        1       100.0
+          bm_read_inst_fifo_8x4x4_inst        1       100.0
+                 buf2ddr_fifo_64x72        1       100.0
+            buf2ddr_fifo_64x72_inst        1       100.0
+             ddr2bm_ack_fifo_12x4x4        1       100.0
+          ddr2bm_ack_fifo_12x4x4_inst        1       100.0
+          ddr2bm_data_fifo_256x64x32        1       100.0
+          ddr2bm_data_fifo_256x64x32_inst        1       100.0
+          ddr3_controller_wb_compatible        1       100.0
+          ddr3_sdram_mem_top_ddr3_mem_ctrl        1       100.0
+            ddr3_wb_dpram_no_72x256        1       100.0
+          ddr3_wb_dpram_no_72x256_inst        1       100.0
+             ddr_clks_ddr3_mem_ctrl        1       100.0
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                     wb_to_ddr3_Z18        1       100.0
+                            
+                         TOTAL          2731           
+----------------------------------------------------------------------
+Report for cell ddr3_controller_wb_compatible.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                          ECLKSYNCB        1       100.0
+                            FD1P3BX        2         1.6
+                            FD1P3DX        7         0.5
+                            FD1S3BX        2         4.5
+                            FD1S3DX       17         2.4
+                           ORCALUT4       64         0.7
+                                VHI        4         3.6
+                                VLO        3        10.7
+                      ddr3_mem_ctrl        1       100.0
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+          ddr3_sdram_mem_top_ddr3_mem_ctrl        1       100.0
+             ddr_clks_ddr3_mem_ctrl        1       100.0
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                            
+                         TOTAL           108           
+----------------------------------------------------------------------
+Report for cell ddr3_sdram_mem_top_ddr3_mem_ctrl.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                          ECLKSYNCB        1       100.0
+                            FD1P3BX        2         1.6
+                            FD1P3DX        7         0.5
+                            FD1S3BX        2         4.5
+                            FD1S3DX       17         2.4
+                           ORCALUT4       64         0.7
+                                VHI        4         3.6
+                                VLO        3        10.7
+                      ddr3_mem_ctrl        1       100.0
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+             ddr_clks_ddr3_mem_ctrl        1       100.0
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                            
+                         TOTAL           107           
+----------------------------------------------------------------------
+Report for cell ddr_clks_ddr3_mem_ctrl.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            CLKDIVF        1       100.0
+                            DDRDLLA        1       100.0
+                          ECLKSYNCB        1       100.0
+                            FD1P3BX        2         1.6
+                            FD1P3DX        7         0.5
+                            FD1S3BX        2         4.5
+                            FD1S3DX       17         2.4
+                           ORCALUT4       64         0.7
+                                VHI        3         2.7
+                                VLO        2         7.1
+                         pmi_pll_fp        1       100.0
+SUB MODULES 
+           ddrdll_upd_ddr3_mem_ctrl        1       100.0
+             mem_sync_ddr3_mem_ctrl        1       100.0
+                            
+                         TOTAL           103           
+----------------------------------------------------------------------
+Report for cell ddrdll_upd_ddr3_mem_ctrl.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_dll_upd
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1         0.8
+                            FD1P3DX        2         0.1
+                            FD1S3BX        1         2.3
+                            FD1S3DX        9         1.3
+                           ORCALUT4       20         0.2
+                                VHI        1         0.9
+                            
+                         TOTAL            34           
+----------------------------------------------------------------------
+Report for cell mem_sync_ddr3_mem_ctrl.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.ddr3_mem_ctrl_cd.ddr3_mem_ctrl_inst.U1_clocking.U1_mem_sync
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3BX        1         0.8
+                            FD1P3DX        5         0.3
+                            FD1S3BX        1         2.3
+                            FD1S3DX        7         1.0
+                           ORCALUT4       40         0.4
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            56           
+----------------------------------------------------------------------
+Report for cell wb_to_ddr3_Z18.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        7        33.3
+                              CCU2C      162        21.7
+                             DP16KD        4        13.3
+                           DPR16X4C       72        13.1
+                            FD1P3BX       10         8.1
+                            FD1P3DX      531        36.9
+                            FD1S3BX        5        11.4
+                            FD1S3DX      351        49.6
+                                INV       13        27.7
+                              MUX41       72       100.0
+                                OR2        2        50.0
+                           ORCALUT4      784         8.6
+                           PDPW16KD        1        16.7
+                              PFUMX       17         1.6
+                           ROM16X1A       36        46.2
+                                VHI        5         4.5
+                                VLO        4        14.3
+                               XOR2       21        46.7
+SUB MODULES 
+                 buf2ddr_fifo_64x72        1       100.0
+            buf2ddr_fifo_64x72_inst        1       100.0
+             ddr2bm_ack_fifo_12x4x4        1       100.0
+          ddr2bm_ack_fifo_12x4x4_inst        1       100.0
+          ddr2bm_data_fifo_256x64x32        1       100.0
+          ddr2bm_data_fifo_256x64x32_inst        1       100.0
+            ddr3_wb_dpram_no_72x256        1       100.0
+          ddr3_wb_dpram_no_72x256_inst        1       100.0
+                            
+                         TOTAL          2105           
+----------------------------------------------------------------------
+Report for cell ddr2bm_ack_fifo_12x4x4.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       14         1.9
+                            FD1P3BX        2         1.6
+                            FD1P3DX       12         0.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       13         1.8
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A        8        10.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        4         8.9
+SUB MODULES 
+          ddr2bm_ack_fifo_12x4x4_inst        1       100.0
+                            
+                         TOTAL            62           
+----------------------------------------------------------------------
+Report for cell ddr2bm_ack_fifo_12x4x4_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.ddr2bm_ack_fifo_12x4x4.ddr2bm_ack_fifo_12x4x4_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       14         1.9
+                            FD1P3BX        2         1.6
+                            FD1P3DX       12         0.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       13         1.8
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A        8        10.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        4         8.9
+                            
+                         TOTAL            61           
+----------------------------------------------------------------------
+Report for cell ddr2bm_data_fifo_256x64x32.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.genblk1.ddr2bm_data_fifo_256x64x32
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       26         3.5
+                            FD1P3BX        2         1.6
+                            FD1P3DX       54         3.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       37         5.2
+                                INV        2         4.3
+                                OR2        1        25.0
+                           PDPW16KD        1        16.7
+                           ROM16X1A       22        28.2
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2       16        35.6
+SUB MODULES 
+          ddr2bm_data_fifo_256x64x32_inst        1       100.0
+                            
+                         TOTAL           167           
+----------------------------------------------------------------------
+Report for cell ddr2bm_data_fifo_256x64x32_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.genblk1.ddr2bm_data_fifo_256x64x32.ddr2bm_data_fifo_256x64x32_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       26         3.5
+                            FD1P3BX        2         1.6
+                            FD1P3DX       54         3.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       37         5.2
+                                INV        2         4.3
+                                OR2        1        25.0
+                           PDPW16KD        1        16.7
+                           ROM16X1A       22        28.2
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2       16        35.6
+                            
+                         TOTAL           166           
+----------------------------------------------------------------------
+Report for cell buf2ddr_fifo_64x72.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.buf2ddr_fifo_64x72
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       25         3.4
+                           DPR16X4C       72        13.1
+                            FD1P3DX      163        11.3
+                            FD1S3BX        1         2.3
+                            FD1S3DX        1         0.1
+                                INV        6        12.8
+                              MUX41       72       100.0
+                           ROM16X1A        6         7.7
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+SUB MODULES 
+            buf2ddr_fifo_64x72_inst        1       100.0
+                            
+                         TOTAL           353           
+----------------------------------------------------------------------
+Report for cell buf2ddr_fifo_64x72_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.buf2ddr_fifo_64x72.buf2ddr_fifo_64x72_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        3        14.3
+                              CCU2C       25         3.4
+                           DPR16X4C       72        13.1
+                            FD1P3DX      163        11.3
+                            FD1S3BX        1         2.3
+                            FD1S3DX        1         0.1
+                                INV        6        12.8
+                              MUX41       72       100.0
+                           ROM16X1A        6         7.7
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+                            
+                         TOTAL           352           
+----------------------------------------------------------------------
+Report for cell ddr3_wb_dpram_no_72x256.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        4        13.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+SUB MODULES 
+          ddr3_wb_dpram_no_72x256_inst        1       100.0
+                            
+                         TOTAL             7           
+----------------------------------------------------------------------
+Report for cell ddr3_wb_dpram_no_72x256_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.wb_to_ddr3.ddr3_wb_dpram_no_72x256.ddr3_wb_dpram_no_72x256_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        4        13.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             6           
+----------------------------------------------------------------------
+Report for cell bm_ddr3_if_Z17.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        8        38.1
+                              CCU2C       93        12.5
+                             DP16KD        2         6.7
+                           DPR16X4C       12         2.2
+                            FD1P3BX        5         4.1
+                            FD1P3DX      154        10.7
+                            FD1S3BX        5        11.4
+                            FD1S3DX       82        11.6
+                                INV       13        27.7
+                                OR2        2        50.0
+                           ORCALUT4       66         0.7
+                              PFUMX        2         0.2
+                           ROM16X1A       36        46.2
+                                VHI        4         3.6
+                                VLO        3        10.7
+                               XOR2       22        48.9
+SUB MODULES 
+          bm2ddr_data_fifo_512x36x72        1       100.0
+          bm2ddr_data_fifo_512x36x72_inst        1       100.0
+            bm2ddr_inst_fifo_41x4x4        1       100.0
+          bm2ddr_inst_fifo_41x4x4_inst        1       100.0
+            bm_read_inst_fifo_8x4x4        1       100.0
+          bm_read_inst_fifo_8x4x4_inst        1       100.0
+                            
+                         TOTAL           515           
+----------------------------------------------------------------------
+Report for cell bm2ddr_inst_fifo_41x4x4.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.bm2ddr_inst_fifo_41x4x4
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       21         2.8
+                           DPR16X4C       10         1.8
+                            FD1P3BX        3         2.4
+                            FD1P3DX       51         3.5
+                            FD1S3BX        1         2.3
+                            FD1S3DX       14         2.0
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A       11        14.1
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        4         8.9
+SUB MODULES 
+          bm2ddr_inst_fifo_41x4x4_inst        1       100.0
+                            
+                         TOTAL           123           
+----------------------------------------------------------------------
+Report for cell bm2ddr_inst_fifo_41x4x4_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.bm2ddr_inst_fifo_41x4x4.bm2ddr_inst_fifo_41x4x4_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       21         2.8
+                           DPR16X4C       10         1.8
+                            FD1P3BX        3         2.4
+                            FD1P3DX       51         3.5
+                            FD1S3BX        1         2.3
+                            FD1S3DX       14         2.0
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A       11        14.1
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        4         8.9
+                            
+                         TOTAL           122           
+----------------------------------------------------------------------
+Report for cell bm2ddr_data_fifo_512x36x72.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.genblk1.bm2ddr_data_fifo_512x36x72
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       32         4.3
+                             DP16KD        2         6.7
+                            FD1P3BX        2         1.6
+                            FD1P3DX       54         3.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       47         6.6
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A       22        28.2
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2       17        37.8
+SUB MODULES 
+          bm2ddr_data_fifo_512x36x72_inst        1       100.0
+                            
+                         TOTAL           185           
+----------------------------------------------------------------------
+Report for cell bm2ddr_data_fifo_512x36x72_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.genblk1.bm2ddr_data_fifo_512x36x72.bm2ddr_data_fifo_512x36x72_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        2         9.5
+                              CCU2C       32         4.3
+                             DP16KD        2         6.7
+                            FD1P3BX        2         1.6
+                            FD1P3DX       54         3.8
+                            FD1S3BX        1         2.3
+                            FD1S3DX       47         6.6
+                                INV        2         4.3
+                                OR2        1        25.0
+                           ROM16X1A       22        28.2
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2       17        37.8
+                            
+                         TOTAL           184           
+----------------------------------------------------------------------
+Report for cell bm_read_inst_fifo_8x4x4.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.bm_read_inst_fifo_8x4x4
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        4        19.0
+                              CCU2C       19         2.6
+                           DPR16X4C        2         0.4
+                            FD1P3DX       15         1.0
+                            FD1S3BX        1         2.3
+                            FD1S3DX        2         0.3
+                                INV        7        14.9
+                           ORCALUT4       12         0.1
+                           ROM16X1A        3         3.8
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+SUB MODULES 
+          bm_read_inst_fifo_8x4x4_inst        1       100.0
+                            
+                         TOTAL            69           
+----------------------------------------------------------------------
+Report for cell bm_read_inst_fifo_8x4x4_inst.netlist
+     Instance path:  i_orpsoc_top.ecp5_ddr3.lattice_ddr3_if.bm_ddr3_if.bm_read_inst_fifo_8x4x4.bm_read_inst_fifo_8x4x4_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                               AND2        4        19.0
+                              CCU2C       19         2.6
+                           DPR16X4C        2         0.4
+                            FD1P3DX       15         1.0
+                            FD1S3BX        1         2.3
+                            FD1S3DX        2         0.3
+                                INV        7        14.9
+                           ORCALUT4       12         0.1
+                           ROM16X1A        3         3.8
+                                VHI        1         0.9
+                                VLO        1         3.6
+                               XOR2        1         2.2
+                            
+                         TOTAL            68           
+----------------------------------------------------------------------
+Report for cell mor1kx_Z15.netlist
+     Instance path:  i_orpsoc_top.mor1kx0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                              CCU2C      286        38.4
+                             DP16KD       24        80.0
+                           DPR16X4C      448        81.8
+                            FD1P3AX      918       100.0
+                            FD1P3IX      672        92.6
+                            FD1P3JX       26       100.0
+                            FD1S3AX      350        82.9
+                            FD1S3AY        1       100.0
+                            FD1S3IX      126        51.6
+                            FD1S3JX        4        25.0
+                                INV        2         4.3
+                            L6MUX21      349        97.5
+                         MULT18X18D        4       100.0
+                           ORCALUT4     5709        62.6
+                           PDPW16KD        4        66.7
+                              PFUMX      970        89.3
+                                VHI       32        29.1
+                                VLO       11        39.3
+SUB MODULES 
+          mor1kx_branch_prediction_32s        1       100.0
+             mor1kx_cache_lru_2s_1s        1       100.0
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+                      mor1kx_cpu_Z3        1       100.0
+          mor1kx_cpu_cappuccino_Z14        1       100.0
+          mor1kx_ctrl_cappuccino_Z13        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+                   mor1kx_decode_Z6        1       100.0
+          mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+              mor1kx_execute_alu_Z8        1       100.0
+          mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11        1       100.0
+          mor1kx_fetch_cappuccino_Z4        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+           mor1kx_lsu_cappuccino_Z9        1       100.0
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+          mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s        1       100.0
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+          mor1kx_wb_mux_cappuccino_32s        1       100.0
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                            
+                         TOTAL          9975           
+----------------------------------------------------------------------
+Report for cell mor1kx_cpu_Z3.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                              CCU2C      286        38.4
+                             DP16KD       24        80.0
+                           DPR16X4C      448        81.8
+                            FD1P3AX      918       100.0
+                            FD1P3IX      672        92.6
+                            FD1P3JX       26       100.0
+                            FD1S3AX      350        82.9
+                            FD1S3AY        1       100.0
+                            FD1S3IX      126        51.6
+                            FD1S3JX        4        25.0
+                                INV        2         4.3
+                            L6MUX21      349        97.5
+                         MULT18X18D        4       100.0
+                           ORCALUT4     5709        62.6
+                           PDPW16KD        4        66.7
+                              PFUMX      970        89.3
+                                VHI       32        29.1
+                                VLO       11        39.3
+SUB MODULES 
+          mor1kx_branch_prediction_32s        1       100.0
+             mor1kx_cache_lru_2s_1s        1       100.0
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+          mor1kx_cpu_cappuccino_Z14        1       100.0
+          mor1kx_ctrl_cappuccino_Z13        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+                   mor1kx_decode_Z6        1       100.0
+          mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+              mor1kx_execute_alu_Z8        1       100.0
+          mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11        1       100.0
+          mor1kx_fetch_cappuccino_Z4        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+           mor1kx_lsu_cappuccino_Z9        1       100.0
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+          mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s        1       100.0
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+          mor1kx_wb_mux_cappuccino_32s        1       100.0
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                            
+                         TOTAL          9974           
+----------------------------------------------------------------------
+Report for cell mor1kx_cpu_cappuccino_Z14.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                              CCU2C      286        38.4
+                             DP16KD       24        80.0
+                           DPR16X4C      448        81.8
+                            FD1P3AX      918       100.0
+                            FD1P3IX      672        92.6
+                            FD1P3JX       26       100.0
+                            FD1S3AX      350        82.9
+                            FD1S3AY        1       100.0
+                            FD1S3IX      126        51.6
+                            FD1S3JX        4        25.0
+                                INV        2         4.3
+                            L6MUX21      349        97.5
+                         MULT18X18D        4       100.0
+                           ORCALUT4     5709        62.6
+                           PDPW16KD        4        66.7
+                              PFUMX      970        89.3
+                                VHI       32        29.1
+                                VLO       11        39.3
+SUB MODULES 
+          mor1kx_branch_prediction_32s        1       100.0
+             mor1kx_cache_lru_2s_1s        1       100.0
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+          mor1kx_ctrl_cappuccino_Z13        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+                   mor1kx_decode_Z6        1       100.0
+          mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+              mor1kx_execute_alu_Z8        1       100.0
+          mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11        1       100.0
+          mor1kx_fetch_cappuccino_Z4        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+           mor1kx_lsu_cappuccino_Z9        1       100.0
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+          mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s        1       100.0
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+          mor1kx_wb_mux_cappuccino_32s        1       100.0
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                            
+                         TOTAL          9973           
+----------------------------------------------------------------------
+Report for cell mor1kx_ctrl_cappuccino_Z13.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_ctrl_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       57         7.7
+                            FD1P3AX       55         6.0
+                            FD1P3IX      350        48.2
+                            FD1P3JX       12        46.2
+                            FD1S3AX        5         1.2
+                            FD1S3IX       79        32.4
+                            FD1S3JX        1         6.3
+                           ORCALUT4     1280        14.0
+                              PFUMX      119        11.0
+                                VHI        3         2.7
+SUB MODULES 
+          mor1kx_pic_LATCHED_LEVEL_0s        1       100.0
+                   mor1kx_ticktimer        1       100.0
+                            
+                         TOTAL          1963           
+----------------------------------------------------------------------
+Report for cell mor1kx_ticktimer.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_ctrl_cappuccino.tt.mor1kx_ticktimer
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       25         3.4
+                            FD1P3IX       32         4.4
+                            FD1S3IX       32        13.1
+                           ORCALUT4      460         5.0
+                              PFUMX       33         3.0
+                                VHI        1         0.9
+                            
+                         TOTAL           583           
+----------------------------------------------------------------------
+Report for cell mor1kx_pic_LATCHED_LEVEL_0s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_ctrl_cappuccino.pic.mor1kx_pic
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3IX       53         7.3
+                            FD1S3IX       11         4.5
+                           ORCALUT4      591         6.5
+                              PFUMX       47         4.3
+                                VHI        1         0.9
+                            
+                         TOTAL           703           
+----------------------------------------------------------------------
+Report for cell mor1kx_execute_ctrl_cappuccino_32s_4026531840_5s_LATTICE_ECP5_MULT_ENABLED_Z11.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_execute_ctrl_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX      106        11.5
+                            FD1P3IX       48         6.6
+                            FD1P3JX        4        15.4
+                            FD1S3AX        5         1.2
+                            FD1S3IX        3         1.2
+                           ORCALUT4       78         0.9
+                              PFUMX        1         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL           246           
+----------------------------------------------------------------------
+Report for cell mor1kx_rf_cappuccino_NONE_0s_5s_32s_ENABLED_32s_5s_32s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_rf_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C       48         8.8
+                            FD1P3AX      227        24.7
+                            FD1P3IX        4         0.6
+                            FD1S3AX       32         7.6
+                            FD1S3IX        2         0.8
+                            FD1S3JX        1         6.3
+                           ORCALUT4      466         5.1
+                              PFUMX       64         5.9
+                                VHI        4         3.6
+SUB MODULES 
+           mor1kx_rf_ram_32s_5s_32s        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_1        1       100.0
+          mor1kx_rf_ram_32s_5s_32s_2        1       100.0
+                            
+                         TOTAL           851           
+----------------------------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s_2.netlist
+  Original Cell name mor1kx_rf_ram_32s_5s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_rf_cappuccino.rfspr_gen.rfspr
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C       16         2.9
+                            FD1S3AX       32         7.6
+                           ORCALUT4       32         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL            81           
+----------------------------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s_1.netlist
+  Original Cell name mor1kx_rf_ram_32s_5s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_rf_cappuccino.rfb
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C       16         2.9
+                            FD1P3AX       32         3.5
+                           ORCALUT4       32         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL            81           
+----------------------------------------------------------------------
+Report for cell mor1kx_rf_ram_32s_5s_32s.netlist
+  Original Cell name mor1kx_rf_ram_32s_5s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_rf_cappuccino.rfa
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           DPR16X4C       16         2.9
+                            FD1P3AX       32         3.5
+                           ORCALUT4       34         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL            83           
+----------------------------------------------------------------------
+Report for cell mor1kx_wb_mux_cappuccino_32s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_wb_mux_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3AX       32         7.6
+                           ORCALUT4       64         0.7
+                              PFUMX       30         2.8
+                                VHI        1         0.9
+                            
+                         TOTAL           127           
+----------------------------------------------------------------------
+Report for cell mor1kx_lsu_cappuccino_Z9.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       64         8.6
+                             DP16KD       12        40.0
+                           DPR16X4C      400        73.0
+                            FD1P3AX      240        26.1
+                            FD1P3IX       38         5.2
+                            FD1P3JX        2         7.7
+                            FD1S3AX      272        64.5
+                            FD1S3AY        1       100.0
+                            FD1S3IX       14         5.7
+                            FD1S3JX        1         6.3
+                            L6MUX21      295        82.4
+                           ORCALUT4     1866        20.5
+                           PDPW16KD        2        33.3
+                              PFUMX      505        46.5
+                                VHI       11        10.0
+                                VLO        5        17.9
+SUB MODULES 
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+                  mor1kx_dcache_Z10        1       100.0
+          mor1kx_dmmu_NONE_32s_6s_1s        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+          mor1kx_store_buffer_8s_32s_100s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+                            
+                         TOTAL          3738           
+----------------------------------------------------------------------
+Report for cell mor1kx_dmmu_NONE_32s_6s_1s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dmmu_gen.mor1kx_dmmu
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        9         1.2
+                             DP16KD        4        13.3
+                            FD1S3IX        3         1.2
+                           ORCALUT4      229         2.5
+                              PFUMX       21         1.9
+                                VHI        3         2.7
+                                VLO        2         7.1
+SUB MODULES 
+          mor1kx_true_dpram_sclk_6s_32s_1        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_2        1       100.0
+                            
+                         TOTAL           273           
+----------------------------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_2.netlist
+  Original Cell name mor1kx_true_dpram_sclk_6s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dmmu_gen.mor1kx_dmmu.dtlb_translate_regs
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        2         6.7
+                           ORCALUT4        1         0.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             5           
+----------------------------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_1.netlist
+  Original Cell name mor1kx_true_dpram_sclk_6s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dmmu_gen.mor1kx_dmmu.dtlb_match_regs
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        2         6.7
+                           ORCALUT4       24         0.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            28           
+----------------------------------------------------------------------
+Report for cell mor1kx_dcache_Z10.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dcache_gen.mor1kx_dcache
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       27         3.6
+                             DP16KD        8        26.7
+                            FD1P3AX       64         7.0
+                            FD1P3IX        1         0.1
+                            FD1S3AX       75        17.8
+                            FD1S3AY        1       100.0
+                            FD1S3IX        3         1.2
+                            L6MUX21        1         0.3
+                           ORCALUT4      602         6.6
+                           PDPW16KD        2        33.3
+                              PFUMX       85         7.8
+                                VHI        5         4.5
+                                VLO        3        10.7
+SUB MODULES 
+           mor1kx_cache_lru_2s_1s_0        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_TRUE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_39s_TRUE        1       100.0
+                            
+                         TOTAL           881           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_39s_TRUE.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dcache_gen.mor1kx_dcache.tag_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                            FD1S3AX       37         8.8
+                            FD1S3IX        3         1.2
+                           ORCALUT4       49         0.5
+                           PDPW16KD        2        33.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            96           
+----------------------------------------------------------------------
+Report for cell mor1kx_cache_lru_2s_1s_0.netlist
+  Original Cell name mor1kx_cache_lru_2s_1s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dcache_gen.mor1kx_dcache.gen_u_lru.u_lru
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4        2         0.0
+                                VHI        1         0.9
+                            
+                         TOTAL             3           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_TRUE_0.netlist
+  Original Cell name mor1kx_simple_dpram_sclk_11s_32s_TRUE
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dcache_gen.mor1kx_dcache.way_memories[0].way_data_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        4         0.5
+                             DP16KD        4        13.3
+                            FD1S3AX       33         7.8
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            53           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_TRUE.netlist
+  Original Cell name mor1kx_simple_dpram_sclk_11s_32s_TRUE
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.dcache_gen.mor1kx_dcache.way_memories[1].way_data_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        4        13.3
+                            FD1S3AX        1         0.2
+                           ORCALUT4       10         0.1
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            17           
+----------------------------------------------------------------------
+Report for cell mor1kx_store_buffer_8s_32s_100s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.mor1kx_store_buffer
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       19         2.6
+                           DPR16X4C      400        73.0
+                            FD1P3AX      114        12.4
+                            FD1S3AX      196        46.4
+                            FD1S3IX        2         0.8
+                            L6MUX21      294        82.1
+                           ORCALUT4      981        10.8
+                              PFUMX      392        36.1
+                                VHI        2         1.8
+SUB MODULES 
+          mor1kx_simple_dpram_sclk_8s_100s_TRUE        1       100.0
+                            
+                         TOTAL          2401           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_100s_TRUE.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_lsu_cappuccino.mor1kx_store_buffer.fifo_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        3         0.4
+                           DPR16X4C      400        73.0
+                            FD1S3AX      195        46.2
+                            FD1S3IX        2         0.8
+                            L6MUX21      294        82.1
+                           ORCALUT4      806         8.8
+                              PFUMX      392        36.1
+                                VHI        1         0.9
+                            
+                         TOTAL          2093           
+----------------------------------------------------------------------
+Report for cell mor1kx_execute_alu_Z8.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_execute_alu
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                              CCU2C       89        11.9
+                            FD1P3IX       98        13.5
+                            FD1S3IX        8         3.3
+                         MULT18X18D        4       100.0
+                           ORCALUT4      871         9.6
+                              PFUMX      126        11.6
+                                VHI        2         1.8
+                                VLO        1         3.6
+SUB MODULES 
+                         mult_32x32        1       100.0
+                    mult_32x32_inst        1       100.0
+                            
+                         TOTAL          1203           
+----------------------------------------------------------------------
+Report for cell mult_32x32.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_execute_alu.genblk2.mult_32x32_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                         MULT18X18D        4       100.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+SUB MODULES 
+                    mult_32x32_inst        1       100.0
+                            
+                         TOTAL             9           
+----------------------------------------------------------------------
+Report for cell mult_32x32_inst.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_execute_alu.genblk2.mult_32x32_inst.mult_32x32_inst_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             ALU54B        2       100.0
+                         MULT18X18D        4       100.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             8           
+----------------------------------------------------------------------
+Report for cell mor1kx_branch_prediction_32s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_branch_prediction
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4        2         0.0
+                              PFUMX        1         0.1
+                            
+                         TOTAL             3           
+----------------------------------------------------------------------
+Report for cell mor1kx_decode_execute_cappuccino_32s_4026531840_5s_ENABLED_ENABLED_ENABLED_LATTICE_ECP5_MULT_ENABLED_Z7.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_decode_execute_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       31         4.2
+                            FD1P3AX      106        11.5
+                            FD1P3IX       68         9.4
+                            FD1P3JX        2         7.7
+                            FD1S3IX        1         0.4
+                           ORCALUT4      135         1.5
+                              PFUMX        1         0.1
+                                VHI        1         0.9
+                            
+                         TOTAL           345           
+----------------------------------------------------------------------
+Report for cell mor1kx_decode_Z6.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_decode
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            L6MUX21        1         0.3
+                           ORCALUT4      123         1.3
+                              PFUMX        4         0.4
+                                VHI        1         0.9
+                            
+                         TOTAL           129           
+----------------------------------------------------------------------
+Report for cell mor1kx_fetch_cappuccino_Z4.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       45         6.0
+                             DP16KD       12        40.0
+                            FD1P3AX      184        20.0
+                            FD1P3IX       66         9.1
+                            FD1P3JX        6        23.1
+                            FD1S3AX        4         0.9
+                            FD1S3IX       19         7.8
+                            FD1S3JX        1         6.3
+                                INV        2         4.3
+                            L6MUX21       53        14.8
+                           ORCALUT4      824         9.0
+                           PDPW16KD        2        33.3
+                              PFUMX      119        11.0
+                                VHI        8         7.3
+                                VLO        5        17.9
+SUB MODULES 
+             mor1kx_cache_lru_2s_1s        1       100.0
+                   mor1kx_icache_Z5        1       100.0
+          mor1kx_immu_NONE_32s_6s_1s        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+                            
+                         TOTAL          1358           
+----------------------------------------------------------------------
+Report for cell mor1kx_immu_NONE_32s_6s_1s.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.immu_gen.mor1kx_immu
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        9         1.2
+                             DP16KD        4        13.3
+                            FD1P3AX       32         3.5
+                            FD1S3AX        1         0.2
+                            FD1S3IX        3         1.2
+                           ORCALUT4      222         2.4
+                              PFUMX        7         0.6
+                                VHI        3         2.7
+                                VLO        2         7.1
+SUB MODULES 
+          mor1kx_true_dpram_sclk_6s_32s        1       100.0
+          mor1kx_true_dpram_sclk_6s_32s_0        1       100.0
+                            
+                         TOTAL           285           
+----------------------------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s_0.netlist
+  Original Cell name mor1kx_true_dpram_sclk_6s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.immu_gen.mor1kx_immu.itlb_translate_regs
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        2         6.7
+                           ORCALUT4       46         0.5
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            50           
+----------------------------------------------------------------------
+Report for cell mor1kx_true_dpram_sclk_6s_32s.netlist
+  Original Cell name mor1kx_true_dpram_sclk_6s_32s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.immu_gen.mor1kx_immu.itlb_match_regs
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        2         6.7
+                           ORCALUT4       61         0.7
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL            65           
+----------------------------------------------------------------------
+Report for cell mor1kx_icache_Z5.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.icache_gen.mor1kx_icache
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       20         2.7
+                             DP16KD        8        26.7
+                            FD1P3AX       58         6.3
+                            FD1S3AX        2         0.5
+                            FD1S3IX        8         3.3
+                            FD1S3JX        1         6.3
+                                INV        1         2.1
+                           ORCALUT4      364         4.0
+                           PDPW16KD        2        33.3
+                              PFUMX        5         0.5
+                                VHI        4         3.6
+                                VLO        3        10.7
+SUB MODULES 
+             mor1kx_cache_lru_2s_1s        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE        1       100.0
+          mor1kx_simple_dpram_sclk_11s_32s_FALSE_0        1       100.0
+          mor1kx_simple_dpram_sclk_8s_41s_FALSE        1       100.0
+                            
+                         TOTAL           480           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_8s_41s_FALSE.netlist
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.icache_gen.mor1kx_icache.tag_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                                INV        1         2.1
+                           ORCALUT4        3         0.0
+                           PDPW16KD        2        33.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             8           
+----------------------------------------------------------------------
+Report for cell mor1kx_cache_lru_2s_1s.netlist
+  Original Cell name mor1kx_cache_lru_2s_1s
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.icache_gen.mor1kx_icache.gen_u_lru.u_lru
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                           ORCALUT4        2         0.0
+                            
+                         TOTAL             2           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_FALSE_0.netlist
+  Original Cell name mor1kx_simple_dpram_sclk_11s_32s_FALSE
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.icache_gen.mor1kx_icache.way_memories[1].way_data_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        4        13.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             6           
+----------------------------------------------------------------------
+Report for cell mor1kx_simple_dpram_sclk_11s_32s_FALSE.netlist
+  Original Cell name mor1kx_simple_dpram_sclk_11s_32s_FALSE
+     Instance path:  i_orpsoc_top.mor1kx0.mor1kx_cpu.cappuccino.mor1kx_cpu.mor1kx_fetch_cappuccino.icache_gen.mor1kx_icache.way_memories[0].way_data_ram
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        4        13.3
+                                VHI        1         0.9
+                                VLO        1         3.6
+                            
+                         TOTAL             6           
+----------------------------------------------------------------------
+Report for cell clkgen_TRUE_TRUE_1250_5000.netlist
+     Instance path:  i_orpsoc_top.clkgen0
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       34         4.6
+                            FD1S3AX        1         0.2
+                            FD1S3BX        2         4.5
+                            FD1S3IX       65        26.6
+                                INV        2         4.3
+                           ORCALUT4       24         0.3
+                               OSCG        1       100.0
+                                VHI        1         0.9
+                                VLO        1         3.6
+                    pll_IP_LNB_inst        1       100.0
+SUB MODULES 
+                         pll_IP_LNB        1       100.0
+                            
+                         TOTAL           133           
+----------------------------------------------------------------------
+Report for cell pll_IP_LNB.netlist
+     Instance path:  i_orpsoc_top.clkgen0.i_pll_ecp5
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                    pll_IP_LNB_inst        1       100.0
+                            
+                         TOTAL             1           
+----------------------------------------------------------------------
+Report for cell hostif.netlist
+     Instance path:  i_hostif
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       17         2.3
+                            FD1P3DX       42         2.9
+                            FD1S3DX        3         0.4
+                           ORCALUT4       56         0.6
+                                VHI        1         0.9
+                            
+                         TOTAL           119           

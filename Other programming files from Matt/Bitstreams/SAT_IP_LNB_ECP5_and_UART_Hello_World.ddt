@@ -1,0 +1,18 @@
+[Deployment Project]
+version=Lattice Diamond 3.4.1.213
+EncryptionVer=1.0
+functionIdx=3
+typeIdx=16
+isRequiredXCFFile=0
+xcfFileName=
+optionList=Output Format;SPI Flash Size (Mb);SPI Flash Read Mode;Byte Wide Bit Mirror;Retain Bitstream Header;Optimize Memory Space;Multiple Boot;Golden Pattern;Protect Golden Sector;Number of Alternate Patterns;Alternate Pattern 1;Address;Configure;Alternate Pattern 2;Address;Configure;Alternate Pattern 3;Address;Configure;Alternate Pattern 4;Address;Configure;User Data Files;Byte Wide Bit Mirroring;Number of User Data Files;User File 1;Address;User File 2;Address;User File 3;Address;User File 4;Address;User File 5;Address;User File 6;Address;User File 7;Address;User File 8;Address;User File 9;Address;User File 10;Address;User File 11;Address;User File 12;Address;User File 13;Address;User File 14;Address;User File 15;Address;User File 16;Address;Enable Cold Boot;Power On Reset Boot Image;Number of Patterns;Pattern 1;Address;Pattern 2;Address;Pattern 3;Address;Pattern 4;Address
+valueList=Intel Hex;64;Standard Read;Off;Off;Off;Off;;Off;1;;;Primary Pattern;;0x00000000;Primary Pattern;;0x00000000;Primary Pattern;;0x00000000;Primary Pattern;On;On;1;E:/work/customer/triax/1410/30_latest_build/Other programming files from Matt/Binaries/uart-external-hello-world-sw.bin;0x00200000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;;0x00000000;Off;1;2;E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice_impl/SAT_IP_IP_LNB_Lattice.bit;0x000000;;0x000000;;0x000000;;0x000000
+
+[Input File Info]
+inputFileList=E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice_impl/SAT_IP_IP_LNB_Lattice.bit
+familyList=ECP5UM
+deviceList=LFE5UM-85F
+outputFileList=E:/work/customer/triax/1410/30_latest_build/Other programming files from Matt/Bitstreams/ECP5_and_UART_Hello_World.mcs
+
+[Command Line]
+Command="C:/lscc/diamond/3.4_x64/bin/nt64/ddtcmd" -oft -advanced -dev "LFE5UM-85F" -if "E:/work/customer/triax/1410/30_latest_build/IP-LNB-Lattice/Lattice/IP_LNB_Lattice_impl/SAT_IP_IP_LNB_Lattice.bit" -format int -flashsize 64 -usermirror -userdata 1 -userfile "E:/work/customer/triax/1410/30_latest_build/Other programming files from Matt/Binaries/uart-external-hello-world-sw.bin" -address 0x00200000 -of "E:/work/customer/triax/1410/30_latest_build/Other programming files from Matt/Bitstreams/ECP5_and_UART_Hello_World.mcs"

@@ -1,0 +1,40 @@
+[Device]
+Family=ecp5um
+PartType=LFE5UM-85F
+PartName=LFE5UM-85F-7BG756C
+SpeedGrade=7
+Package=CABGA756
+OperatingCondition=COM
+Status=C
+
+[IP]
+VendorName=Lattice Semiconductor Corporation
+CoreType=LPM
+CoreStatus=Demo
+CoreName=Distributed_DPRAM
+CoreRevision=3.8
+ModuleName=mor1kx_rf_dist_ram_inst
+SourceFormat=verilog
+ParameterFileVersion=1.0
+Date=09/15/2014
+Time=09:41:23
+
+[Parameters]
+Verilog=1
+VHDL=0
+EDIF=1
+Destination=Synplicity
+Expression=BusA(0 to 7)
+Order=Big Endian [MSB:LSB]
+IO=0
+Addresses=32
+Data=32
+LUT=1
+MemFile=
+MemFormat=orca
+
+[FilesGenerated]
+=mem
+
+[Command]
+cmd_line= -w -n mor1kx_rf_dist_ram_inst -lang verilog -synth synplify -bus_exp 7 -bb -arch sa5p00m -dram -type ramdps -raddr_width 5 -rwidth 32 -waddr_width 5 -wwidth 32 -rnum_words 32 -wnum_words 32 -outData REGISTERED

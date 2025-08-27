@@ -1,0 +1,121 @@
+/dts-v1/;
+/ {
+	compatible = "opencores,or1ksim";
+	#address-cells = <1>;
+	#size-cells = <1>;
+	interrupt-parent = <&pic>;
+
+	chosen {
+		bootargs = "console=uart,mmio,0x90000000,115200";
+	};
+
+	memory@0 {
+		device_type = "memory";
+		reg = <0x00000000 0x08000000>;
+	};
+
+/*
+  memory@8000000 {
+		device_type = "memory";
+		reg = <0x08000000 0x08000000>;
+	};
+*/
+
+	cpus {
+		#address-cells = <1>;
+		#size-cells = <0>;
+		cpu@0 {
+			compatible = "opencores,or1200-rtlsvn481";
+			reg = <0>;
+			clock-frequency = <68181800>;
+		};
+	};
+
+	/*
+	 * OR1K PIC is built into CPU and accessed via special purpose
+	 * registers.  It is not addressable and, hence, has no 'reg'
+	 * property.
+	 */
+	pic: pic {
+		compatible = "opencores,or1k-pic";
+		#interrupt-cells = <1>;
+		interrupt-controller;
+	};
+
+	serial0: serial@90000000 {
+		compatible = "opencores,uart16550-rtlsvn105", "ns16550a";
+		reg = <0x90000000 0x100>;
+		interrupts = <2>;
+		clock-frequency = <68181800>;
+	};
+
+  spi0: spi0@b0000000 {
+    compatible = "opencores,spi-simple";
+    reg = <0xb0000000 0x5>;
+		interrupts = <6>;
+
+    /* Devices connected on this SPI bus get
+     * defined here; address- and size-cells
+     * apply to these child devices.
+     */
+
+    #address-cells = <1>;
+    #size-cells = <0>;
+
+    flash0: mtd@0 {
+      compatible = "stm,m25p64";
+      reg = <0>;
+      spi-max-frequency = <68181800>;
+
+      #address-cells = <1>;
+      #size-cells = <1>;
+
+      partition@0 {
+        label = "fpga_image";
+        reg = <0x00000000 0x00200000>;
+        read-only;
+      };
+      partition@200000 {
+        label = "linux_kernel";
+        reg = <0x00200000 0x005D0000>;
+        read-only;
+      };
+      partition@7D0000 {
+        label = "reserved";
+        reg = <0x007D0000 0x0020000>;
+      };
+    };
+  };
+
+/*
+  spi1: spi0@c0000000 {
+    compatible = "opencores,spi-simple";
+    reg = <0xc0000000 0x5>;
+		interrupts = <10>;
+
+    #address-cells = <1>;
+    #size-cells = <0>;
+
+    flash0: mtd@0 {
+      compatible = "micron,nand";
+      reg = <0>;
+      spi-max-frequency = <50000000>;
+
+      #address-cells = <1>;
+      #size-cells = <1>;
+
+      partition@0 {
+        label = "bulk_storage";
+        reg = <0x00000000 0x08000000>;
+      };
+    };
+  };
+*/
+
+	hostif0: hostif0@93000000 {
+		compatible = "simple-bus";
+		reg = <0x93000000 0x40000>;
+		interrupts = <0>, <1>, <3>, <4>, <5>, <7>, <8>, <9>;
+		clock-frequency = <68181800>;
+	};
+};
